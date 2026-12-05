@@ -52,6 +52,7 @@ func _ready() -> void:
 	_confirm.dialog_text = tr("ui.menu.new_run_confirm")
 	_confirm.confirmed.connect(_go_build_select)
 	add_child(_confirm)
+	_add_version_label()
 
 	start_button.pressed.connect(_on_start_pressed)
 	themes_button.pressed.connect(func():
@@ -61,6 +62,23 @@ func _ready() -> void:
 	quit_button.pressed.connect(func(): get_tree().quit())
 	quit_button.visible = not OS.has_feature("web")   # no navegador não há o que fechar
 	(continue_button if continue_button.visible else start_button).grab_focus()   # menu pelo teclado
+
+
+## Versão do jogo no canto inferior direito ("v0.5.2"), para quem testa dizer em que
+## versão achou um bug. Vem de Project Settings → Application → Config → Version.
+func _add_version_label() -> void:
+	var version := str(ProjectSettings.get_setting("application/config/version", ""))
+	if version.is_empty():
+		return
+	var label := Label.new()
+	label.text = "v" + version
+	label.add_theme_font_size_override("font_size", 13)
+	label.add_theme_color_override("font_color", Color(1, 1, 1, 0.45))
+	label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(label)                     # na árvore antes do preset, para ter o tamanho do texto
+	label.grow_horizontal = Control.GROW_DIRECTION_BEGIN
+	label.grow_vertical = Control.GROW_DIRECTION_BEGIN
+	label.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_RIGHT, Control.PRESET_MODE_MINSIZE, 10)
 
 
 func _on_continue_pressed() -> void:
