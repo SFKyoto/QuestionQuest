@@ -65,6 +65,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 8
+alignment = 1
 
 [node name="EndTurnButton" type="Button" parent="Margin/VBox/Bottom" unique_id=475021314]
 unique_name_in_owner = true
