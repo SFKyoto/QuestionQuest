@@ -1,75 +1,102 @@
 # Changelog
 
-Versões no formato `MAIOR.MENOR.CORREÇÃO` (SemVer adaptado para jogo):
+## Como escrever
+
+Cada linha começa com o tipo da mudança, sempre um destes, nesta ordem dentro da versão:
+
+- `added:` coisa nova no jogo
+- `changed:` algo que já existia e passou a funcionar diferente
+- `balance:` só números (dano, vida, preço, chance, dificuldade)
+- `fixed:` bug corrigido
+- `removed:` algo que saiu
+
+Linha que muda o formato JSON dos mods termina com **[mods]**. As mensagens de commit usam os mesmos prefixos, então as linhas de uma versão podem ser copiadas do `git log` desde a última tag.
+
+## Versões
+
+Formato `MAIOR.MENOR.CORREÇÃO` (SemVer adaptado para jogo):
 
 - **0.x.y** até o lançamento: tudo pode mudar (saves, formato dos mods, balanceamento).
 - **MENOR** sobe quando entra um bloco de funcionalidades; **CORREÇÃO**, com bugs e ajustes de balanceamento.
 - **1.0.0** é o lançamento. Depois dele, **MAIOR** só sobe se quebrar saves ou o formato dos mods.
-- Mudança no formato JSON dos mods vem marcada com **[mods]**.
 
-A versão fica em Project Settings → Application → Config → Version e aparece no canto do menu principal.
+A versão fica em Project Settings → Application → Config → Version e aparece no canto do menu principal. Cada versão ganha uma tag `vX.Y.Z` no git.
 
 As versões até 0.5.1 foram reconstruídas em 2026-12-05 a partir das notas de desenvolvimento; antes disso o projeto não tinha versão.
 
-## [0.5.2] — 2026-12-04
+## Não lançado
 
-### Adicionado
-- Prévia de dano na barra de vida: arrastando uma carta sobre um inimigo, a barra pisca o pedaço que sairia — branco se errar, amarelo (atrás) se acertar. Conta golpes, bloqueio, perfurar e Erosão.
-- Multiplicador elemental no inimigo durante o arrasto (×2 verde, ×0,5 vermelho, ×1 cinza; um por elemento nas cartas multielementais).
-- Versão do jogo no canto do menu principal.
+- changed: tirar gema virou um botão só, na loja e no descanso — clique nele, escolha o item na mochila ou no chão (contorno roxo) e, se o item tiver mais de uma gema, escolha qual no menu. Botão direito, Esc ou o próprio botão cancelam
+- changed: a simulação (`teste.tscn`) joga com 7 arquétipos de jogador (`sim_bots.gd`): Randy (aleatório), Fernando (um elemento), Bia (dois elementos que se ajudam), Mat (números e combos), Jack (5 elementos e Wu Xing), Duda (defensiva) e Olga (ousada); fecha com uma tabela comparando os bots. Opções: `--bots=`, `--bots-only`, `--verbose`
+- changed: HUD de combate — botão de encerrar turno menor e, embaixo dele, contadores de cartas na compra e no descarte (passar o mouse lista as cartas; a compra em ordem alfabética). Os números saíram da barra do topo
+- added: 98 perguntas difíceis (★★★★ e ★★★★★), em pt_BR e en: todo tópico tem agora pelo menos 5 de ★★★★ e 3 de ★★★★★
+- changed: perguntas em 5 tiers (★ a ★★★★★) em vez de 3. A carta pede a raridade + 1: comum ★, incomum ★★, rara ★★★, épica ★★★★, lendária e exótica ★★★★★. O campo `difficulty` vai de 1 a 5 **[mods]**
+- changed: a dificuldade da pergunta não dá mais bônus de dano por si só; o poder vem da carta (cartas melhores têm números melhores e perguntas mais difíceis). Sem pergunta nova no tier da carta, vem uma de um tier acima ou abaixo: acima dá +15% de dano por tier, abaixo −15%. O popup avisa quando isso acontece
+- balance: acerto esperado por nível 85/70/55/40/25% (antes 80/55/30%)
+- balance: as 1015 perguntas antigas foram relidas e reclassificadas de 1 a 5 (362/361/217/61/14); muitas que eram "médias" ficaram fáceis
+- fixed: com muitas gemas encaixadas, os botões de serviço empurravam o painel da loja (e o botão de sair) para fora da tela
+- fixed: na escolha de recompensa, um item comprido devolvido voltava girado e ficava por cima do vizinho; agora volta sempre no lugar e no giro originais
 
-### Removido
-- O texto "Dano X (até Y)" no inimigo (o dano ao vivo fica na carta).
+## 0.5.2 — 2026-12-04
 
-## [0.5.1] — 2026-11-29
+- added: prévia de dano na barra de vida — arrastando uma carta sobre um inimigo, a barra pisca o pedaço que sairia: branco se errar, amarelo (atrás) se acertar. Conta golpes, bloqueio, perfurar e Erosão
+- added: multiplicador elemental no inimigo durante o arrasto (×2 verde, ×0,5 vermelho, ×1 cinza; um por elemento nas cartas multielementais)
+- added: versão do jogo no canto do menu principal
+- removed: texto "Dano X (até Y)" no inimigo (o dano ao vivo fica na carta)
 
-### Alterado
-- Bônus percentuais de dano (elemento, ciclo, pergunta, skills, status) passam a **somar** em vez de multiplicar. Motivo: um beta tester deu 419 de dano no turno 1 num chefe de 250.
-- Conta centralizada em `Battle.damage_calc()`; o log mostra a conta completa.
+## 0.5.1 — 2026-11-29
 
-### Adicionado
-- Dano ao vivo na carta (na mão e arrastando sobre o inimigo, verde/vermelho), carta inteira segue o mouse.
-- Tooltip de item alta demais rola pela roda do mouse e sozinha.
+- added: dano ao vivo na carta, na mão e arrastando sobre o inimigo (verde acima do impresso, vermelho abaixo); a carta inteira segue o mouse
+- added: tooltip de item alta demais rola pela roda do mouse e sozinha
+- changed: a conta de dano fica em `Battle.damage_calc()` e o log mostra a conta completa
+- balance: bônus percentuais de dano (elemento, ciclo, pergunta, skills, status) passam a somar em vez de multiplicar — um beta tester tinha dado 419 de dano no turno 1 num chefe de 250
 
-## [0.5.0] — 2026-11-28
+## 0.5.0 — 2026-11-28
 
-### Adicionado
-- Salvar e continuar a run; menu de pausa.
-- Aba de estatísticas da run e do jogador; classes vindas de mods, com requisito próprio.
-- Zonas por tema e subtema (Veneno, Sangramento, Caos, Fúria Elemental…); zona no mapa só com o símbolo e pontos de elemento.
-- Cartas multielementais.
-- Exóticos únicos, inclusive os que só caem de um inimigo (`drops_from`). **[mods]**
-- Imagens de item com ícones provisórios; tela de créditos.
-- Música e efeitos sonoros.
-- Menu de mods com interruptor (vale ao reiniciar).
+- added: salvar e continuar a run
+- added: menu de pausa
+- added: aba de estatísticas da run e do jogador
+- added: classes vindas de mods, com requisito próprio (ex.: derrotar um chefe do mod) **[mods]**
+- added: zonas por tema e subtema (Veneno, Sangramento, Caos, Fúria Elemental…) **[mods]**
+- added: cartas multielementais **[mods]**
+- added: exóticos únicos, inclusive os que só caem de um inimigo (`drops_from`) **[mods]**
+- added: imagens de item, com ícones provisórios **[mods]**
+- added: tela de créditos
+- added: música e efeitos sonoros
+- added: menu de mods com interruptor (vale ao reiniciar)
+- changed: zona no mapa mostra só o símbolo do tema e pontos com os elementos
 
-## [0.4.0] — 2026-11-27
+## 0.4.0 — 2026-11-27
 
-### Adicionado
-- Status por elemento (dano por turno, buffs e debuffs) e motor de status em JSON. **[mods]**
-- Orçamento de itens por raridade, tipos de item e tags. **[mods]**
-- Ranks de inimigo (Comum, Veterano, Ancestral) e elites opcionais. **[mods]**
-- Relíquias, raridade Exótico, lojas por tipo, 5 builds iniciais.
-- Simulação automática nova, com perfis de jogador.
-- Arte pixelada opcional.
+- added: status por elemento (dano por turno, buffs e debuffs) num motor de status em JSON **[mods]**
+- added: orçamento de itens por raridade, tipos de item e tags **[mods]**
+- added: ranks de inimigo (Comum, Veterano, Ancestral) e elites opcionais **[mods]**
+- added: relíquias
+- added: raridade Exótico
+- added: lojas por tipo (equipamento, gemas, relíquias, misto)
+- added: 5 builds iniciais
+- added: arte pixelada opcional
+- changed: simulação automática refeita, com perfis de jogador
 
-## [0.3.0] — 2026-11-26
+## 0.3.0 — 2026-11-26
 
-### Adicionado
-- Mapa global de zonas e mapa da zona, com loja, descanso e ouro.
-- Encontros gerados pela zona, com escala por nível.
-- Chão livre e recompensa flutuantes; tooltip flutuante.
-- Dificuldade pessoal das perguntas (histórico do jogador) e rotação sem repetição.
-- Wu Xing entre itens vizinhos na mochila; requisitos de skills e afixos. **[mods]**
-- 1015 perguntas em pt_BR e en.
+- added: mapa global de zonas e mapa da zona, com loja, descanso e ouro
+- added: encontros gerados pela zona, com escala por nível
+- added: dificuldade pessoal das perguntas (histórico do jogador) e rotação sem repetição
+- added: Wu Xing entre itens vizinhos na mochila
+- added: requisitos de skills e afixos **[mods]**
+- added: gemas guardadas na mochila e remoção de gema do socket
+- added: 1015 perguntas em pt_BR e en
+- changed: a run de 5 lutas virou o mapa de zonas
+- changed: chão livre e recompensa flutuantes, no lugar da grade e dos cartões
+- changed: tooltip flutuante, que segue o mouse
+- fixed: vida atual sobe junto com a vida máxima, em vez de encher
 
-## [0.2.0] — até 2026-11-24
+## 0.2.0 — até 2026-11-24
 
-### Adicionado
-- Suporte a mods (o jogo base carrega como um mod) e traduções.
-- Run de 5 lutas.
+- added: suporte a mods (o jogo base carrega como um mod) e traduções
+- added: run de 5 lutas
 
-## [0.1.0]
+## 0.1.0
 
-### Adicionado
-- Protótipo: mochila, deck gerado pelos itens, batalha com cartas e perguntas.
+- added: protótipo com mochila, deck gerado pelos itens e batalha com cartas e perguntas

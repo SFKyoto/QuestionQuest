@@ -357,6 +357,14 @@ func is_offer(item: Item) -> bool:
 func offer(area: FloorArea, item: Item) -> void:
 	area.auto_place(item)
 	item.home_pos = item.floor_pos
+	item.home_orientation = item.orientation()
+
+
+## A oferta volta para o lugar dela, com o giro de quando foi posta lá: girada, uma
+## peça comprida ficaria por cima da vizinha.
+func send_offer_home(area: FloorArea, item: Item) -> void:
+	item.set_orientation(item.home_orientation)
+	area.place(item, item.home_pos)
 
 
 ## Quantas opções ainda dá para pegar na escolha em aberto.
@@ -387,7 +395,7 @@ func return_option(item: Item) -> void:
 	floor_area.remove(item)
 	for host in backpack.items + floor_area.items:
 		host.gems.erase(item)
-	offer_area.place(item, item.home_pos)
+	send_offer_home(offer_area, item)
 
 
 ## Acerta "taken" com o que está de fato na mochila (inclusive gema num socket dela).

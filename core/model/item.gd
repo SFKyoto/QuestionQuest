@@ -17,6 +17,7 @@ var gems: Array = []           # Items do tipo gema encaixados
 var pos := Vector2i.ZERO          # casa na mochila (grade)
 var floor_pos := Vector2.ZERO     # posição livre no chão, em casas (FloorArea)
 var home_pos := Vector2(-1, -1)   # oferta (loja/escolha): o lugar dela; solta fora da mochila, volta
+var home_orientation := {}        # oferta: o giro com que ela foi posta no lugar (volta sempre nele)
 var shape: Array = []          # Vector2i relativos a (0, 0)
 var turns := 0                 # giros de 90° (horário) desde o formato do JSON; gira a imagem junto
 var count := 1                 # quantidade na pilha (moedas); itens comuns são sempre 1
@@ -142,7 +143,7 @@ func to_save() -> Dictionary:
 		"id": def.id, "rarity": rarity.get("id", ""), "affixes": affixes.map(func(a): return a.id),
 		"cards": cards.duplicate(), "extra_skills": extra_skills.duplicate(true), "sockets": sockets,
 		"gems": gems.map(func(g): return g.to_save()), "pos": pos, "floor_pos": floor_pos,
-		"home_pos": home_pos, "shape": shape.duplicate(), "turns": turns, "count": count,
+		"home_pos": home_pos, "home_orientation": home_orientation.duplicate(true), "shape": shape.duplicate(), "turns": turns, "count": count,
 		"budget_left": budget_left,
 	}
 
@@ -171,6 +172,9 @@ static func from_save(data: Dictionary) -> Item:
 	item.pos = data.get("pos", Vector2i.ZERO)
 	item.floor_pos = data.get("floor_pos", Vector2.ZERO)
 	item.home_pos = data.get("home_pos", Vector2(-1, -1))
+	var home_o: Dictionary = data.get("home_orientation", {})
+	if home_o.get("shape", []).size() == item.shape.size():
+		item.home_orientation = home_o
 	var saved_shape: Array = data.get("shape", [])
 	if saved_shape.size() == item.shape.size():
 		item.shape = saved_shape.duplicate()

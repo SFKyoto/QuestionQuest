@@ -109,7 +109,9 @@ func _draw() -> void:
 			else:
 				origin = _fly[item].from.lerp(origin, ease(k, 0.4))
 		ItemArt.draw(self, item, origin, cell_size)
-		if Game.is_reward_option(item):
+		if not anchored and panel.is_gem_host(item):            # escolhendo de onde tirar a gema
+			ItemArt.outline(self, item, origin, cell_size, BackpackPanel.PICK_COLOR, 3.0)
+		elif Game.is_reward_option(item):
 			ItemArt.outline(self, item, origin, cell_size, Color(REWARD_COLOR, pulse), 3.0)
 		elif item == _hover and panel.held == null:
 			ItemArt.outline(self, item, origin, cell_size, Color(1, 1, 1, 0.6), 2.0)

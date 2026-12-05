@@ -15,6 +15,8 @@ extends Control
 var battle: Battle
 var popup: QuestionPopup
 var _targets: Array = []        # TargetView do jogador + inimigos
+var _draw_pile_view: PanelContainer     # contadores embaixo do botão de encerrar turno
+var _discard_view: PanelContainer
 
 
 func _ready() -> void:
@@ -37,6 +39,7 @@ func _ready() -> void:
 		view.card_dropped.connect(_on_card_dropped)
 
 	end_turn_button.pressed.connect(_on_end_turn)
+	_build_side()
 	result_overlay.visible = false
 	_refresh()
 
@@ -52,12 +55,71 @@ func _refresh() -> void:
 		hand_box.add_child(CardView.new().setup(card, battle.energy >= card.cost, battle, _targets))
 
 	var text := tr("ui.battle.top") % [battle.turn, battle.energy, Game.max_energy(),
-		battle.combo, Game.max_combo(), battle.draw_pile.size(), battle.discard.size()]
+		battle.combo, Game.max_combo()]
 	if not battle.last_elements.is_empty():
 		text += "   " + tr("ui.battle.cycle") % " / ".join(battle.last_elements.map(
 			func(e): return Elements.display(Elements.GENERATES[e])))
 	top_bar.text = text
+	_set_pile(_draw_pile_view, battle.draw_pile)
+	_set_pile(_discard_view, battle.discard)
 	log_label.text = "\n".join(battle.messages.slice(-5))   # 5: o acerto e a conta dele
+
+
+# ---------------------------------------------------------------- lateral (botão e pilhas)
+
+## Coluna à direita da mão: o botão de encerrar turno (menor que antes, para sobrar
+## espaço para as cartas) e, embaixo, quantas cartas há na compra e no descarte.
+## Passar o mouse num contador lista as cartas daquela pilha (a compra em ordem
+## alfabética, para não revelar a ordem).
+func _build_side() -> void:
+	var side := VBoxContainer.new()
+	side.add_theme_constant_override("separation", 6)
+	side.size_flags_vertical = Control.SIZE_SHRINK_END
+	end_turn_button.add_sibling(side)
+	end_turn_button.reparent(side)
+	end_turn_button.custom_minimum_size = Vector2(150, 40)
+	var piles := HBoxContainer.new()
+	piles.add_theme_constant_override("separation", 6)
+	side.add_child(piles)
+	_draw_pile_view = _pile_view(tr("ui.battle.draw_pile"))
+	_discard_view = _pile_view(tr("ui.battle.discard_pile"))
+	piles.add_child(_draw_pile_view)
+	piles.add_child(_discard_view)
+
+
+func _pile_view(title: String) -> PanelContainer:
+	var panel := PanelContainer.new()
+	panel.custom_minimum_size = Vector2(72, 0)
+	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.add_theme_stylebox_override("panel", PixelArt.box(Color(0.16, 0.16, 0.2), Color(0.35, 0.35, 0.4), 2, 6, 4))
+	panel.mouse_default_cursor_shape = Control.CURSOR_HELP
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation", 0)
+	box.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	panel.add_child(box)
+	for spec in [[title, 12, Color(0.75, 0.75, 0.8)], ["0", 20, Color.WHITE]]:
+		var label := Label.new()
+		label.text = spec[0]
+		label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		label.add_theme_font_size_override("font_size", spec[1])
+		label.add_theme_color_override("font_color", spec[2])
+		label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		box.add_child(label)
+	return panel
+
+
+## Número da pilha e a lista de cartas dela na dica do mouse ("3× Fagulha").
+func _set_pile(panel: PanelContainer, cards: Array) -> void:
+	var count_label: Label = panel.get_child(0).get_child(1)
+	count_label.text = str(cards.size())
+	var counts := {}
+	for card in cards:
+		var name := Registry.display_name("cards", card.id)
+		counts[name] = int(counts.get(name, 0)) + 1
+	var names := counts.keys()
+	names.sort()
+	var lines := names.map(func(n): return "%d× %s" % [counts[n], n])
+	panel.tooltip_text = "\n".join(lines) if not lines.is_empty() else tr("ui.battle.pile_empty")
 
 
 # ---------------------------------------------------------------- ações

@@ -27,6 +27,7 @@ const SCENE := "res://ui/backpack/backpack_panel.tscn"
 const CELL := 64
 const FLOAT_CELL := 48             # chão e ofertas: área livre, itens um pouco menores
 const DECK_WIDTH := 190
+const PICK_COLOR := Color(0.8, 0.55, 1.0)   # contorno dos itens que dá para escolher (gemas)
 
 var read_only := false
 var held: Item = null              # item "na mão"
@@ -60,6 +61,9 @@ var _note := Label.new()           # aviso opcional acima das colunas (ex.: reco
 var _deck_title := Label.new()
 var _deck_list := RichTextLabel.new()
 var _offer_title := Label.new()
+var _gem_pick := Callable()        # escolhendo de qual item tirar uma gema: Callable(item, gem)
+var _note_before_pick := ""
+var _gem_menu := PopupMenu.new()   # qual gema, quando o item tem mais de uma
 
 
 ## Cria o popup e o botão que abre ele no canto superior direito da tela.
@@ -92,6 +96,7 @@ func _ready() -> void:
 	_watch(floor_view)
 	tooltip = ItemTooltip.new()
 	add_child(tooltip)
+	add_child(_gem_menu)
 	_note.visible = false
 	_note.add_theme_font_size_override("font_size", 16)
 	_note.add_theme_color_override("font_color", FloorView.REWARD_COLOR)
@@ -153,6 +158,7 @@ func open() -> void:
 
 
 func close() -> void:
+	cancel_gem_pick()
 	if held:
 		_return_held()
 	if before_close.is_valid() and before_close.call():
@@ -171,6 +177,60 @@ func set_note(text: String) -> void:
 
 func set_close_text(text: String) -> void:
 	close_button.text = text
+
+
+# ---------------------------------------------------------------- escolher gema
+
+## Abre a mochila esperando o jogador clicar num item com gema (mochila ou chão). Os
+## itens com gema ganham contorno; com mais de uma, um menu pergunta qual. Ao escolher,
+## chama on_gem(item, gem). Botão direito, Esc ou chamar de novo cancela.
+func pick_socketed_gem(note: String, on_gem: Callable) -> void:
+	if is_picking_gem():
+		cancel_gem_pick()
+		return
+	if not visible:
+		open()
+	if held:
+		_return_held()
+	_note_before_pick = _note.text
+	_gem_pick = on_gem
+	set_note(note)
+	_redraw()
+	changed.emit()                             # a tela troca o botão para "Cancelar"
+
+
+func is_picking_gem() -> bool:
+	return _gem_pick.is_valid()
+
+
+func cancel_gem_pick() -> void:
+	if not is_picking_gem():
+		return
+	_gem_pick = Callable()
+	set_note(_note_before_pick)
+	_redraw()
+	changed.emit()
+
+
+## O item entra na escolha de gema (as views desenham o contorno).
+func is_gem_host(item: Item) -> bool:
+	return is_picking_gem() and not item.gems.is_empty()
+
+
+func _pick_gem_host(item: Item) -> void:
+	var on_gem := _gem_pick
+	cancel_gem_pick()
+	if item.gems.size() == 1:
+		on_gem.call(item, item.gems[0])
+		return
+	_gem_menu.clear()
+	for i in item.gems.size():
+		_gem_menu.add_item(item.gems[i].display_name(), i)
+	for c in _gem_menu.id_pressed.get_connections():
+		_gem_menu.id_pressed.disconnect(c.callable)
+	_gem_menu.id_pressed.connect(func(i): on_gem.call(item, item.gems[i]), CONNECT_ONE_SHOT)
+	_gem_menu.reset_size()
+	_gem_menu.popup(Rect2i(Vector2i(get_global_mouse_position()), Vector2i.ZERO))
 
 
 # ---------------------------------------------------------------- input
@@ -201,6 +261,10 @@ func _unhandled_input(event: InputEvent) -> void:
 func _input(event: InputEvent) -> void:
 	if not visible:
 		return
+	if is_picking_gem() and event is InputEventKey and event.pressed and event.keycode == KEY_ESCAPE:
+		cancel_gem_pick()
+		get_viewport().set_input_as_handled()
+		return
 	if event is InputEventMouseMotion and held:
 		_preview_held(event.global_position)
 		_redraw()
@@ -218,6 +282,16 @@ func _input(event: InputEvent) -> void:
 
 func _on_pressed(view: Control, point: Vector2, button: int) -> void:
 	if read_only:
+		return
+	if is_picking_gem():
+		if button == MOUSE_BUTTON_RIGHT:
+			cancel_gem_pick()
+		elif button == MOUSE_BUTTON_LEFT:
+			var item := _item_at(view, point) if view != offer_view else null
+			if item and is_gem_host(item):
+				_pick_gem_host(item)
+			else:
+				Sound.play("error")
 		return
 	if button == MOUSE_BUTTON_RIGHT:
 		_send_to_other(view, point)
@@ -336,11 +410,12 @@ func _accept_offer(item: Item) -> void:
 ## A oferta volta para o lugar dela, voando de onde estava.
 func _fly_home(item: Item) -> void:
 	var from := get_global_mouse_position() - grab_offset * FLOAT_CELL
+	if item.home_orientation.is_empty():         # save antigo, sem o giro de origem
+		item.set_orientation(_source_shape)
 	if Game.is_reward_option(item):
 		Game.return_option(item)
 	else:
-		_offer_area().place(item, item.home_pos)
-	item.set_orientation(_source_shape)
+		Game.send_offer_home(_offer_area(), item)
 	offer_view.fly(item, from)
 	tooltip.hide_tooltip()
 
@@ -417,7 +492,7 @@ func _take_offer_directly(item: Item) -> void:
 		return
 	_offer_area().remove(item)
 	if not Game.backpack.auto_place(item):
-		_offer_area().place(item, item.home_pos)
+		Game.send_offer_home(_offer_area(), item)
 		_show_tooltip(item, tr("ui.reward.no_room"))
 		return
 	_accept_offer(item)

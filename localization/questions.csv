@@ -5074,3 +5074,493 @@ questions.base:logic_50.opt0,erro,error
 questions.base:logic_50.opt1,nada,nothing
 questions.base:logic_50.opt2,reprovado,fail
 questions.base:logic_50.opt3,aprovado,pass
+questions.base:brazil_geo_54,Qual é o ponto mais oriental do Brasil continental?,What is the easternmost point of mainland Brazil?
+questions.base:brazil_geo_54.opt0,Ponta do Calcanhar,Ponta do Calcanhar
+questions.base:brazil_geo_54.opt1,Cabo de Santo Agostinho,Cape Santo Agostinho
+questions.base:brazil_geo_54.opt2,Cabo de São Roque,Cape São Roque
+questions.base:brazil_geo_54.opt3,Ponta do Seixas,Ponta do Seixas
+questions.base:brazil_geo_55,Qual é o único estado brasileiro que faz fronteira com três países?,Which is the only Brazilian state that borders three countries?
+questions.base:brazil_geo_55.opt0,Amazonas,Amazonas
+questions.base:brazil_geo_55.opt1,Roraima,Roraima
+questions.base:brazil_geo_55.opt2,Acre,Acre
+questions.base:brazil_geo_55.opt3,Pará,Pará
+questions.base:brazil_geo_56,Qual estado tem o litoral mais extenso do Brasil?,Which state has the longest coastline in Brazil?
+questions.base:brazil_geo_56.opt0,Bahia,Bahia
+questions.base:brazil_geo_56.opt1,Maranhão,Maranhão
+questions.base:brazil_geo_56.opt2,Rio de Janeiro,Rio de Janeiro
+questions.base:brazil_geo_56.opt3,Ceará,Ceará
+questions.base:brazil_geo_57,Qual é o maior município do Brasil em área?,Which is the largest municipality in Brazil by area?
+questions.base:brazil_geo_57.opt0,Corumbá (MS),Corumbá (MS)
+questions.base:brazil_geo_57.opt1,São Gabriel da Cachoeira (AM),São Gabriel da Cachoeira (AM)
+questions.base:brazil_geo_57.opt2,Altamira (PA),Altamira (PA)
+questions.base:brazil_geo_57.opt3,Barcelos (AM),Barcelos (AM)
+questions.base:brazil_geo_58,Qual é o segundo ponto mais alto do Brasil?,What is the second highest point in Brazil?
+questions.base:brazil_geo_58.opt0,Monte Roraima,Mount Roraima
+questions.base:brazil_geo_58.opt1,Pedra da Mina,Pedra da Mina
+questions.base:brazil_geo_58.opt2,Pico da Bandeira,Pico da Bandeira
+questions.base:brazil_geo_58.opt3,Pico 31 de Março,Pico 31 de Março
+questions.base:brazil_geo_59,Quantos municípios tem Minas Gerais?,How many municipalities does Minas Gerais have?
+questions.base:brazil_geo_59.opt0,497,497
+questions.base:brazil_geo_59.opt1,645,645
+questions.base:brazil_geo_59.opt2,853,853
+questions.base:brazil_geo_59.opt3,417,417
+questions.base:physical_geo_53,"Contando os territórios ultramarinos, qual país tem mais fusos horários?","Counting overseas territories, which country has the most time zones?"
+questions.base:physical_geo_53.opt0,Reino Unido,United Kingdom
+questions.base:physical_geo_53.opt1,Rússia,Russia
+questions.base:physical_geo_53.opt2,França,France
+questions.base:physical_geo_53.opt3,Estados Unidos,United States
+questions.base:physical_geo_54,Qual é a sede de governo nacional mais alta do mundo?,Which is the highest national seat of government in the world?
+questions.base:physical_geo_54.opt0,La Paz,La Paz
+questions.base:physical_geo_54.opt1,Thimphu,Thimphu
+questions.base:physical_geo_54.opt2,Quito,Quito
+questions.base:physical_geo_54.opt3,Bogotá,Bogotá
+questions.base:physical_geo_55,Qual é o maior lago de água doce do mundo em área?,What is the largest freshwater lake in the world by area?
+questions.base:physical_geo_55.opt0,Lago Vitória,Lake Victoria
+questions.base:physical_geo_55.opt1,Lago Superior,Lake Superior
+questions.base:physical_geo_55.opt2,Lago Baikal,Lake Baikal
+questions.base:physical_geo_55.opt3,Lago Huron,Lake Huron
+questions.base:physical_geo_56,Qual ponto da superfície terrestre fica mais distante do centro da Terra?,Which point on the Earth's surface is farthest from the Earth's center?
+questions.base:physical_geo_56.opt0,Cume do Aconcágua,Summit of Aconcagua
+questions.base:physical_geo_56.opt1,Cume do Everest,Summit of Everest
+questions.base:physical_geo_56.opt2,Cume do Chimborazo,Summit of Chimborazo
+questions.base:physical_geo_56.opt3,Cume do Kilimanjaro,Summit of Kilimanjaro
+questions.base:biology_51,Qual estrutura do olho não tem vasos sanguíneos e recebe oxigênio direto do ar?,Which part of the eye has no blood vessels and takes oxygen directly from the air?
+questions.base:biology_51.opt0,Esclera,Sclera
+questions.base:biology_51.opt1,Córnea,Cornea
+questions.base:biology_51.opt2,Retina,Retina
+questions.base:biology_51.opt3,Íris,Iris
+questions.base:biology_52,Como se chama a produção de RNA a partir do DNA?,What is the production of RNA from DNA called?
+questions.base:biology_52.opt0,Mutação,Mutation
+questions.base:biology_52.opt1,Tradução,Translation
+questions.base:biology_52.opt2,Transcrição,Transcription
+questions.base:biology_52.opt3,Replicação,Replication
+questions.base:biology_53,"Qual glândula é chamada de ""glândula mestra""?","Which gland is called the ""master gland""?"
+questions.base:biology_53.opt0,Hipófise,Pituitary
+questions.base:biology_53.opt1,Pineal,Pineal
+questions.base:biology_53.opt2,Tireoide,Thyroid
+questions.base:biology_53.opt3,Suprarrenal,Adrenal
+questions.base:biology_54,"Qual pesquisadora produziu a ""Fotografia 51"", essencial para descobrir a estrutura do DNA?","Which researcher produced ""Photo 51"", key to discovering the structure of DNA?"
+questions.base:biology_54.opt0,Lynn Margulis,Lynn Margulis
+questions.base:biology_54.opt1,Marie Curie,Marie Curie
+questions.base:biology_54.opt2,Barbara McClintock,Barbara McClintock
+questions.base:biology_54.opt3,Rosalind Franklin,Rosalind Franklin
+questions.base:biology_55,Quantos pares de nervos cranianos tem o ser humano?,How many pairs of cranial nerves do humans have?
+questions.base:biology_55.opt0,8,8
+questions.base:biology_55.opt1,31,31
+questions.base:biology_55.opt2,10,10
+questions.base:biology_55.opt3,12,12
+questions.base:biology_56,Qual célula produz a mielina no sistema nervoso central?,Which cell produces myelin in the central nervous system?
+questions.base:biology_56.opt0,Oligodendrócito,Oligodendrocyte
+questions.base:biology_56.opt1,Célula de Schwann,Schwann cell
+questions.base:biology_56.opt2,Astrócito,Astrocyte
+questions.base:biology_56.opt3,Micróglia,Microglia
+questions.base:biology_57,Qual é o maior órgão linfoide do corpo humano?,What is the largest lymphoid organ in the human body?
+questions.base:biology_57.opt0,Baço,Spleen
+questions.base:biology_57.opt1,Timo,Thymus
+questions.base:biology_57.opt2,Amígdala,Tonsil
+questions.base:biology_57.opt3,Apêndice,Appendix
+questions.base:chemistry_52,Qual é o elemento químico mais eletronegativo?,What is the most electronegative chemical element?
+questions.base:chemistry_52.opt0,Oxigênio,Oxygen
+questions.base:chemistry_52.opt1,Nitrogênio,Nitrogen
+questions.base:chemistry_52.opt2,Cloro,Chlorine
+questions.base:chemistry_52.opt3,Flúor,Fluorine
+questions.base:chemistry_53,Qual é o símbolo químico do tungstênio?,What is the chemical symbol of tungsten?
+questions.base:chemistry_53.opt0,Wo,Wo
+questions.base:chemistry_53.opt1,Tg,Tg
+questions.base:chemistry_53.opt2,W,W
+questions.base:chemistry_53.opt3,Tu,Tu
+questions.base:chemistry_54,Qual é o metal mais abundante na crosta terrestre?,What is the most abundant metal in the Earth's crust?
+questions.base:chemistry_54.opt0,Cálcio,Calcium
+questions.base:chemistry_54.opt1,Alumínio,Aluminium
+questions.base:chemistry_54.opt2,Ferro,Iron
+questions.base:chemistry_54.opt3,Magnésio,Magnesium
+questions.base:chemistry_55,Qual gás tem cheiro de ovo podre?,Which gas smells like rotten eggs?
+questions.base:chemistry_55.opt0,Amônia (NH3),Ammonia (NH3)
+questions.base:chemistry_55.opt1,Metano (CH4),Methane (CH4)
+questions.base:chemistry_55.opt2,Sulfeto de hidrogênio (H2S),Hydrogen sulfide (H2S)
+questions.base:chemistry_55.opt3,Monóxido de carbono (CO),Carbon monoxide (CO)
+questions.base:chemistry_56,Qual é o número atômico do ferro?,What is the atomic number of iron?
+questions.base:chemistry_56.opt0,26,26
+questions.base:chemistry_56.opt1,56,56
+questions.base:chemistry_56.opt2,24,24
+questions.base:chemistry_56.opt3,28,28
+questions.base:chemistry_57,"Qual é o elemento mais denso conhecido, em condições normais?",What is the densest known element under normal conditions?
+questions.base:chemistry_57.opt0,Ósmio,Osmium
+questions.base:chemistry_57.opt1,Ouro,Gold
+questions.base:chemistry_57.opt2,Platina,Platinum
+questions.base:chemistry_57.opt3,Chumbo,Lead
+questions.base:chemistry_58,"Qual químico criou a escala de pH, em 1909?","Which chemist created the pH scale, in 1909?"
+questions.base:chemistry_58.opt0,Søren Sørensen,Søren Sørensen
+questions.base:chemistry_58.opt1,Svante Arrhenius,Svante Arrhenius
+questions.base:chemistry_58.opt2,Gilbert Lewis,Gilbert Lewis
+questions.base:chemistry_58.opt3,Linus Pauling,Linus Pauling
+questions.base:physics_51,"Quem descobriu o elétron, em 1897?","Who discovered the electron, in 1897?"
+questions.base:physics_51.opt0,Niels Bohr,Niels Bohr
+questions.base:physics_51.opt1,J. J. Thomson,J. J. Thomson
+questions.base:physics_51.opt2,Ernest Rutherford,Ernest Rutherford
+questions.base:physics_51.opt3,John Dalton,John Dalton
+questions.base:physics_52,"Qual é, aproximadamente, a velocidade de escape da Terra?",What is the approximate escape velocity of Earth?
+questions.base:physics_52.opt0,42 km/s,42 km/s
+questions.base:physics_52.opt1,"11,2 km/s",11.2 km/s
+questions.base:physics_52.opt2,"7,9 km/s",7.9 km/s
+questions.base:physics_52.opt3,"3,0 km/s",3.0 km/s
+questions.base:physics_53,"Como se chama a condução de corrente sem resistência, abaixo de certa temperatura?",What is current conduction with zero resistance below a certain temperature called?
+questions.base:physics_53.opt0,Piezoeletricidade,Piezoelectricity
+questions.base:physics_53.opt1,Semicondução,Semiconduction
+questions.base:physics_53.opt2,Ferromagnetismo,Ferromagnetism
+questions.base:physics_53.opt3,Supercondutividade,Superconductivity
+questions.base:physics_54,Qual é a unidade de indutância no SI?,What is the SI unit of inductance?
+questions.base:physics_54.opt0,Weber,Weber
+questions.base:physics_54.opt1,Henry,Henry
+questions.base:physics_54.opt2,Tesla,Tesla
+questions.base:physics_54.opt3,Farad,Farad
+questions.base:physics_55,Qual é o valor aproximado da constante de Planck?,What is the approximate value of Planck's constant?
+questions.base:physics_55.opt0,"6,63 × 10⁻³⁴ J·s",6.63 × 10⁻³⁴ J·s
+questions.base:physics_55.opt1,"6,67 × 10⁻¹¹ J·s",6.67 × 10⁻¹¹ J·s
+questions.base:physics_55.opt2,"9,11 × 10⁻³¹ J·s",9.11 × 10⁻³¹ J·s
+questions.base:physics_55.opt3,"1,38 × 10⁻²³ J·s",1.38 × 10⁻²³ J·s
+questions.base:physics_56,Quem formulou as equações que unificaram eletricidade e magnetismo?,Who formulated the equations that unified electricity and magnetism?
+questions.base:physics_56.opt0,James Clerk Maxwell,James Clerk Maxwell
+questions.base:physics_56.opt1,Michael Faraday,Michael Faraday
+questions.base:physics_56.opt2,André-Marie Ampère,André-Marie Ampère
+questions.base:physics_56.opt3,Heinrich Hertz,Heinrich Hertz
+questions.base:astronomy_51,Qual planeta tinha mais luas conhecidas em 2024?,Which planet had the most known moons in 2024?
+questions.base:astronomy_51.opt0,Júpiter,Jupiter
+questions.base:astronomy_51.opt1,Saturno,Saturn
+questions.base:astronomy_51.opt2,Urano,Uranus
+questions.base:astronomy_51.opt3,Netuno,Neptune
+questions.base:astronomy_52,Como se chama a massa máxima de uma anã branca antes de colapsar?,What is the maximum mass of a white dwarf before it collapses called?
+questions.base:astronomy_52.opt0,Limite de Chandrasekhar,Chandrasekhar limit
+questions.base:astronomy_52.opt1,Raio de Schwarzschild,Schwarzschild radius
+questions.base:astronomy_52.opt2,Limite de Roche,Roche limit
+questions.base:astronomy_52.opt3,Limite de Eddington,Eddington limit
+questions.base:astronomy_53,Qual grande lua de Netuno orbita em sentido retrógrado?,Which large moon of Neptune has a retrograde orbit?
+questions.base:astronomy_53.opt0,Caronte,Charon
+questions.base:astronomy_53.opt1,Proteu,Proteus
+questions.base:astronomy_53.opt2,Nereida,Nereid
+questions.base:astronomy_53.opt3,Tritão,Triton
+questions.base:astronomy_54,"Aproximadamente, quantas unidades astronômicas separam o Sol de Netuno?",Approximately how many astronomical units separate the Sun from Neptune?
+questions.base:astronomy_54.opt0,10 UA,10 AU
+questions.base:astronomy_54.opt1,5 UA,5 AU
+questions.base:astronomy_54.opt2,30 UA,30 AU
+questions.base:astronomy_54.opt3,100 UA,100 AU
+questions.base:empire_52,Qual tratado de 1825 levou Portugal a reconhecer a independência do Brasil?,Which 1825 treaty led Portugal to recognize Brazil's independence?
+questions.base:empire_52.opt0,Tratado de Petrópolis,Treaty of Petrópolis
+questions.base:empire_52.opt1,Tratado de Madri,Treaty of Madrid
+questions.base:empire_52.opt2,Tratado do Rio de Janeiro,Treaty of Rio de Janeiro
+questions.base:empire_52.opt3,Tratado de Tordesilhas,Treaty of Tordesillas
+questions.base:world_wars_52,Qual era o nome do plano alemão de 1940 para invadir a Grã-Bretanha?,What was the name of the 1940 German plan to invade Britain?
+questions.base:world_wars_52.opt0,Operação Tufão,Operation Typhoon
+questions.base:world_wars_52.opt1,Operação Leão-Marinho,Operation Sea Lion
+questions.base:world_wars_52.opt2,Operação Barbarossa,Operation Barbarossa
+questions.base:world_wars_52.opt3,Operação Cidadela,Operation Citadel
+questions.base:world_wars_53,Qual encouraçado alemão afundou o HMS Hood em 1941?,Which German battleship sank HMS Hood in 1941?
+questions.base:world_wars_53.opt0,Bismarck,Bismarck
+questions.base:world_wars_53.opt1,Scharnhorst,Scharnhorst
+questions.base:world_wars_53.opt2,Admiral Graf Spee,Admiral Graf Spee
+questions.base:world_wars_53.opt3,Tirpitz,Tirpitz
+questions.base:ancient_51,Qual imperador romano mandou construir uma muralha na Britânia?,Which Roman emperor had a wall built across Britain?
+questions.base:ancient_51.opt0,Cláudio,Claudius
+questions.base:ancient_51.opt1,Adriano,Hadrian
+questions.base:ancient_51.opt2,Vespasiano,Vespasian
+questions.base:ancient_51.opt3,Trajano,Trajan
+questions.base:ancient_52,Qual batalha de 31 a.C. deu a Otaviano a vitória sobre Marco Antônio e Cleópatra?,Which 31 BC battle gave Octavian victory over Mark Antony and Cleopatra?
+questions.base:ancient_52.opt0,Filipos,Philippi
+questions.base:ancient_52.opt1,Farsália,Pharsalus
+questions.base:ancient_52.opt2,Zama,Zama
+questions.base:ancient_52.opt3,Áccio,Actium
+questions.base:ancient_53,Qual general romano derrotou Aníbal na Batalha de Zama?,Which Roman general defeated Hannibal at the Battle of Zama?
+questions.base:ancient_53.opt0,Fábio Máximo,Fabius Maximus
+questions.base:ancient_53.opt1,Pompeu,Pompey
+questions.base:ancient_53.opt2,Caio Mário,Gaius Marius
+questions.base:ancient_53.opt3,Cipião Africano,Scipio Africanus
+questions.base:ancient_54,"Qual rei persa foi derrotado por Alexandre, o Grande, em Gaugamela?",Which Persian king was defeated by Alexander the Great at Gaugamela?
+questions.base:ancient_54.opt0,Artaxerxes II,Artaxerxes II
+questions.base:ancient_54.opt1,Ciro II,Cyrus II
+questions.base:ancient_54.opt2,Dario III,Darius III
+questions.base:ancient_54.opt3,Xerxes I,Xerxes I
+questions.base:ancient_55,"Qual povo é considerado o primeiro a cunhar moedas, no século VII a.C.?","Which people are considered the first to mint coins, in the 7th century BC?"
+questions.base:ancient_55.opt0,Lídios,Lydians
+questions.base:ancient_55.opt1,Fenícios,Phoenicians
+questions.base:ancient_55.opt2,Sumérios,Sumerians
+questions.base:ancient_55.opt3,Egípcios,Egyptians
+questions.base:ancient_56,Como se chamava o conselho de anciãos de Esparta?,What was the council of elders of Sparta called?
+questions.base:ancient_56.opt0,Areópago,Areopagus
+questions.base:ancient_56.opt1,Bulé,Boule
+questions.base:ancient_56.opt2,Gerúsia,Gerousia
+questions.base:ancient_56.opt3,Eclésia,Ecclesia
+questions.base:painting_52,"Quem pintou ""Independência ou Morte"" (1888), a cena do Grito do Ipiranga?","Who painted ""Independence or Death"" (1888), the scene of the Cry of Ipiranga?"
+questions.base:painting_52.opt0,Victor Meirelles,Victor Meirelles
+questions.base:painting_52.opt1,Pedro Américo,Pedro Américo
+questions.base:painting_52.opt2,Almeida Júnior,Almeida Júnior
+questions.base:painting_52.opt3,Rodolfo Amoedo,Rodolfo Amoedo
+questions.base:music_51,"Quem compôs o ciclo de óperas ""O Anel do Nibelungo""?","Who composed the opera cycle ""The Ring of the Nibelung""?"
+questions.base:music_51.opt0,Gustav Mahler,Gustav Mahler
+questions.base:music_51.opt1,Richard Wagner,Richard Wagner
+questions.base:music_51.opt2,Richard Strauss,Richard Strauss
+questions.base:music_51.opt3,Giuseppe Verdi,Giuseppe Verdi
+questions.base:music_52,"Quem compôs ""A Sagração da Primavera""?","Who composed ""The Rite of Spring""?"
+questions.base:music_52.opt0,Dmitri Shostakovich,Dmitri Shostakovich
+questions.base:music_52.opt1,Sergei Rachmaninoff,Sergei Rachmaninoff
+questions.base:music_52.opt2,Igor Stravinsky,Igor Stravinsky
+questions.base:music_52.opt3,Sergei Prokofiev,Sergei Prokofiev
+questions.base:music_53,"Quem compôs ""Aquarela do Brasil"" (1939)?","Who composed ""Aquarela do Brasil"" (1939)?"
+questions.base:music_53.opt0,Noel Rosa,Noel Rosa
+questions.base:music_53.opt1,Dorival Caymmi,Dorival Caymmi
+questions.base:music_53.opt2,Ary Barroso,Ary Barroso
+questions.base:music_53.opt3,Pixinguinha,Pixinguinha
+questions.base:music_54,Quantos sustenidos tem a armadura de clave de Mi maior?,How many sharps are in the key signature of E major?
+questions.base:music_54.opt0,2,2
+questions.base:music_54.opt1,4,4
+questions.base:music_54.opt2,3,3
+questions.base:music_54.opt3,5,5
+questions.base:music_55,Qual compositor austríaco criou o dodecafonismo?,Which Austrian composer created twelve-tone music?
+questions.base:music_55.opt0,Anton Webern,Anton Webern
+questions.base:music_55.opt1,Arnold Schoenberg,Arnold Schoenberg
+questions.base:music_55.opt2,Gustav Mahler,Gustav Mahler
+questions.base:music_55.opt3,Alban Berg,Alban Berg
+questions.base:music_56,Qual é o intervalo entre as notas dó e sol (subindo)?,What is the interval from C up to G?
+questions.base:music_56.opt0,Quarta justa,Perfect fourth
+questions.base:music_56.opt1,Sexta maior,Major sixth
+questions.base:music_56.opt2,Terça maior,Major third
+questions.base:music_56.opt3,Quinta justa,Perfect fifth
+questions.base:literature_51,"Quem escreveu ""O Primo Basílio""?","Who wrote ""Cousin Basilio""?"
+questions.base:literature_51.opt0,Júlio Dinis,Júlio Dinis
+questions.base:literature_51.opt1,Almeida Garrett,Almeida Garrett
+questions.base:literature_51.opt2,Camilo Castelo Branco,Camilo Castelo Branco
+questions.base:literature_51.opt3,Eça de Queirós,Eça de Queirós
+questions.base:literature_52,"Quem escreveu o livro de contos ""Sagarana""?","Who wrote the short story collection ""Sagarana""?"
+questions.base:literature_52.opt0,Jorge Amado,Jorge Amado
+questions.base:literature_52.opt1,Graciliano Ramos,Graciliano Ramos
+questions.base:literature_52.opt2,José Lins do Rego,José Lins do Rego
+questions.base:literature_52.opt3,Guimarães Rosa,Guimarães Rosa
+questions.base:literature_53,"Quem escreveu ""Ensaio sobre a Cegueira""?","Who wrote ""Blindness"" (Ensaio sobre a Cegueira)?"
+questions.base:literature_53.opt0,José Saramago,José Saramago
+questions.base:literature_53.opt1,António Lobo Antunes,António Lobo Antunes
+questions.base:literature_53.opt2,Mia Couto,Mia Couto
+questions.base:literature_53.opt3,Valter Hugo Mãe,Valter Hugo Mãe
+questions.base:literature_54,"Quem escreveu ""Ulisses"" (1922)?","Who wrote ""Ulysses"" (1922)?"
+questions.base:literature_54.opt0,T. S. Eliot,T. S. Eliot
+questions.base:literature_54.opt1,James Joyce,James Joyce
+questions.base:literature_54.opt2,Virginia Woolf,Virginia Woolf
+questions.base:literature_54.opt3,Samuel Beckett,Samuel Beckett
+questions.base:literature_55,"Quem escreveu ""Em Busca do Tempo Perdido""?","Who wrote ""In Search of Lost Time""?"
+questions.base:literature_55.opt0,André Gide,André Gide
+questions.base:literature_55.opt1,Marcel Proust,Marcel Proust
+questions.base:literature_55.opt2,Gustave Flaubert,Gustave Flaubert
+questions.base:literature_55.opt3,Émile Zola,Émile Zola
+questions.base:literature_56,"Qual poeta publicou em vida um único livro, ""Eu"" (1912)?","Which poet published only one book in his lifetime, ""Eu"" (1912)?"
+questions.base:literature_56.opt0,Raimundo Correia,Raimundo Correia
+questions.base:literature_56.opt1,Augusto dos Anjos,Augusto dos Anjos
+questions.base:literature_56.opt2,Olavo Bilac,Olavo Bilac
+questions.base:literature_56.opt3,Cruz e Sousa,Cruz e Sousa
+questions.base:literature_57,"Quem escreveu o poema épico ""O Uraguai"" (1769)?","Who wrote the epic poem ""O Uraguai"" (1769)?"
+questions.base:literature_57.opt0,Basílio da Gama,Basílio da Gama
+questions.base:literature_57.opt1,Santa Rita Durão,Santa Rita Durão
+questions.base:literature_57.opt2,Tomás Antônio Gonzaga,Tomás Antônio Gonzaga
+questions.base:literature_57.opt3,Cláudio Manuel da Costa,Cláudio Manuel da Costa
+questions.base:literature_58,"Quem escreveu ""A Moreninha"" (1844)?","Who wrote ""A Moreninha"" (1844)?"
+questions.base:literature_58.opt0,José de Alencar,José de Alencar
+questions.base:literature_58.opt1,Joaquim Manuel de Macedo,Joaquim Manuel de Macedo
+questions.base:literature_58.opt2,Manuel Antônio de Almeida,Manuel Antônio de Almeida
+questions.base:literature_58.opt3,Bernardo Guimarães,Bernardo Guimarães
+questions.base:architecture_51,Qual escritório de arquitetura projetou o Theatro Municipal de São Paulo?,Which architecture firm designed the Municipal Theater of São Paulo?
+questions.base:architecture_51.opt0,Lúcio Costa,Lúcio Costa
+questions.base:architecture_51.opt1,Rino Levi,Rino Levi
+questions.base:architecture_51.opt2,Vilanova Artigas,Vilanova Artigas
+questions.base:architecture_51.opt3,Ramos de Azevedo,Ramos de Azevedo
+questions.base:architecture_52,Qual arquiteto francês da Missão Artística de 1816 iniciou o ensino de arquitetura no Brasil?,Which French architect of the 1816 Artistic Mission started architecture teaching in Brazil?
+questions.base:architecture_52.opt0,Jean-Baptiste Debret,Jean-Baptiste Debret
+questions.base:architecture_52.opt1,Nicolas-Antoine Taunay,Nicolas-Antoine Taunay
+questions.base:architecture_52.opt2,Le Corbusier,Le Corbusier
+questions.base:architecture_52.opt3,Grandjean de Montigny,Grandjean de Montigny
+questions.base:cinema_51,"Quem dirigiu ""Cidadão Kane"" (1941)?","Who directed ""Citizen Kane"" (1941)?"
+questions.base:cinema_51.opt0,John Ford,John Ford
+questions.base:cinema_51.opt1,Billy Wilder,Billy Wilder
+questions.base:cinema_51.opt2,Howard Hawks,Howard Hawks
+questions.base:cinema_51.opt3,Orson Welles,Orson Welles
+questions.base:cinema_52,Qual ator ganhou mais Oscars de Melhor Ator?,Which actor has won the most Best Actor Oscars?
+questions.base:cinema_52.opt0,Jack Nicholson,Jack Nicholson
+questions.base:cinema_52.opt1,Daniel Day-Lewis,Daniel Day-Lewis
+questions.base:cinema_52.opt2,Tom Hanks,Tom Hanks
+questions.base:cinema_52.opt3,Marlon Brando,Marlon Brando
+questions.base:cinema_53,"Quem dirigiu ""O Sétimo Selo"" (1957)?","Who directed ""The Seventh Seal"" (1957)?"
+questions.base:cinema_53.opt0,Federico Fellini,Federico Fellini
+questions.base:cinema_53.opt1,Ingmar Bergman,Ingmar Bergman
+questions.base:cinema_53.opt2,Andrei Tarkovsky,Andrei Tarkovsky
+questions.base:cinema_53.opt3,Carl Theodor Dreyer,Carl Theodor Dreyer
+questions.base:cinema_54,Qual filme ganhou o primeiro Oscar de Melhor Filme?,Which film won the first Academy Award for Best Picture?
+questions.base:cinema_54.opt0,Metrópolis,Metropolis
+questions.base:cinema_54.opt1,Asas (Wings),Wings
+questions.base:cinema_54.opt2,O Cantor de Jazz,The Jazz Singer
+questions.base:cinema_54.opt3,Aurora,Sunrise
+questions.base:cinema_55,Qual atriz tem mais Oscars de atuação?,Which actress has won the most acting Oscars?
+questions.base:cinema_55.opt0,Bette Davis,Bette Davis
+questions.base:cinema_55.opt1,Ingrid Bergman,Ingrid Bergman
+questions.base:cinema_55.opt2,Katharine Hepburn,Katharine Hepburn
+questions.base:cinema_55.opt3,Meryl Streep,Meryl Streep
+questions.base:cinema_56,"Quem dirigiu ""Limite"" (1931), clássico do cinema mudo brasileiro?","Who directed ""Limite"" (1931), a classic of Brazilian silent film?"
+questions.base:cinema_56.opt0,Mário Peixoto,Mário Peixoto
+questions.base:cinema_56.opt1,Glauber Rocha,Glauber Rocha
+questions.base:cinema_56.opt2,Humberto Mauro,Humberto Mauro
+questions.base:cinema_56.opt3,Nelson Pereira dos Santos,Nelson Pereira dos Santos
+questions.base:games_51,"Quais foram os primeiros jogos Pokémon, lançados no Japão em 1996?","Which were the first Pokémon games, released in Japan in 1996?"
+questions.base:games_51.opt0,Gold e Silver,Gold and Silver
+questions.base:games_51.opt1,Red e Blue,Red and Blue
+questions.base:games_51.opt2,Red e Green,Red and Green
+questions.base:games_51.opt3,Yellow e Blue,Yellow and Blue
+questions.base:games_52,"Qual estúdio desenvolveu ""Dark Souls""?","Which studio developed ""Dark Souls""?"
+questions.base:games_52.opt0,Square Enix,Square Enix
+questions.base:games_52.opt1,Capcom,Capcom
+questions.base:games_52.opt2,FromSoftware,FromSoftware
+questions.base:games_52.opt3,Konami,Konami
+questions.base:games_53,Qual foi o último console de mesa lançado pela Sega?,What was the last home console released by Sega?
+questions.base:games_53.opt0,Dreamcast,Dreamcast
+questions.base:games_53.opt1,Mega Drive,Mega Drive (Genesis)
+questions.base:games_53.opt2,Master System,Master System
+questions.base:games_53.opt3,Saturn,Saturn
+questions.base:games_54,Qual era o nome original de Pac-Man no Japão?,What was Pac-Man's original name in Japan?
+questions.base:games_54.opt0,Puck Man,Puck Man
+questions.base:games_54.opt1,Munch Man,Munch Man
+questions.base:games_54.opt2,Paku Man,Paku Man
+questions.base:games_54.opt3,Pac-Chan,Pac-Chan
+questions.base:games_55,"Qual jogo de 1962, criado no MIT, foi um dos primeiros jogos de computador?","Which 1962 game, created at MIT, was one of the first computer games?"
+questions.base:games_55.opt0,Tennis for Two,Tennis for Two
+questions.base:games_55.opt1,Pong,Pong
+questions.base:games_55.opt2,Spacewar!,Spacewar!
+questions.base:games_55.opt3,OXO,OXO
+questions.base:games_56,"Quem compôs a trilha de ""Super Mario Bros."" (1985)?","Who composed the music of ""Super Mario Bros."" (1985)?"
+questions.base:games_56.opt0,Yoko Shimomura,Yoko Shimomura
+questions.base:games_56.opt1,Koji Kondo,Koji Kondo
+questions.base:games_56.opt2,Nobuo Uematsu,Nobuo Uematsu
+questions.base:games_56.opt3,Hirokazu Tanaka,Hirokazu Tanaka
+questions.base:sports_51,Em qual país o vôlei foi inventado?,In which country was volleyball invented?
+questions.base:sports_51.opt0,Brasil,Brazil
+questions.base:sports_51.opt1,Rússia,Russia
+questions.base:sports_51.opt2,Estados Unidos,United States
+questions.base:sports_51.opt3,Japão,Japan
+questions.base:sports_52,"Quem inventou o basquete, em 1891?","Who invented basketball, in 1891?"
+questions.base:sports_52.opt0,Walter Camp,Walter Camp
+questions.base:sports_52.opt1,Abner Doubleday,Abner Doubleday
+questions.base:sports_52.opt2,James Naismith,James Naismith
+questions.base:sports_52.opt3,William Morgan,William Morgan
+questions.base:sports_53,"No máximo, quantos sets tem uma partida masculina de simples em Grand Slam?","At most, how many sets are in a men's singles Grand Slam match?"
+questions.base:sports_53.opt0,5,5
+questions.base:sports_53.opt1,3,3
+questions.base:sports_53.opt2,4,4
+questions.base:sports_53.opt3,7,7
+questions.base:sports_54,Qual nadador foi o primeiro brasileiro a ganhar ouro olímpico na natação?,Who was the first Brazilian to win an Olympic gold medal in swimming?
+questions.base:sports_54.opt0,Gustavo Borges,Gustavo Borges
+questions.base:sports_54.opt1,César Cielo,César Cielo
+questions.base:sports_54.opt2,Thiago Pereira,Thiago Pereira
+questions.base:sports_54.opt3,Bruno Fratus,Bruno Fratus
+questions.base:sports_55,"Em qual cidade foram os primeiros Jogos Olímpicos de Inverno, em 1924?","In which city were the first Winter Olympics held, in 1924?"
+questions.base:sports_55.opt0,Lake Placid,Lake Placid
+questions.base:sports_55.opt1,Oslo,Oslo
+questions.base:sports_55.opt2,St. Moritz,St. Moritz
+questions.base:sports_55.opt3,Chamonix,Chamonix
+questions.base:sports_56,Qual foi a primeira brasileira a ganhar ouro olímpico numa prova individual?,Who was the first Brazilian woman to win an individual Olympic gold medal?
+questions.base:sports_56.opt0,Sarah Menezes,Sarah Menezes
+questions.base:sports_56.opt1,Maurren Maggi,Maurren Maggi
+questions.base:sports_56.opt2,Daiane dos Santos,Daiane dos Santos
+questions.base:sports_56.opt3,Rebeca Andrade,Rebeca Andrade
+questions.base:sql_51,"Qual função de janela numera as linhas sem repetir números, mesmo com empate?","Which window function numbers rows without repeating numbers, even on ties?"
+questions.base:sql_51.opt0,NTILE(),NTILE()
+questions.base:sql_51.opt1,RANK(),RANK()
+questions.base:sql_51.opt2,DENSE_RANK(),DENSE_RANK()
+questions.base:sql_51.opt3,ROW_NUMBER(),ROW_NUMBER()
+questions.base:sql_52,Qual palavra-chave inicia uma CTE (expressão de tabela comum)?,Which keyword starts a CTE (common table expression)?
+questions.base:sql_52.opt0,WITH,WITH
+questions.base:sql_52.opt1,TEMP,TEMP
+questions.base:sql_52.opt2,DEFINE,DEFINE
+questions.base:sql_52.opt3,USING,USING
+questions.base:sql_53,"Com os valores 10, 20, 20, 30, qual é o DENSE_RANK() do 30 em ordem crescente?","With the values 10, 20, 20, 30, what is the DENSE_RANK() of 30 in ascending order?"
+questions.base:sql_53.opt0,4,4
+questions.base:sql_53.opt1,3,3
+questions.base:sql_53.opt2,1,1
+questions.base:sql_53.opt3,2,2
+questions.base:sql_54,"No padrão SQL, qual nível de isolamento impede leituras fantasmas?","In the SQL standard, which isolation level prevents phantom reads?"
+questions.base:sql_54.opt0,READ COMMITTED,READ COMMITTED
+questions.base:sql_54.opt1,READ UNCOMMITTED,READ UNCOMMITTED
+questions.base:sql_54.opt2,REPEATABLE READ,REPEATABLE READ
+questions.base:sql_54.opt3,SERIALIZABLE,SERIALIZABLE
+questions.base:sql_55,Qual forma normal elimina as dependências transitivas?,Which normal form removes transitive dependencies?
+questions.base:sql_55.opt0,1FN,1NF
+questions.base:sql_55.opt1,2FN,2NF
+questions.base:sql_55.opt2,3FN,3NF
+questions.base:sql_55.opt3,4FN,4NF
+questions.base:java_51,Qual interface funcional recebe um valor e devolve um boolean?,Which functional interface takes a value and returns a boolean?
+questions.base:java_51.opt0,Consumer,Consumer
+questions.base:java_51.opt1,Runnable,Runnable
+questions.base:java_51.opt2,Supplier,Supplier
+questions.base:java_51.opt3,Predicate,Predicate
+questions.base:java_52,Qual modificador garante que as threads vejam o valor mais recente de uma variável?,Which modifier guarantees threads see the latest value of a variable?
+questions.base:java_52.opt0,final,final
+questions.base:java_52.opt1,transient,transient
+questions.base:java_52.opt2,static,static
+questions.base:java_52.opt3,volatile,volatile
+questions.base:java_53,Qual modificador impede que um campo seja serializado?,Which modifier keeps a field from being serialized?
+questions.base:java_53.opt0,volatile,volatile
+questions.base:java_53.opt1,transient,transient
+questions.base:java_53.opt2,static,static
+questions.base:java_53.opt3,final,final
+questions.base:java_54,Qual é o tamanho de um long em Java?,What is the size of a long in Java?
+questions.base:java_54.opt0,16 bits,16 bits
+questions.base:java_54.opt1,64 bits,64 bits
+questions.base:java_54.opt2,32 bits,32 bits
+questions.base:java_54.opt3,128 bits,128 bits
+questions.base:java_55,Qual é o resultado de Integer.valueOf(127) == Integer.valueOf(127)?,What is the result of Integer.valueOf(127) == Integer.valueOf(127)?
+questions.base:java_55.opt0,NullPointerException,NullPointerException
+questions.base:java_55.opt1,true,true
+questions.base:java_55.opt2,false,false
+questions.base:java_55.opt3,Erro de compilação,Compile error
+questions.base:java_56,"Com double, qual é o resultado de 0.1 + 0.2 == 0.3?","With doubles, what is the result of 0.1 + 0.2 == 0.3?"
+questions.base:java_56.opt0,ArithmeticException,ArithmeticException
+questions.base:java_56.opt1,Erro de compilação,Compile error
+questions.base:java_56.opt2,true,true
+questions.base:java_56.opt3,false,false
+questions.base:java_57,Em qual versão do Java os records se tornaram um recurso definitivo?,In which Java version did records become a final feature?
+questions.base:java_57.opt0,Java 8,Java 8
+questions.base:java_57.opt1,Java 11,Java 11
+questions.base:java_57.opt2,Java 16,Java 16
+questions.base:java_57.opt3,Java 21,Java 21
+questions.base:logic_51,"Qual é a negação de ""Todos os gatos são pretos""?","What is the negation of ""All cats are black""?"
+questions.base:logic_51.opt0,Nenhum gato é preto,No cat is black
+questions.base:logic_51.opt1,Todos os gatos são brancos,All cats are white
+questions.base:logic_51.opt2,Algum gato é preto,Some cat is black
+questions.base:logic_51.opt3,Algum gato não é preto,Some cat is not black
+questions.base:logic_52,"Qual é a contrapositiva de ""Se chove, então a rua molha""?","What is the contrapositive of ""If it rains, the street gets wet""?"
+questions.base:logic_52.opt0,"Se a rua molha, então chove","If the street is wet, it rains"
+questions.base:logic_52.opt1,Chove e a rua não molha,It rains and the street isn't wet
+questions.base:logic_52.opt2,"Se a rua não molha, então não chove","If the street isn't wet, it doesn't rain"
+questions.base:logic_52.opt3,"Se não chove, então a rua não molha","If it doesn't rain, the street isn't wet"
+questions.base:logic_53,Quantos subconjuntos tem um conjunto de 4 elementos?,How many subsets does a set with 4 elements have?
+questions.base:logic_53.opt0,16,16
+questions.base:logic_53.opt1,24,24
+questions.base:logic_53.opt2,8,8
+questions.base:logic_53.opt3,4,4
+questions.base:logic_54,Qual é o resultado de 1 << 3 (deslocamento de bits)?,What is the result of 1 << 3 (bit shift)?
+questions.base:logic_54.opt0,16,16
+questions.base:logic_54.opt1,4,4
+questions.base:logic_54.opt2,3,3
+questions.base:logic_54.opt3,8,8
+questions.base:logic_55,Qual é a complexidade do Bubble Sort no pior caso?,What is the worst-case complexity of Bubble Sort?
+questions.base:logic_55.opt0,O(n²),O(n²)
+questions.base:logic_55.opt1,O(log n),O(log n)
+questions.base:logic_55.opt2,O(n),O(n)
+questions.base:logic_55.opt3,O(n log n),O(n log n)
+questions.base:logic_56,"No máximo, quantas comparações a busca binária faz numa lista ordenada de 1.000 itens?","At most, how many comparisons does binary search make in a sorted list of 1,000 items?"
+questions.base:logic_56.opt0,100,100
+questions.base:logic_56.opt1,10,10
+questions.base:logic_56.opt2,500,500
+questions.base:logic_56.opt3,32,32
+questions.base:logic_57,"Qual é o resultado de 5 ^ 3, sendo ^ o XOR bit a bit?","What is 5 ^ 3, with ^ as bitwise XOR?"
+questions.base:logic_57.opt0,6,6
+questions.base:logic_57.opt1,125,125
+questions.base:logic_57.opt2,8,8
+questions.base:logic_57.opt3,2,2
+questions.base:logic_58,"""Se P, então Q"" só é falsa quando...","""If P, then Q"" is false only when..."
+questions.base:logic_58.opt0,P é verdadeiro e Q é falso,P is true and Q is false
+questions.base:logic_58.opt1,P e Q são falsos,P and Q are both false
+questions.base:logic_58.opt2,P é falso e Q é verdadeiro,P is false and Q is true
+questions.base:logic_58.opt3,P e Q são verdadeiros,P and Q are both true

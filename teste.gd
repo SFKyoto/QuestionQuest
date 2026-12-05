@@ -2,59 +2,72 @@ extends Node
 ## Simulação sem tela: joga runs inteiras pelo mapa para conferir regras e balanceamento.
 ## Rode a cena teste.tscn (F6) e veja a aba Saída.
 
-## Runs por perfil. Para medir com mais precisão, rode com: -- --runs=200
+## Runs por bot. Para medir com mais precisão, rode com: -- --runs=200
+## Outras opções (depois de --): --bots=mat,jack (só esses) · --bots-only (pula os testes
+## de regra) · --verbose (mostra luta por luta da primeira run) · --compare-builds (cada
+## build inicial com a Bia).
 const RUNS := 20
 ## Chance de acertar por tier efetivo da pergunta (QuestionBank.tier): um jogador que
 ## estuda acerta quase todas as fáceis e erra mais as difíceis.
-const ACCURACY_BY_TIER := {1: 0.85, 2: 0.7, 3: 0.5}
+const ACCURACY_BY_TIER := {1: 0.85, 2: 0.75, 3: 0.65, 4: 0.5, 5: 0.35}
 const VERBOSE_RUNS := 1   # quantas runs mostrar luta por luta
-## Perfis: "aleatorio" guarda o que couber; "build" escolhe dois elementos (um que gera
-## o outro) e só fica com itens deles, trocando os de fora quando falta espaço.
-const PROFILES := ["aleatorio", "build"]
-## Como uma pessoa: só entra numa elite opcional com pelo menos esta fração da vida.
-const ELITE_MIN_HP := 0.7
+## Arquétipos de jogador (sim_bots.gd): Randy, Fernando, Bia, Mat, Jack, Duda e Olga.
+const SimBots = preload("res://sim_bots.gd")
 
 var _stats := {}
-var _profile := "aleatorio"
-var _focus: Array = []        # elementos da build (perfil "build")
-var _start_build := ""        # build inicial das runs ("" = a padrão)
+var _bot                      # o bot da vez (sim_bots.gd)
+var _start_build := ""        # build inicial das runs ("" = a do bot)
+var _summary := []            # uma linha por bot, para a tabela do fim
+var _accuracy := ACCURACY_BY_TIER   # chance de acerto por tier (--accuracy= troca)
 
 
 func _ready() -> void:
 	QuestionStats.persist = false   # respostas simuladas não entram no user://stats.json
 	Profile.persist = false         # nem no perfil (builds desbloqueadas)
 	Profile.reset()
+	var args := OS.get_cmdline_user_args()
 	print("Avisos: ", Registry.warnings)
-	_check_question_rotation()
-	_check_intents()
-	_check_maps()
+	if not "--bots-only" in args:
+		_check_question_rotation()
+		_check_intents()
+		_check_maps()
 
 	var runs := RUNS
-	for arg in OS.get_cmdline_user_args():
+	var bots: Array = SimBots.BOTS.keys()
+	for arg in args:
 		if arg.begins_with("--runs="):
 			runs = int(arg.get_slice("=", 1))
-	print("\nAcerto por tier: %s" % [ACCURACY_BY_TIER])
-	if "--compare-builds" in OS.get_cmdline_user_args():
-		# cada build inicial com o perfil "build" (foco nos 2 elementos mais comuns do deck dela)
+		elif arg.begins_with("--accuracy="):          # mesma chance em todos os tiers (ex.: 0.95)
+			var a := float(arg.get_slice("=", 1))
+			_accuracy = {1: a, 2: a, 3: a, 4: a, 5: a}
+		elif arg == "--legacy-damage":                 # conta de dano até a 0.5.0 (multiplicava)
+			Battle.legacy_multiply = true
+		elif arg.begins_with("--bots="):
+			bots = Array(arg.get_slice("=", 1).split(",")).filter(func(b): return SimBots.BOTS.has(b))
+	print("\nAcerto por tier: %s" % [_accuracy])
+	if "--compare-builds" in args:
+		# cada build inicial com a Bia (foco nos 2 elementos que se ajudam do deck dela)
 		for b in Registry.all("builds"):
 			_start_build = b.id
-			_simulate_profile("build", runs)
+			_simulate_profile("bia", runs)
 		_start_build = ""
-		return
-	for profile in PROFILES:
-		_simulate_profile(profile, runs)
+	else:
+		for bot_id in bots:
+			_simulate_profile(bot_id, runs)
+	_print_summary()
 
 
-func _simulate_profile(profile: String, runs: int) -> void:
-	_profile = profile
+func _simulate_profile(bot_id: String, runs: int) -> void:
 	_stats = {"rests": 0, "shops": 0, "bought": 0, "rewards": 0, "lost": 0, "fights": 0,
 		"below_half": 0, "below_quarter": 0, "answers": 0, "correct": 0, "status_damage": {},
 		"cursed": 0, "items": 0, "zones": 0, "damage": 0, "elites": 0}
 	Status.reactions = {}
 	var deaths := {}      # "zona X" -> quantas runs morreram ali
 	var wins := 0
+	_bot = SimBots.create(bot_id, _stats, _accuracy)
+	var started := Time.get_ticks_msec()
 	for r in runs:
-		var result := _simulate_run(r < VERBOSE_RUNS and profile == PROFILES[0])
+		var result := _simulate_run(r < VERBOSE_RUNS and "--verbose" in OS.get_cmdline_user_args())
 		if result == "won":
 			wins += 1
 		else:
@@ -65,15 +78,31 @@ func _simulate_profile(profile: String, runs: int) -> void:
 			if item.affixes.any(func(a): return ItemFactory.points_of(a) < 0):
 				_stats.cursed += 1
 	var p := float(wins) / runs
-	var margin := 1.96 * sqrt(p * (1.0 - p) / runs) if runs > 0 else 0.0
-	print("\n== Perfil %s%s: %d runs, %d vitórias = %d%% (faixa %d%% a %d%%)" % [profile,
+	# faixa de 95% (intervalo de Wilson): onde a taxa real provavelmente está, com tão poucas
+	# runs; funciona também com 0 ou todas as vitórias (3 de 3 dá 44% a 100%)
+	var z := 1.96
+	var center := (p + z * z / (2.0 * runs)) / (1.0 + z * z / runs)
+	var margin := z * sqrt(p * (1.0 - p) / runs + z * z / (4.0 * runs * runs)) / (1.0 + z * z / runs)
+	var early := 0
+	for k in deaths:
+		if k in ["zona 1", "zona 2"]:
+			early += deaths[k]
+	_summary.append({"name": _bot.display_name() + ((" · " + _start_build.get_slice(":", 1)) if _start_build != "" else ""),
+		"win": roundi(p * 100), "low": maxi(0, roundi((center - margin) * 100)), "high": mini(100, roundi((center + margin) * 100)),
+		"zones": float(_stats.zones) / runs, "early": roundi(100.0 * early / maxi(runs - wins, 1)),
+		"status": 0, "secs": (Time.get_ticks_msec() - started) / 1000.0})
+	print("\n== %s%s: %d runs, %d vitórias = %d%% (faixa %d%% a %d%%)" % [_bot.display_name(),
 		(" · build " + _start_build.get_slice(":", 1)) if _start_build != "" else "", runs, wins,
-		roundi(p * 100), maxi(0, roundi((p - margin) * 100)), mini(100, roundi((p + margin) * 100))])
+		roundi(p * 100), maxi(0, roundi((center - margin) * 100)), mini(100, roundi((center + margin) * 100))])
 	print("  acerto real %d%% · lutas %d · vida mínima < 50%% em %d%% das lutas, < 25%% em %d%%" % [
 		roundi(100.0 * _stats.correct / maxi(_stats.answers, 1)), _stats.fights,
 		roundi(100.0 * _stats.below_half / maxi(_stats.fights, 1)), roundi(100.0 * _stats.below_quarter / maxi(_stats.fights, 1))])
 	print("  descansos %d · lojas %d · comprados %d · recompensas %d · não couberam %d · zonas por run %.1f" % [
 		_stats.rests, _stats.shops, _stats.bought, _stats.rewards, _stats.lost, float(_stats.zones) / runs])
+	var ef := maxi(int(_stats.get("early_fights", 0)), 1)
+	print("  zonas 1-2, por luta: dano causado %.0f · dano tomado %.1f · turnos %.1f (%d lutas)" % [
+		float(_stats.get("early_dealt", 0)) / ef, float(_stats.get("early_taken", 0)) / ef,
+		float(_stats.get("early_turns", 0)) / ef, ef])
 	print("  itens amaldiçoados na mochila final: %d de %d · elites enfrentadas por run: %.1f" % [
 		_stats.cursed, _stats.items, float(_stats.elites) / runs])
 	var keys := deaths.keys()
@@ -84,7 +113,21 @@ func _simulate_profile(profile: String, runs: int) -> void:
 		from_status += _stats.status_damage[id]
 	print("  dano de status: %d%% do dano nos inimigos (%s)" % [
 		roundi(100.0 * from_status / maxi(_stats.damage, 1)), _top(_stats.status_damage, 8)])
+	_summary[-1].status = roundi(100.0 * from_status / maxi(_stats.damage, 1))
+	if not _bot.focus.is_empty():
+		print("  foco da build: %s (última run)" % "+".join(_bot.focus))
 	print("  fusões e cancelamentos (stacks): %s" % _top(Status.reactions, 10))
+
+
+## Tabela final: um bot por linha, para comparar os arquétipos.
+func _print_summary() -> void:
+	if _summary.size() < 2:
+		return
+	print("\n== Comparação dos bots (acerto por tier: %s)" % [_accuracy])
+	print("  %-30s %8s %12s %6s %12s %7s %7s" % ["bot", "vitória", "faixa", "zonas", "mortes z1-2", "status", "tempo"])
+	for row in _summary:
+		print("  %-30s %7d%% %5d%%–%3d%% %6.1f %11d%% %6d%% %6.0fs" % [row.name, row.win, row.low, row.high,
+			row.zones, row.early, row.status, row.secs])
 
 
 ## "a 30, b 12, ..." com as maiores primeiro, sem o "base:".
@@ -142,6 +185,7 @@ func _check_question_rotation() -> void:
 			problems.append("%s: não preferiu a pergunta nunca vista" % element)
 	QuestionStats.reset()
 	print("Rotação de perguntas: ", "ok" if problems.is_empty() else problems)
+	_check_tier_shift()
 	_check_personal_difficulty()
 	_check_max_hp_sync()
 	_check_stored_gems()
@@ -1784,11 +1828,49 @@ func _check_max_hp_sync() -> void:
 	print("Vida máxima: ", "ok" if problems.is_empty() else problems)
 
 
+## Tier da carta: a pergunta vem do tier dela enquanto houver nova; esgotado, vem de um
+## tier vizinho (acima ou abaixo), e só essa diferença mexe no dano (±15% por tier).
+func _check_tier_shift() -> void:
+	var problems := []
+	QuestionStats.reset()
+	var card := {"tier": 2}                        # rara: pede ★★★
+	for element in Elements.ALL:
+		var pool := QuestionBank.pool_for_element(element)
+		var same := pool.filter(func(q): return QuestionBank.tier(q) == 3)
+		if same.is_empty():
+			continue
+		var asked := {}
+		for i in same.size():
+			var q := QuestionBank.pick(element, QuestionBank.card_tier(card), asked)
+			if QuestionBank.shift(card, q) != 0:
+				problems.append("%s: saiu ★%d com ★★★ ainda disponível" % [element, QuestionBank.tier(q)])
+				break
+			asked[q.id] = i
+		var next := QuestionBank.pick(element, QuestionBank.card_tier(card), asked)
+		if absi(QuestionBank.shift(card, next)) != 1:
+			problems.append("%s: esgotado o ★★★, veio ★%d (esperado ★★ ou ★★★★)" % [element, QuestionBank.tier(next)])
+	# a conta: +1 tier dá +15%, −1 dá −15%, 0 não entra
+	var battle := Battle.new({"enemies": ["base:empty_armor"], "kind": "fight"}, Game.backpack)
+	var attacks := (battle.hand + battle.draw_pile).filter(
+		func(c): return c.target == "enemy" and c.hit.get("damage", 0) > 0)
+	var attack: Dictionary = attacks[0] if not attacks.is_empty() else {}
+	if not attack.is_empty():
+		var e: Enemy = battle.enemies[0]
+		for shift in [-1, 0, 1]:
+			var calc: Dictionary = battle.damage_calc(attack, e, attack.hit, true, shift)
+			var question_bonus: Array = calc.bonuses.filter(func(b): return b.name == tr("battle.calc.question") % shift)
+			if shift == 0 and not question_bonus.is_empty():
+				problems.append("bônus de pergunta no tier da carta")
+			if shift != 0 and (question_bonus.is_empty() or not is_equal_approx(question_bonus[0].pct, 0.15 * shift)):
+				problems.append("shift %d: bônus %s" % [shift, question_bonus])
+	print("Tier da carta: ", "ok" if problems.is_empty() else problems)
+
+
 ## Camada pessoal: confere a fórmula com a tabela do design e os casos extremos.
 func _check_personal_difficulty() -> void:
 	var problems := []
 	var q: Dictionary = {}
-	for d in [1, 2, 3]:
+	for d in range(1, QuestionBank.MAX_TIER + 1):
 		var found := Registry.all("questions").filter(func(x): return int(x.get("difficulty", 1)) == d)
 		if found.is_empty():
 			continue
@@ -1796,10 +1878,11 @@ func _check_personal_difficulty() -> void:
 		QuestionStats.reset()
 		if QuestionBank.tier(q) != d:
 			problems.append("sem dados, difficulty %d deu tier %d" % [d, QuestionBank.tier(q)])
-	# difficulty 1 errada 6 vezes: s = 0,325; m_f = 0,675·0,80 = 0,54 -> ★★ (sobe 1)
-	# difficulty 3 certa 20 vezes: s = 0,5; m_f = 0,5·0,30 + 0,5 = 0,65 -> ★★ (desce 1)
-	# difficulty 3 certa 1000 vezes: s -> 0,65; m_f ≈ 0,35·0,30 + 0,65 = 0,755 -> ★
-	var cases := [[1, 6, false, 2], [3, 20, true, 2], [3, 1000, true, 1], [2, 3, true, 2]]
+	# difficulty 1 errada 6 vezes: s = 0,325; m_f = 0,675·0,85 = 0,574 -> ★★★ (sobe 2)
+	# difficulty 5 certa 6 vezes: m_f = 0,675·0,25 + 0,325 = 0,494 -> ★★★ (desce 2)
+	# difficulty 5 certa 1000 vezes: s -> 0,65; m_f ≈ 0,354·0,25 + 0,646 = 0,735 -> ★★ (o global segura)
+	# difficulty 2 certa 3 vezes: s = 0,217; m_f = 0,783·0,70 + 0,217 = 0,765 -> ★★ (ainda)
+	var cases := [[1, 6, false, 3], [5, 6, true, 3], [5, 1000, true, 2], [2, 3, true, 2]]
 	for c in cases:
 		var found := Registry.all("questions").filter(func(x): return int(x.get("difficulty", 1)) == c[0])
 		if found.is_empty():
@@ -1894,96 +1977,59 @@ func _map_problems(map: LayeredMap, single_top: bool) -> Array:
 
 
 func _simulate_run(verbose: bool) -> String:
-	Game.new_run(_start_build)             # os itens iniciais já começam na mochila
-	var first: String = Elements.ALL.pick_random()
-	_focus = [first, Elements.GENERATES[first]]
-	if _start_build != "":                 # build escolhida: foca nos elementos que ela já tem
-		var counts := {}
-		for card in Deck.build(Game.backpack):
-			counts[card.element] = counts.get(card.element, 0) + 1
-		var order := counts.keys()
-		order.sort_custom(func(a, b): return counts[a] > counts[b])
-		_focus = order.slice(0, 2)
-
-	Game.choose_zone(Game.world.available().pick_random())
+	Game.new_run(_bot.start_build(_start_build))   # os itens iniciais já começam na mochila
+	_bot.setup()
+	Game.choose_zone(_bot.pick_zone(Game.world.available()))
 	_stats.zones += 1
 	while true:
-		Game.choose_node(_pick_node(Game.zone_map.available()))   # anda: o chão some
+		Game.choose_node(_bot.pick_node(Game.zone_map.available()))   # anda: o chão some
 		match Game.current_node().kind:
 			"rest":
-				_visit_rest()
+				_bot.visit_rest()
 				continue
 			"shop":
-				_visit_shop()
+				_bot.visit_shop()
 				continue
 		var battle := Battle.new(Game.next_encounter(), Game.backpack, Game.enemy_scale())
-		_play(battle)
+		var hp_start := Game.player_hp
+		var min_hp: int = _bot.play(battle)
+		_count_fight(battle, min_hp)
+		if Game.zone_number() <= 2:                 # comparar com o profile.json de quem joga
+			_stats.early_fights = _stats.get("early_fights", 0) + 1
+			_stats.early_taken = _stats.get("early_taken", 0) + maxi(0, hp_start - maxi(Game.player_hp, 0))
+			_stats.early_dealt = _stats.get("early_dealt", 0) + battle.enemies.reduce(func(a, e): return a + e.max_hp - maxi(e.hp, 0), 0)
+			_stats.early_turns = _stats.get("early_turns", 0) + battle.turn
 		if verbose:
 			print("Zona %d (%s) andar %d %s: %s -> %s em %d turnos | vida %d/%d | ouro %d" % [
 				Game.zone_number(), "+".join(Game.current_zone().elements), Game.floor_number(),
 				Game.current_node().kind, Encounters.enemy_names(Game.next_encounter()),
 				battle.state(), battle.turn, maxi(Game.player_hp, 0), Game.max_hp(), Game.gold()])
 		if battle.state() != "won":
+			if "--deaths" in OS.get_cmdline_user_args():
+				var deck := Deck.build(Game.backpack)
+				var left := battle.enemies.map(func(e): return "%s %d/%d" % [e.display_name(), maxi(e.hp, 0), e.max_hp])
+				print("  morte: zona %d (nível %d) andar %d %s · %d turnos · entrou com %d de vida · vida máx %d · deck %d cartas, poder médio %.1f, itens %d · gemas soltas %d · inimigos: %s" % [
+					Game.zone_number(), int(Game.current_zone().get("level", 0)), Game.floor_number(), Game.current_node().kind,
+					battle.turn, hp_start, Game.max_hp(), deck.size(),
+					deck.reduce(func(a, c): return a + float(c.power), 0.0) / maxi(deck.size(), 1),
+					Game.backpack.items.size(), Game.backpack.items.filter(func(i): return i.is_gem()).size(), ", ".join(left)])
 			return "zona %d andar %d" % [Game.zone_number(), Game.floor_number()]
 		var result := Game.finish_fight()
 		if result.next == "victory":
 			return "won"
-		# recompensa: as opções flutuam no chão; guarda as primeiras que couberem
-		# (o jogo sorteia, então é aleatório) e as outras somem
+		# recompensa: as opções flutuam; o bot guarda o que quer do chão e escolhe as opções
 		_stats.rewards += 1
-		_store_floor()
-		_take_offers()
+		_bot.store_floor()
+		_bot.take_offers()
 		Game.end_reward()
 		if result.next == "world_map":
-			Game.choose_zone(Game.world.available().pick_random())
+			Game.choose_zone(_bot.pick_zone(Game.world.available()))
 			_stats.zones += 1
 	return "?"
 
 
-## Descanso: cura se estiver abaixo de 60% da vida; senão, treina.
-func _visit_rest() -> void:
-	Game.rest("heal" if Game.player_hp < Game.max_hp() * 0.6 else "train")
-	_stats.rests += 1
-
-
-## Loja: cura se estiver mal, compra o item mais caro que der e guarda na mochila.
-func _visit_shop() -> void:
-	_stats.shops += 1
-	while Game.player_hp < Game.max_hp() * 0.5 and Game.buy_heal():
-		pass
-	var stock := Game.shop_stock().filter(func(e): return not e.sold and e.price <= Game.gold() \
-		and (_profile != "build" or _in_focus(e.item)))
-	stock.sort_custom(func(a, b): return a.price > b.price)
-	if not stock.is_empty() and Game.buy(stock[0]):
-		_stats.bought += 1
-	# mochila maior quando sobra ouro (como um jogador que perde itens por falta de espaço)
-	if Game.expansion_price() > 0 and Game.gold() >= Game.expansion_price() + 40 and Game.buy_expansion():
-		_stats.expanded = _stats.get("expanded", 0) + 1
-	_store_floor()
-
-
-func _play(battle: Battle) -> void:
-	var min_hp := Game.player_hp
-	while battle.state() == "ongoing" and battle.turn < 60:
-		var played := true
-		while played:
-			played = false
-			for card in battle.hand.duplicate():
-				var alive := battle.alive_enemies()
-				var target = alive[0] if card.target == "enemy" and not alive.is_empty() else null
-				if battle.can_play(card, target):
-					var q := battle.pick_question(card)
-					var tier := QuestionBank.tier(q) if not q.is_empty() else 2
-					var correct := randf() < float(ACCURACY_BY_TIER.get(tier, 0.7))
-					_stats.answers += 1
-					_stats.correct += int(correct)
-					battle.play(card, target, q, correct)
-					min_hp = mini(min_hp, Game.player_hp)
-					played = true
-					break
-		if battle.state() == "ongoing":
-			battle.end_turn()
-			min_hp = mini(min_hp, Game.player_hp)
+## Contadores de uma luta: vida mínima, dano de status e dano total nos inimigos.
+func _count_fight(battle: Battle, min_hp: int) -> void:
 	_stats.fights += 1
 	if min_hp < Game.max_hp() * 0.5:
 		_stats.below_half += 1
@@ -1993,67 +2039,3 @@ func _play(battle: Battle) -> void:
 		_stats.status_damage[id] = int(_stats.status_damage.get(id, 0)) + battle.status_damage[id]
 	for e in battle.enemies:
 		_stats.damage += e.max_hp - maxi(e.hp, 0)
-
-
-## O item tem carta de algum elemento da build? (moedas e gemas sempre servem)
-func _in_focus(item: Item) -> bool:
-	if item == null or item.is_gold() or item.is_gem() or item.is_relic():
-		return true
-	return item.elements().any(func(e): return e in _focus)
-
-
-## Guarda na mochila o que couber do chão (moedas juntam nas pilhas), como um jogador faria.
-## O que não couber se perde quando ele andar.
-func _store_floor() -> void:
-	for item in Game.floor_area.items.duplicate():
-		if not item in Game.floor_area.items:
-			continue                              # opção de recompensa que já sumiu
-		if _profile == "build" and not _in_focus(item):
-			continue                              # a build ignora o que é de fora
-		Game.floor_area.remove(item)
-		var placed := Game.backpack.auto_place(item)
-		if not placed and _profile == "build":
-			placed = _make_room_for(item)
-		if not placed:
-			if item.count > 0:
-				Game.floor_area.place(item, item.floor_pos)
-			_stats.lost += 1
-		Game.claim_rewards()
-	Game.sync_max_hp()
-
-
-## Perfil "build": tira da mochila itens de fora dos elementos dela até o novo caber.
-## O que sai vai para o chão e some quando ele andar.
-func _make_room_for(item: Item) -> bool:
-	for other in Game.backpack.items.duplicate():
-		if _in_focus(other):
-			continue
-		Game.backpack.remove(other)
-		Game.floor_area.auto_place(other)
-		if Game.backpack.auto_place(item):
-			return true
-	return false
-
-
-## Próximo nó: ao acaso, mas elite só com vida alta (senão evita, se houver outra opção).
-func _pick_node(options: Array) -> Dictionary:
-	var healthy := Game.player_hp >= Game.max_hp() * ELITE_MIN_HP
-	var allowed := options.filter(func(n): return healthy or n.kind != "elite")
-	var node: Dictionary = (allowed if not allowed.is_empty() else options).pick_random()
-	if node.kind == "elite":
-		_stats.elites += 1
-	return node
-
-
-## Escolha de recompensa: guarda opções na mochila até o limite (a build só as dela).
-func _take_offers() -> void:
-	for option in Game.offer_area.items.duplicate():
-		if Game.picks_left() <= 0:
-			return
-		if _profile == "build" and not _in_focus(option):
-			continue
-		if Game.backpack.auto_place(option) or (_profile == "build" and _make_room_for(option)):
-			Game.take_option(option)
-		else:
-			_stats.lost += 1
-	Game.sync_max_hp()

@@ -58,7 +58,7 @@ func show_damage(target: Enemy) -> void:
 	if battle == null or int(card.hit.get("damage", 0)) <= 0 or Elements.of_card(card).size() > 1:
 		_effect.text = printed
 		return
-	var calc := battle.damage_calc(card, target, card.hit, true, 1, true)
+	var calc := battle.damage_calc(card, target, card.hit, true, 0, true)
 	var base := int(card.hit.damage + card.power)
 	var color := UP if calc.per_hit > base else DOWN if calc.per_hit < base else ""
 	_effect.text = Deck.effect_text(card, card.power, calc.per_hit, color)

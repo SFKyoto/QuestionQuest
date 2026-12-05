@@ -21,7 +21,7 @@ extends RefCounted
 
 const HAND_SIZE := 5
 const GENERATION_BONUS := 1.25   # carta que segue o ciclo de geração da anterior
-const DIFFICULTY_BONUS := 0.25   # por nível de dificuldade acima de 1
+const TIER_SHIFT_BONUS := 0.15   # por tier da pergunta acima (+) ou abaixo (−) do da carta
 const COMBO_BONUS := 2           # dano extra por acerto seguido
 
 var bag: Backpack
@@ -37,6 +37,9 @@ var question_element := ""      # elemento da última pergunta sorteada (multiel
 var player_status := {}  # Veneno, Fraco, Vulnerável, Força do jogador (ver Status)
 var turn := 0
 var status_damage := {} # id do status -> dano causado nesta luta (relatórios)
+## Só para a simulação (--legacy-damage): bônus percentuais multiplicando, como até a
+## 0.5.0, para comparar com quem jogou aquela versão.
+static var legacy_multiply := false
 var _hits_taken := {}    # dono (Enemy ou PLAYER) -> golpes levados neste turno (Erosão)
 const PLAYER := "player"
 var messages: Array = [] # histórico legível para a tela
@@ -308,12 +311,13 @@ func can_play(card: Dictionary, target) -> bool:
 	return target == null
 
 
-## Pergunta para a carta: tópico do elemento, tier efetivo pedido = tier da carta + 1
-## (QuestionBank.tier: padrão do pacote ajustado pelo desempenho do jogador).
+## Pergunta para a carta: tópico do elemento, no tier da carta (QuestionBank.card_tier:
+## raridade + 1). Sem pergunta nova nesse tier, vem uma de um tier acima ou abaixo, que
+## dá bônus ou penalidade no dano (QuestionBank.shift).
 ## Evita as que já saíram na run (Game.asked_questions), não só nesta luta.
 func pick_question(card: Dictionary) -> Dictionary:
 	question_element = Elements.of_card(card).pick_random()       # multielemental: qualquer um dos dois
-	var q := QuestionBank.pick(question_element, card.tier + 1, Game.asked_questions)
+	var q := QuestionBank.pick(question_element, QuestionBank.card_tier(card), Game.asked_questions)
 	if not q.is_empty():
 		Game.mark_asked(q.id)
 	return q
@@ -431,11 +435,11 @@ func _targets(card: Dictionary, target, effect: Dictionary) -> Array:
 ##          × (1 + elemento + ciclo + pergunta + skills % + status %)
 ## Multielemental: cada parte usa o bônus de elemento dela.
 ## target null = sem alvo (prévia na mão: sem elemento nem status do inimigo).
-## tier = dificuldade da pergunta (1 = sem bônus). preview = a prévia da carta: conta o
+## shift = tiers da pergunta acima (+) ou abaixo (−) do da carta (0 = sem bônus). preview = a prévia da carta: conta o
 ## combo como se a resposta fosse certa e ignora skills de sorte.
 ## Devolve {per_hit, base, adds: [{name, value}], bonuses: [{name, pct}], mult}.
 func damage_calc(card: Dictionary, target: Enemy, effect: Dictionary, correct: bool,
-		tier := 1, preview := false) -> Dictionary:
+		shift := 0, preview := false) -> Dictionary:
 	var base := float(effect.get("damage", 0))
 	var adds := []
 	var bonuses := []
@@ -452,8 +456,8 @@ func damage_calc(card: Dictionary, target: Enemy, effect: Dictionary, correct: b
 			adds.append({"name": tr("battle.calc.combo"), "value": COMBO_BONUS * (now - 1)})
 		if generates(card):
 			bonuses.append({"name": tr("battle.calc.cycle"), "pct": GENERATION_BONUS - 1.0})
-		if tier > 1:
-			bonuses.append({"name": tr("battle.calc.question") % tier, "pct": DIFFICULTY_BONUS * (tier - 1)})
+		if shift != 0:
+			bonuses.append({"name": tr("battle.calc.question") % shift, "pct": TIER_SHIFT_BONUS * shift})
 		var ctx := {"card": card, "enemy": target, "combo": now, "damage": 0.0, "pct": 0.0,
 			"adds": [], "bonuses": [], "preview": preview}
 		Skills.trigger("calc_damage", ctx, bag)
@@ -464,8 +468,10 @@ func damage_calc(card: Dictionary, target: Enemy, effect: Dictionary, correct: b
 	for b in Status.damage_bonuses(player_status, target.status if target else {}):
 		bonuses.append({"name": Status.display(b.id), "pct": b.pct})
 	var shared := 0.0
+	var shared_mult := 1.0                                # conta antiga (até 0.5.0): multiplicava
 	for b in bonuses:
 		shared += b.pct
+		shared_mult *= maxf(0.0, 1.0 + b.pct)
 
 	var total := 0.0
 	var amount_sum := 0.0
@@ -478,7 +484,10 @@ func damage_calc(card: Dictionary, target: Enemy, effect: Dictionary, correct: b
 			if element_pct != 0.0:
 				bonuses.append({"name": "%s/%s" % [Elements.display(parts[i].element),
 					Elements.display(target.element())], "pct": element_pct})
-		total += amount * maxf(0.0, 1.0 + shared + element_pct)
+		if legacy_multiply:
+			total += amount * shared_mult * maxf(0.0, 1.0 + element_pct)
+		else:
+			total += amount * maxf(0.0, 1.0 + shared + element_pct)
 		amount_sum += amount
 	var per_hit := maxi(0, int(round(total)))
 	return {"per_hit": per_hit, "base": base, "amount": amount_sum, "adds": adds,
@@ -522,7 +531,7 @@ func damage_text(card: Dictionary, calc: Dictionary) -> String:
 
 ## main = é o alvo escolhido (só ele espalha o "splash" nos outros).
 func _deal_damage(card: Dictionary, target: Enemy, question: Dictionary, effect: Dictionary, correct: bool, main := true) -> int:
-	var calc := damage_calc(card, target, effect, correct, QuestionBank.tier(question) if correct else 1)
+	var calc := damage_calc(card, target, effect, correct, QuestionBank.shift(card, question) if correct else 0)
 	if main:
 		last_calc = calc
 	var per_hit: int = calc.per_hit

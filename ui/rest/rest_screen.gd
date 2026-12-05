@@ -1,6 +1,7 @@
 extends Control
 ## Descanso: escolher UMA opção (curar, treinar ou tirar uma gema de um socket,
-## que é destruída) e voltar ao mapa da zona.
+## que é destruída) e voltar ao mapa da zona. Tirar gema abre a mochila para escolher
+## o item (e a gema, se ele tiver mais de uma).
 
 @onready var info: Label = %Info
 @onready var heal_button: Button = %HealButton
@@ -16,15 +17,15 @@ func _ready() -> void:
 	train_button.pressed.connect(_choose.bind("train"))
 	heal_button.grab_focus()
 	var box := train_button.get_parent()
-	for pair in Game.socketed_gems():
+	var panel := BackpackPanel.add_to(self)
+	if not Game.socketed_gems().is_empty():          # um botão só: o item (e a gema) se escolhe na mochila
 		var button := Button.new()
-		button.text = tr("ui.rest.remove_gem") % [pair.gem.display_name(), pair.item.display_name()]
-		button.add_theme_color_override("font_color", pair.gem.rarity_color())
+		button.text = tr("ui.rest.remove_gem")
 		button.pressed.connect(func():
-			Game.rest_remove_gem(pair.item, pair.gem)
-			_leave())
+			panel.pick_socketed_gem(tr("ui.gem.pick_note"), func(item: Item, gem: Item):
+				Game.rest_remove_gem(item, gem)
+				_leave()))
 		box.add_child(button)
-	BackpackPanel.add_to(self)
 	PauseMenu.add_to(self)
 
 

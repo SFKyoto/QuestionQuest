@@ -58,6 +58,9 @@ func open(card: Dictionary, question: Dictionary, element := "") -> void:
 		Elements.display(element),
 		QuestionBank.topic_name(Settings.allocation.get(element, "")),
 		"★".repeat(QuestionBank.tier(question))]
+	var shift := QuestionBank.shift(card, question)      # fora do tier da carta: bônus ou penalidade
+	if shift != 0:
+		_header.text += " " + tr("ui.question.shift") % roundi(Battle.TIER_SHIFT_BONUS * shift * 100)
 	var seen := QuestionStats.seen(question)
 	_header.text += " · " + (tr("ui.question.new") if seen == 0 else
 		tr("ui.question.history") % [QuestionStats.correct(question), seen])

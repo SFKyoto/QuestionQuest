@@ -69,6 +69,8 @@ func _draw() -> void:
 			draw_rect(r, Color(0.35, 0.35, 0.4), false, PixelArt.line(1.0))
 	for item: Item in container.items:
 		ItemArt.draw(self, item, Vector2(item.pos) * cell_size, cell_size, item.is_active(container))
+		if panel.is_gem_host(item):                               # escolhendo de onde tirar a gema
+			ItemArt.outline(self, item, Vector2(item.pos) * cell_size, cell_size, BackpackPanel.PICK_COLOR, 3.0)
 	var mouse_inside := has_global_point(get_global_mouse_position())
 	var cell := cell_at_global(get_global_mouse_position())
 	if panel.held and mouse_inside:

@@ -33,8 +33,11 @@ battle.log.calc,"  Conta de %s: %s = %d × %s = %d","  %s math: %s = %d × %s = 
 battle.calc.power,poder,power
 battle.calc.combo,combo,combo
 battle.calc.cycle,ciclo,cycle
-battle.calc.question,pergunta ★%d,question ★%d
-ui.battle.top,Turno %d · Energia %d/%d · Combo %d/%d · Compra %d · Descarte %d,Turn %d · Energy %d/%d · Combo %d/%d · Draw %d · Discard %d
+battle.calc.question,pergunta %+d★,question %+d★
+ui.battle.top,Turno %d · Energia %d/%d · Combo %d/%d,Turn %d · Energy %d/%d · Combo %d/%d
+ui.battle.draw_pile,Compra,Draw
+ui.battle.discard_pile,Descarte,Discard
+ui.battle.pile_empty,Vazia,Empty
 ui.battle.cycle,Ciclo: jogue %s para +25%%,Cycle: play %s for +25%%
 ui.battle.end_turn,Encerrar turno,End turn
 ui.battle.you,Você,You
@@ -51,6 +54,7 @@ ui.question.correct,Acertou!,Correct!
 ui.question.wrong,Errou! Resposta: %s,Wrong! Answer: %s
 ui.question.new,Pergunta nova,New question
 ui.question.history,Acertou %d de %d,Right %d of %d
+ui.question.shift,(%+d%% de dano se acertar),(%+d%% damage if right)
 ui.battle.won,Vitória! +%d de vida. %d moedas caíram no chão.,Victory! +%d HP. %d coins dropped on the floor.
 ui.battle.won_run,Vitória! Run completa.,Victory! Run complete.
 ui.battle.lost,"Derrota na zona %d de %d, andar %d de %d.","Defeated in zone %d of %d, floor %d of %d."
@@ -94,8 +98,10 @@ ui.shop.leave,Sair da loja,Leave shop
 ui.shop.nothing_to_sell,Nada no chão para vender.,Nothing on the floor to sell.
 ui.shop.expand,Aumentar mochila para %d×%d — %d de ouro,Expand backpack to %d×%d — %d gold
 ui.shop.expand_max,Mochila no tamanho máximo (%d×%d),Backpack at maximum size (%d×%d)
-ui.shop.remove_gem,Tirar %s de %s — %d de ouro (a gema é destruída),Remove %s from %s — %d gold (the gem is destroyed)
-ui.rest.remove_gem,Tirar %s de %s (a gema é destruída e você não cura),Remove %s from %s (the gem is destroyed and you don't heal)
+ui.shop.remove_gem,Tirar uma gema — %d de ouro (a gema é destruída),Remove a gem — %d gold (the gem is destroyed)
+ui.rest.remove_gem,Tirar uma gema de um item (a gema é destruída e você não cura),Remove a gem from an item (the gem is destroyed and you don't heal)
+ui.gem.pick_note,Clique no item de onde tirar a gema (contorno roxo) · botão direito ou Esc cancela,Click the item to remove the gem from (purple outline) · right-click or Esc cancels
+ui.gem.cancel_pick,Cancelar: tirar gema,Cancel: remove gem
 ui.backpack.open,Mochila (B),Backpack (B)
 ui.backpack.bag,Mochila,Backpack
 ui.backpack.floor,Chão (some quando você anda),Floor (vanishes when you move on)

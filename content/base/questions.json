@@ -4,7 +4,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 1.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital da Austrália?",
 		"options": [
 			"Sydney",
@@ -19,7 +19,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 1.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital do Canadá?",
 		"options": [
 			"Toronto",
@@ -34,7 +34,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital da Turquia?",
 		"options": [
 			"Istambul",
@@ -49,7 +49,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital da Nova Zelândia?",
 		"options": [
 			"Auckland",
@@ -79,7 +79,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Quantas unidades federativas o Brasil tem, contando o Distrito Federal?",
 		"options": [
 			"26",
@@ -171,7 +171,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é o maior deserto quente do mundo?",
 		"options": [
 			"Saara",
@@ -214,7 +214,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual base nitrogenada existe no RNA, mas não no DNA?",
 		"options": [
 			"Timina",
@@ -244,7 +244,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual é o símbolo químico do sódio?",
 		"options": [
 			"So",
@@ -289,7 +289,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quantos prótons tem um átomo de carbono?",
 		"options": [
 			"4",
@@ -439,7 +439,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "O Período Regencial no Brasil ocorreu entre:",
 		"options": [
 			"1822 e 1831",
@@ -454,7 +454,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Em que ano começou a Primeira Guerra Mundial?",
 		"options": [
 			"1905",
@@ -484,7 +484,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "A invasão de qual país pela Alemanha, em 1939, marcou o início da Segunda Guerra?",
 		"options": [
 			"França",
@@ -544,7 +544,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem foi o primeiro imperador de Roma?",
 		"options": [
 			"Júlio César",
@@ -632,7 +632,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Quantas linhas tem uma pauta musical?",
 		"options": [
 			"4",
@@ -737,7 +737,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual arquiteto projetou o Congresso Nacional, em Brasília?",
 		"options": [
 			"Oscar Niemeyer",
@@ -767,7 +767,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Quem dirigiu o filme \"Tubarão\" (1975)?",
 		"options": [
 			"Steven Spielberg",
@@ -782,7 +782,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem dirigiu o filme brasileiro \"Cidade de Deus\" (2002)?",
 		"options": [
 			"Fernando Meirelles",
@@ -842,7 +842,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em qual país o Tetris foi criado?",
 		"options": [
 			"União Soviética",
@@ -857,7 +857,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Em que ano foi lançada a versão 1.0 de Minecraft?",
 		"options": [
 			"2009",
@@ -917,7 +917,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual cláusula filtra grupos depois do GROUP BY?",
 		"options": [
 			"WHERE",
@@ -947,7 +947,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Em SQL padrão, qual é o resultado de NULL = NULL?",
 		"options": [
 			"TRUE",
@@ -962,7 +962,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual palavra-chave impede que uma classe Java seja herdada?",
 		"options": [
 			"static",
@@ -977,7 +977,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual interface de coleção Java não permite elementos duplicados?",
 		"options": [
 			"List",
@@ -1337,7 +1337,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual cidade é a capital constitucional da Bolívia?",
 		"options": [
 			"Cochabamba",
@@ -1367,7 +1367,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Qual é a capital da Suíça?",
 		"options": [
 			"Genebra",
@@ -1412,7 +1412,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a capital da Grécia?",
 		"options": [
 			"Patras",
@@ -1472,7 +1472,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a capital da Coreia do Sul?",
 		"options": [
 			"Busan",
@@ -1487,7 +1487,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual cidade é a capital executiva da África do Sul?",
 		"options": [
 			"Soweto",
@@ -1502,7 +1502,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital do Marrocos?",
 		"options": [
 			"Casablanca",
@@ -1517,7 +1517,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual é a capital da Nigéria?",
 		"options": [
 			"Kano",
@@ -1532,7 +1532,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital do Quênia?",
 		"options": [
 			"Kisumu",
@@ -1547,7 +1547,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital da Arábia Saudita?",
 		"options": [
 			"Medina",
@@ -1562,7 +1562,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital do Vietnã?",
 		"options": [
 			"Da Nang",
@@ -1592,7 +1592,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Qual é a capital de Mianmar?",
 		"options": [
 			"Mandalay",
@@ -1607,7 +1607,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual é a capital do Cazaquistão?",
 		"options": [
 			"Almaty",
@@ -1622,7 +1622,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual é a capital do Paquistão?",
 		"options": [
 			"Lahore",
@@ -1637,7 +1637,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Qual é a capital oficial da Tanzânia?",
 		"options": [
 			"Arusha",
@@ -1652,7 +1652,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Qual é a capital oficial da Costa do Marfim?",
 		"options": [
 			"Yamoussoukro",
@@ -1667,7 +1667,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Qual é a capital oficial (legislativa) do Sri Lanka?",
 		"options": [
 			"Galle",
@@ -1682,7 +1682,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a capital de Cuba?",
 		"options": [
 			"Camagüey",
@@ -1757,7 +1757,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital da Islândia?",
 		"options": [
 			"Hafnarfjörður",
@@ -1772,7 +1772,7 @@
 		"subthemes": [
 			"base:capitals"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual é a capital da Mongólia?",
 		"options": [
 			"Ulan Bator",
@@ -2072,7 +2072,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a capital de Goiás?",
 		"options": [
 			"Goiânia",
@@ -2102,7 +2102,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital de Rondônia?",
 		"options": [
 			"Vilhena",
@@ -2117,7 +2117,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital do Acre?",
 		"options": [
 			"Tarauacá",
@@ -2132,7 +2132,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital de Roraima?",
 		"options": [
 			"Pacaraima",
@@ -2147,7 +2147,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a capital do Amapá?",
 		"options": [
 			"Santana",
@@ -2222,7 +2222,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual rio brasileiro tem o maior volume de água?",
 		"options": [
 			"São Francisco",
@@ -2282,7 +2282,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual bioma é típico do sertão nordestino?",
 		"options": [
 			"Pantanal",
@@ -2297,7 +2297,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "O Pantanal fica principalmente em quais estados?",
 		"options": [
 			"Pará e Amazonas",
@@ -2312,7 +2312,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "O Pampa é o bioma típico de qual estado?",
 		"options": [
 			"Mato Grosso do Sul",
@@ -2342,7 +2342,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Com quantos países o Brasil faz fronteira?",
 		"options": [
 			"10",
@@ -2372,7 +2372,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual é o ponto mais ao norte do Brasil?",
 		"options": [
 			"Pico da Neblina",
@@ -2402,7 +2402,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual estado ficam os Lençóis Maranhenses?",
 		"options": [
 			"Pará",
@@ -2432,7 +2432,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em qual estado fica a Chapada dos Veadeiros?",
 		"options": [
 			"Goiás",
@@ -2447,7 +2447,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Em que ano Brasília foi inaugurada?",
 		"options": [
 			"1955",
@@ -2462,7 +2462,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual estado foi criado em 1988 a partir do norte de Goiás?",
 		"options": [
 			"Mato Grosso do Sul",
@@ -2492,7 +2492,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual clima predomina no sertão nordestino?",
 		"options": [
 			"Subtropical",
@@ -2507,7 +2507,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "A Usina de Itaipu fica em qual rio?",
 		"options": [
 			"Tocantins",
@@ -2522,7 +2522,7 @@
 		"subthemes": [
 			"base:brazil_geo"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual estado brasileiro tem o maior número de municípios?",
 		"options": [
 			"Bahia",
@@ -2582,7 +2582,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual cordilheira fica o Monte Everest?",
 		"options": [
 			"Alpes",
@@ -2612,7 +2612,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é o pico mais alto das Américas?",
 		"options": [
 			"Denali",
@@ -2642,7 +2642,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Qual é o lago mais profundo do mundo?",
 		"options": [
 			"Titicaca",
@@ -2657,7 +2657,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é o maior lago da África?",
 		"options": [
 			"Malawi",
@@ -2672,7 +2672,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Qual é o rio mais longo da Europa?",
 		"options": [
 			"Volga",
@@ -2687,7 +2687,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual rio atravessa Londres?",
 		"options": [
 			"Sena",
@@ -2717,7 +2717,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Qual é o rio mais longo dos Estados Unidos?",
 		"options": [
 			"Missouri",
@@ -2747,7 +2747,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é o segundo maior país do mundo em área?",
 		"options": [
 			"China",
@@ -2792,7 +2792,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual meridiano define a longitude 0°?",
 		"options": [
 			"Linha Internacional de Data",
@@ -2822,7 +2822,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Contando desertos frios, qual é o maior deserto do mundo?",
 		"options": [
 			"Antártida",
@@ -2882,7 +2882,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual é o menor oceano do mundo?",
 		"options": [
 			"Índico",
@@ -2927,7 +2927,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "A Groenlândia pertence politicamente a qual país?",
 		"options": [
 			"Noruega",
@@ -3002,7 +3002,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Que tipo de rocha se forma pelo resfriamento do magma?",
 		"options": [
 			"Metamórfica",
@@ -3032,7 +3032,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Como se chama o limite entre placas tectônicas que se afastam?",
 		"options": [
 			"De subducção",
@@ -3047,7 +3047,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual escala mede a magnitude dos terremotos?",
 		"options": [
 			"Celsius",
@@ -3062,7 +3062,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual escala mede a dureza dos minerais?",
 		"options": [
 			"Richter",
@@ -3092,7 +3092,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a maior floresta tropical do mundo?",
 		"options": [
 			"Floresta Amazônica",
@@ -3122,7 +3122,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Um rio que deságua em outro rio é chamado de...",
 		"options": [
 			"Delta",
@@ -3137,7 +3137,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual é o rio mais longo da Ásia?",
 		"options": [
 			"Indo",
@@ -3152,7 +3152,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em qual continente fica a cordilheira do Atlas?",
 		"options": [
 			"África",
@@ -3167,7 +3167,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual é a montanha mais alta da África?",
 		"options": [
 			"Monte Quênia",
@@ -3182,7 +3182,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual país fica o Monte Fuji?",
 		"options": [
 			"Nepal",
@@ -3212,7 +3212,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "As Cataratas do Niágara ficam na fronteira entre quais países?",
 		"options": [
 			"Zâmbia e Zimbábue",
@@ -3242,7 +3242,7 @@
 		"subthemes": [
 			"base:physical_geo"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual destes mares é o mais salgado?",
 		"options": [
 			"Mar Morto",
@@ -3317,7 +3317,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual organela produz proteínas?",
 		"options": [
 			"Vacúolo",
@@ -3347,7 +3347,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual é o maior órgão do corpo humano?",
 		"options": [
 			"Cérebro",
@@ -3362,7 +3362,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a maior glândula do corpo humano?",
 		"options": [
 			"Hipófise",
@@ -3377,7 +3377,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Quantos ossos tem um ser humano adulto?",
 		"options": [
 			"300",
@@ -3407,7 +3407,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é o menor osso do corpo humano?",
 		"options": [
 			"Martelo",
@@ -3467,7 +3467,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual hormônio reduz o açúcar no sangue?",
 		"options": [
 			"Melatonina",
@@ -3512,7 +3512,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem propôs a teoria da evolução por seleção natural?",
 		"options": [
 			"Lamarck",
@@ -3542,7 +3542,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual é a forma da molécula de DNA?",
 		"options": [
 			"Anel",
@@ -3572,7 +3572,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual reino ficam os fungos?",
 		"options": [
 			"Protista",
@@ -3587,7 +3587,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "As bactérias são células...",
 		"options": [
 			"Eucariontes",
@@ -3692,7 +3692,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual vitamina o corpo produz com a luz do sol?",
 		"options": [
 			"Vitamina A",
@@ -3722,7 +3722,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual órgão filtra o sangue e produz a urina?",
 		"options": [
 			"Rim",
@@ -3752,7 +3752,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Como se chama a célula do sistema nervoso?",
 		"options": [
 			"Néfron",
@@ -3782,7 +3782,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual tipo sanguíneo é o doador universal de hemácias?",
 		"options": [
 			"AB positivo",
@@ -3812,7 +3812,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Quem desenvolveu a primeira vacina, contra a varíola?",
 		"options": [
 			"Louis Pasteur",
@@ -3827,7 +3827,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem descobriu a penicilina?",
 		"options": [
 			"Robert Koch",
@@ -3857,7 +3857,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual parte da planta absorve água do solo?",
 		"options": [
 			"Folha",
@@ -3917,7 +3917,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Animais que se alimentam apenas de plantas são chamados de...",
 		"options": [
 			"Herbívoros",
@@ -3947,7 +3947,7 @@
 		"subthemes": [
 			"base:biology"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual doença é transmitida pelo mosquito Aedes aegypti?",
 		"options": [
 			"Sarampo",
@@ -3977,7 +3977,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual é o símbolo químico do ouro?",
 		"options": [
 			"Au",
@@ -3992,7 +3992,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual é o símbolo químico da prata?",
 		"options": [
 			"Au",
@@ -4022,7 +4022,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é o símbolo químico do potássio?",
 		"options": [
 			"P",
@@ -4037,7 +4037,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é o símbolo químico do chumbo?",
 		"options": [
 			"Cu",
@@ -4067,7 +4067,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual gás é o mais abundante na atmosfera terrestre?",
 		"options": [
 			"Gás carbônico",
@@ -4082,7 +4082,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é o elemento mais abundante do universo?",
 		"options": [
 			"Hélio",
@@ -4127,7 +4127,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual partícula do átomo tem carga negativa?",
 		"options": [
 			"Próton",
@@ -4142,7 +4142,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual partícula do núcleo não tem carga elétrica?",
 		"options": [
 			"Elétron",
@@ -4232,7 +4232,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a fórmula do sal de cozinha?",
 		"options": [
 			"NaCl",
@@ -4262,7 +4262,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a fórmula da amônia?",
 		"options": [
 			"NH3",
@@ -4277,7 +4277,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Ligação química formada pelo compartilhamento de elétrons:",
 		"options": [
 			"Covalente",
@@ -4292,7 +4292,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Ligação formada pela transferência de elétrons entre metal e não metal:",
 		"options": [
 			"Iônica",
@@ -4352,7 +4352,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "A que temperatura a água ferve ao nível do mar?",
 		"options": [
 			"100 °C",
@@ -4382,7 +4382,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Qual é o único não metal líquido à temperatura ambiente?",
 		"options": [
 			"Bromo",
@@ -4412,7 +4412,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual gás é necessário para a combustão?",
 		"options": [
 			"Hélio",
@@ -4427,7 +4427,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "O vinagre é uma solução diluída de qual ácido?",
 		"options": [
 			"Ácido clorídrico",
@@ -4442,7 +4442,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual ácido está presente no suco gástrico?",
 		"options": [
 			"Ácido fórmico",
@@ -4472,7 +4472,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Os elementos do grupo 1 (exceto o hidrogênio) são os...",
 		"options": [
 			"Halogênios",
@@ -4487,7 +4487,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Cloro, flúor e iodo pertencem a qual família?",
 		"options": [
 			"Metais alcalinos",
@@ -4517,7 +4517,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Diamante e grafite são formas alotrópicas de qual elemento?",
 		"options": [
 			"Enxofre",
@@ -4532,7 +4532,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual gás forma a camada que protege a Terra dos raios UV?",
 		"options": [
 			"Hélio",
@@ -4547,7 +4547,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a fórmula do ozônio?",
 		"options": [
 			"O3",
@@ -4577,7 +4577,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "A ferrugem resulta da oxidação de qual metal?",
 		"options": [
 			"Ferro",
@@ -4592,7 +4592,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual metal é mais usado em fios elétricos?",
 		"options": [
 			"Mercúrio",
@@ -4637,7 +4637,7 @@
 		"subthemes": [
 			"base:chemistry"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual processo obtém sal a partir da água do mar?",
 		"options": [
 			"Evaporação",
@@ -4667,7 +4667,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual é a unidade de energia no SI?",
 		"options": [
 			"Volt",
@@ -4682,7 +4682,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual é a unidade de potência no SI?",
 		"options": [
 			"Watt",
@@ -4727,7 +4727,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a unidade de pressão no SI?",
 		"options": [
 			"Joule",
@@ -4772,7 +4772,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem formulou a teoria da relatividade?",
 		"options": [
 			"Isaac Newton",
@@ -4862,7 +4862,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual fórmula representa a energia potencial gravitacional?",
 		"options": [
 			"E = q·V",
@@ -4877,7 +4877,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em qual meio o som se propaga mais rápido?",
 		"options": [
 			"Sólido",
@@ -4907,7 +4907,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a velocidade aproximada do som no ar?",
 		"options": [
 			"340 m/s",
@@ -4937,7 +4937,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "A separação da luz branca em cores por um prisma é chamada de...",
 		"options": [
 			"Polarização",
@@ -4952,7 +4952,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual cor da luz visível tem o maior comprimento de onda?",
 		"options": [
 			"Violeta",
@@ -4967,7 +4967,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "A temperatura de 0 K corresponde ao...",
 		"options": [
 			"Congelamento da água",
@@ -4997,7 +4997,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quanto vale 100 °C em graus Fahrenheit?",
 		"options": [
 			"180 °F",
@@ -5057,7 +5057,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual instrumento mede a corrente elétrica?",
 		"options": [
 			"Barômetro",
@@ -5087,7 +5087,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "A massa é medida em quilogramas; o peso é medido em...",
 		"options": [
 			"Joules",
@@ -5102,7 +5102,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Um corpo em queda livre, sem resistência do ar, cai com aceleração...",
 		"options": [
 			"Constante",
@@ -5117,7 +5117,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "No vácuo, uma pena e um martelo soltos juntos...",
 		"options": [
 			"Caem juntos",
@@ -5147,7 +5147,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Quem explicou o efeito fotoelétrico e ganhou o Nobel por isso?",
 		"options": [
 			"Marie Curie",
@@ -5177,7 +5177,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual fórmula representa a velocidade média?",
 		"options": [
 			"v = F/m",
@@ -5192,7 +5192,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Quanto vale 1 quilowatt-hora em joules?",
 		"options": [
 			"10⁹ J",
@@ -5207,7 +5207,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Que tipo de espelho amplia o campo de visão em retrovisores?",
 		"options": [
 			"Côncavo",
@@ -5222,7 +5222,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual lente é usada para corrigir a miopia?",
 		"options": [
 			"Convergente",
@@ -5267,7 +5267,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "A mudança no som da sirene de uma ambulância que passa é o...",
 		"options": [
 			"Efeito Joule",
@@ -5297,7 +5297,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Usinas hidrelétricas transformam a energia da água em energia...",
 		"options": [
 			"Nuclear",
@@ -5312,7 +5312,7 @@
 		"subthemes": [
 			"base:physics"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a carga elétrica do próton?",
 		"options": [
 			"Negativa",
@@ -5402,7 +5402,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual é a estrela mais próxima da Terra?",
 		"options": [
 			"Betelgeuse",
@@ -5447,7 +5447,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é o planeta mais quente do Sistema Solar?",
 		"options": [
 			"Vênus",
@@ -5462,7 +5462,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Qual planeta gira \"deitado\", com o eixo muito inclinado?",
 		"options": [
 			"Saturno",
@@ -5492,7 +5492,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em 2006, Plutão passou a ser classificado como...",
 		"options": [
 			"Planeta anão",
@@ -5567,7 +5567,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é o nome da nossa galáxia?",
 		"options": [
 			"Triângulo",
@@ -5597,7 +5597,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Qual é o maior satélite natural do Sistema Solar?",
 		"options": [
 			"Europa",
@@ -5627,7 +5627,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem foi o primeiro ser humano a pisar na Lua?",
 		"options": [
 			"Neil Armstrong",
@@ -5642,7 +5642,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em que ano o ser humano pisou na Lua pela primeira vez?",
 		"options": [
 			"1957",
@@ -5747,7 +5747,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual cometa famoso passa perto da Terra a cada 75–76 anos?",
 		"options": [
 			"Encke",
@@ -5777,7 +5777,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quando a Lua fica entre a Terra e o Sol, ocorre um eclipse...",
 		"options": [
 			"Lunar",
@@ -5792,7 +5792,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual fase a Lua aparece totalmente iluminada?",
 		"options": [
 			"Cheia",
@@ -5822,7 +5822,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem descobriu as quatro maiores luas de Júpiter?",
 		"options": [
 			"Galileu Galilei",
@@ -5882,7 +5882,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a teoria mais aceita para a origem do universo?",
 		"options": [
 			"Big Bang",
@@ -5897,7 +5897,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Que tipo de estrela é o Sol?",
 		"options": [
 			"Anã branca",
@@ -5912,7 +5912,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 3.0,
+		"difficulty": 1.0,
 		"question": "Uma região do espaço da qual nem a luz escapa é um...",
 		"options": [
 			"Quasar",
@@ -5942,7 +5942,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "A explosão de uma estrela massiva no fim da vida é uma...",
 		"options": [
 			"Supernova",
@@ -5972,7 +5972,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual estrela indica o norte no hemisfério norte?",
 		"options": [
 			"Vega",
@@ -5987,7 +5987,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Qual é a estrela mais brilhante do céu noturno?",
 		"options": [
 			"Polaris",
@@ -6002,7 +6002,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em quantos dias, aproximadamente, a Lua completa seu ciclo de fases?",
 		"options": [
 			"29,5",
@@ -6017,7 +6017,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual telescópio espacial, lançado em 2021, observa principalmente no infravermelho?",
 		"options": [
 			"James Webb",
@@ -6032,7 +6032,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Em qual planeta um dia dura mais que um ano?",
 		"options": [
 			"Netuno",
@@ -6047,7 +6047,7 @@
 		"subthemes": [
 			"base:astronomy"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a agência espacial dos Estados Unidos?",
 		"options": [
 			"JAXA",
@@ -6167,7 +6167,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em 1815, o Brasil foi elevado a...",
 		"options": [
 			"Reino Unido a Portugal e Algarves",
@@ -6197,7 +6197,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual foi a primeira Constituição do Brasil?",
 		"options": [
 			"A de 1934",
@@ -6227,7 +6227,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Em que ano D. Pedro I abdicou do trono brasileiro?",
 		"options": [
 			"1889",
@@ -6257,7 +6257,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Como ficou conhecida a antecipação da maioridade de D. Pedro II em 1840?",
 		"options": [
 			"Golpe da Maioridade",
@@ -6272,7 +6272,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quantos anos tinha D. Pedro II ao ser declarado maior de idade?",
 		"options": [
 			"21",
@@ -6287,7 +6287,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem é chamado de \"Patriarca da Independência\"?",
 		"options": [
 			"Tiradentes",
@@ -6317,7 +6317,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em qual província ocorreu a Cabanagem?",
 		"options": [
 			"Bahia",
@@ -6332,7 +6332,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Em qual província ocorreu a Sabinada?",
 		"options": [
 			"Bahia",
@@ -6347,7 +6347,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Em qual província ocorreu principalmente a Balaiada?",
 		"options": [
 			"Bahia",
@@ -6362,7 +6362,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual foi a maior guerra do Império, entre 1864 e 1870?",
 		"options": [
 			"Guerra de Canudos",
@@ -6392,7 +6392,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem governava o Paraguai durante a Guerra do Paraguai?",
 		"options": [
 			"Simón Bolívar",
@@ -6407,7 +6407,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem é o patrono do Exército Brasileiro?",
 		"options": [
 			"Almirante Tamandaré",
@@ -6437,7 +6437,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual lei de 1850 proibiu o tráfico de africanos escravizados para o Brasil?",
 		"options": [
 			"Lei dos Sexagenários",
@@ -6467,7 +6467,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "A Lei dos Sexagenários libertava escravizados com mais de...",
 		"options": [
 			"70 anos",
@@ -6527,7 +6527,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual lei de 1850 regulou a propriedade da terra no Brasil?",
 		"options": [
 			"Ato Adicional",
@@ -6542,7 +6542,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual produto foi a base da economia no Segundo Reinado?",
 		"options": [
 			"Borracha",
@@ -6557,7 +6557,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual empresário foi símbolo da industrialização no Império, com ferrovias e bancos?",
 		"options": [
 			"Barão de Mauá",
@@ -6602,7 +6602,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem foi a primeira imperatriz do Brasil?",
 		"options": [
 			"Maria Leopoldina",
@@ -6617,7 +6617,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Quem também foi rei de Portugal com o nome de D. Pedro IV?",
 		"options": [
 			"D. Pedro I do Brasil",
@@ -6647,7 +6647,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual abolicionista negro, poeta e advogado, libertou centenas de pessoas na Justiça?",
 		"options": [
 			"Luís Gama",
@@ -6662,7 +6662,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual poeta ficou conhecido como \"Poeta dos Escravos\"?",
 		"options": [
 			"Gonçalves Dias",
@@ -6677,7 +6677,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Qual foi o último grande baile do Império, dias antes da República?",
 		"options": [
 			"Baile da Corte",
@@ -6707,7 +6707,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "O Ato Adicional de 1834 criou...",
 		"options": [
 			"As Assembleias Legislativas provinciais",
@@ -6722,7 +6722,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Qual regente único governou o Brasil entre 1835 e 1837?",
 		"options": [
 			"Padre Diogo Feijó",
@@ -6752,7 +6752,7 @@
 		"subthemes": [
 			"base:empire"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual ferrovia pioneira foi inaugurada no Brasil em 1854?",
 		"options": [
 			"Sorocabana",
@@ -6782,7 +6782,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Qual evento é considerado o estopim da Primeira Guerra Mundial?",
 		"options": [
 			"Invasão da Polônia",
@@ -6797,7 +6797,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em qual cidade foi assassinado o arquiduque Francisco Ferdinando?",
 		"options": [
 			"Belgrado",
@@ -6842,7 +6842,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Que tipo de combate predominou na Frente Ocidental da Primeira Guerra?",
 		"options": [
 			"Guerra nuclear",
@@ -6857,7 +6857,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "A Tríplice Entente reunia França, Reino Unido e...",
 		"options": [
 			"Itália",
@@ -6872,7 +6872,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "A Tríplice Aliança original reunia Alemanha, Áustria-Hungria e...",
 		"options": [
 			"Japão",
@@ -6902,7 +6902,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual organização internacional foi criada após a Primeira Guerra?",
 		"options": [
 			"OTAN",
@@ -6917,7 +6917,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual navio afundado em 1915 contribuiu para a entrada dos EUA na guerra?",
 		"options": [
 			"Arizona",
@@ -6962,7 +6962,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem foi primeiro-ministro britânico durante a maior parte da Segunda Guerra?",
 		"options": [
 			"Clement Attlee",
@@ -6977,7 +6977,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem era o presidente dos EUA quando o país entrou na Segunda Guerra?",
 		"options": [
 			"Franklin D. Roosevelt",
@@ -6992,7 +6992,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem liderava a União Soviética na Segunda Guerra?",
 		"options": [
 			"Leon Trotsky",
@@ -7007,7 +7007,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual ataque levou os EUA a entrar na Segunda Guerra?",
 		"options": [
 			"Stalingrado",
@@ -7022,7 +7022,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em que ano ocorreu o ataque a Pearl Harbor?",
 		"options": [
 			"1943",
@@ -7037,7 +7037,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Como se chamava a aliança formada por Alemanha, Itália e Japão?",
 		"options": [
 			"Pacto de Varsóvia",
@@ -7067,7 +7067,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Qual operação foi o desembarque aliado na Normandia?",
 		"options": [
 			"Operação Leão-Marinho",
@@ -7082,7 +7082,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em que data aconteceu o Dia D?",
 		"options": [
 			"6 de junho de 1944",
@@ -7097,7 +7097,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Como se chamou a invasão alemã à União Soviética em 1941?",
 		"options": [
 			"Operação Overlord",
@@ -7112,7 +7112,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual batalha é considerada a virada no front oriental?",
 		"options": [
 			"El Alamein",
@@ -7127,7 +7127,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual batalha naval de 1942 foi decisiva no Pacífico?",
 		"options": [
 			"Trafalgar",
@@ -7142,7 +7142,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quais cidades japonesas foram atingidas por bombas atômicas?",
 		"options": [
 			"Tóquio e Osaka",
@@ -7172,7 +7172,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Como se chama o genocídio de judeus cometido pelo regime nazista?",
 		"options": [
 			"Holocausto",
@@ -7187,7 +7187,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual foi o maior campo de concentração e extermínio nazista?",
 		"options": [
 			"Buchenwald",
@@ -7202,7 +7202,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual organização foi criada em 1945 para manter a paz mundial?",
 		"options": [
 			"Liga das Nações",
@@ -7232,7 +7232,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Qual batalha a FEB venceu em 1945, na Itália?",
 		"options": [
 			"Monte Cassino",
@@ -7247,7 +7247,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual era o lema dos soldados da FEB?",
 		"options": [
 			"\"Brasil acima de tudo\"",
@@ -7262,7 +7262,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual pacto de 1939 entre Alemanha e URSS previa não agressão?",
 		"options": [
 			"Pacto de Varsóvia",
@@ -7277,7 +7277,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "O Acordo de Munique (1938) permitiu à Alemanha anexar qual região?",
 		"options": [
 			"Renânia",
@@ -7322,7 +7322,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual disputa ideológica entre EUA e URSS sucedeu a Segunda Guerra?",
 		"options": [
 			"Guerra da Coreia",
@@ -7352,7 +7352,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em que data a Alemanha se rendeu na Europa (Dia da Vitória)?",
 		"options": [
 			"11 de novembro de 1918",
@@ -7397,7 +7397,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual foi a maior batalha de tanques da história, em 1943?",
 		"options": [
 			"El Alamein",
@@ -7412,7 +7412,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem escreveu um diário enquanto se escondia dos nazistas em Amsterdã?",
 		"options": [
 			"Elie Wiesel",
@@ -7442,7 +7442,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em que ano começou a Segunda Guerra Mundial?",
 		"options": [
 			"1941",
@@ -7457,7 +7457,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual cientista dirigiu o laboratório de Los Alamos no Projeto Manhattan?",
 		"options": [
 			"J. Robert Oppenheimer",
@@ -7472,7 +7472,7 @@
 		"subthemes": [
 			"base:world_wars"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual imperador japonês reinava durante a Segunda Guerra?",
 		"options": [
 			"Akihito",
@@ -7517,7 +7517,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual povo da Mesopotâmia criou a escrita cuneiforme?",
 		"options": [
 			"Persas",
@@ -7532,7 +7532,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Como se chama a escrita sagrada dos egípcios?",
 		"options": [
 			"Hieróglifos",
@@ -7547,7 +7547,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual objeto permitiu decifrar os hieróglifos?",
 		"options": [
 			"Pedra de Roseta",
@@ -7577,7 +7577,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual princípio é associado ao Código de Hamurabi?",
 		"options": [
 			"\"Penso, logo existo\"",
@@ -7622,7 +7622,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual rainha egípcia se aliou a Júlio César e a Marco Antônio?",
 		"options": [
 			"Nefertiti",
@@ -7637,7 +7637,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual povo criou o alfabeto que deu origem ao grego?",
 		"options": [
 			"Fenícios",
@@ -7652,7 +7652,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Em qual cidade grega surgiu a democracia?",
 		"options": [
 			"Tebas",
@@ -7697,7 +7697,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem foi o mais famoso aluno de Platão?",
 		"options": [
 			"Sócrates",
@@ -7712,7 +7712,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem foi o tutor de Alexandre, o Grande?",
 		"options": [
 			"Aristóteles",
@@ -7757,7 +7757,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual guerra é narrada na Ilíada?",
 		"options": [
 			"Guerra de Troia",
@@ -7772,7 +7772,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual guerra opôs Atenas e Esparta?",
 		"options": [
 			"Guerra de Troia",
@@ -7787,7 +7787,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual batalha de 480 a.C. ficou famosa pela resistência de 300 espartanos?",
 		"options": [
 			"Canas",
@@ -7802,7 +7802,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "As Guerras Púnicas foram travadas entre Roma e...",
 		"options": [
 			"Egito",
@@ -7817,7 +7817,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual general cartaginês atravessou os Alpes com elefantes?",
 		"options": [
 			"Cipião",
@@ -7847,7 +7847,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Segundo a lenda, qual animal amamentou Rômulo e Remo?",
 		"options": [
 			"Uma leoa",
@@ -7862,7 +7862,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem atravessou o rio Rubicão em 49 a.C.?",
 		"options": [
 			"Augusto",
@@ -7877,7 +7877,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em que dia Júlio César foi assassinado?",
 		"options": [
 			"Nas calendas de janeiro",
@@ -7892,7 +7892,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual imperador é associado ao grande incêndio de Roma em 64 d.C.?",
 		"options": [
 			"Marco Aurélio",
@@ -7907,7 +7907,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual imperador permitiu o cristianismo com o Édito de Milão?",
 		"options": [
 			"Constantino",
@@ -7922,7 +7922,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Qual imperador tornou o cristianismo a religião oficial de Roma?",
 		"options": [
 			"Juliano",
@@ -7937,7 +7937,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em que ano caiu o Império Romano do Ocidente?",
 		"options": [
 			"1453",
@@ -7952,7 +7952,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual era a língua dos romanos?",
 		"options": [
 			"Aramaico",
@@ -7967,7 +7967,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual construção romana aconteciam combates de gladiadores?",
 		"options": [
 			"Panteão",
@@ -7982,7 +7982,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "O Partenon, em Atenas, foi dedicado a qual deusa?",
 		"options": [
 			"Hera",
@@ -7997,7 +7997,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual muralha foi construída na China para conter invasões?",
 		"options": [
 			"Muralha de Adriano",
@@ -8012,7 +8012,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Que exército de estátuas foi enterrado com o primeiro imperador da China?",
 		"options": [
 			"Exército de Bronze",
@@ -8057,7 +8057,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual obra sobre estratégia militar é atribuída a Sun Tzu?",
 		"options": [
 			"A Arte da Guerra",
@@ -8072,7 +8072,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual império foi fundado por Ciro, o Grande?",
 		"options": [
 			"Babilônico",
@@ -8087,7 +8087,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Em qual cidade ficava a famosa Biblioteca fundada pelos Ptolomeus?",
 		"options": [
 			"Babilônia",
@@ -8102,7 +8102,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Segundo a tradição, onde ficavam os Jardins Suspensos, uma das sete maravilhas?",
 		"options": [
 			"Alexandria",
@@ -8177,7 +8177,7 @@
 		"subthemes": [
 			"base:ancient"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "A \"Pax Romana\", longo período de relativa paz, começou com qual imperador?",
 		"options": [
 			"Júlio César",
@@ -8192,7 +8192,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Quem pintou \"O Grito\"?",
 		"options": [
 			"Vincent van Gogh",
@@ -8207,7 +8207,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 1.0,
+		"difficulty": 2.0,
 		"question": "Quem pintou o teto da Capela Sistina?",
 		"options": [
 			"Leonardo da Vinci",
@@ -8237,7 +8237,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem pintou \"A Última Ceia\", em Milão?",
 		"options": [
 			"Rafael",
@@ -8252,7 +8252,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem pintou \"O Nascimento de Vênus\"?",
 		"options": [
 			"Sandro Botticelli",
@@ -8267,7 +8267,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem pintou \"Moça com Brinco de Pérola\"?",
 		"options": [
 			"Jan van Eyck",
@@ -8297,7 +8297,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual pintor cortou parte da própria orelha?",
 		"options": [
 			"Vincent van Gogh",
@@ -8357,7 +8357,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Quem pintou \"A Ronda Noturna\"?",
 		"options": [
 			"Vermeer",
@@ -8372,7 +8372,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem pintou \"Operários\" (1933), com rostos de trabalhadores de São Paulo?",
 		"options": [
 			"Candido Portinari",
@@ -8387,7 +8387,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem pintou \"Retirantes\" e os painéis \"Guerra e Paz\", na ONU?",
 		"options": [
 			"Tarsila do Amaral",
@@ -8402,7 +8402,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual evento de 1922 marcou o Modernismo brasileiro?",
 		"options": [
 			"Bienal de São Paulo",
@@ -8432,7 +8432,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual pintora mexicana é famosa por seus autorretratos?",
 		"options": [
 			"Remedios Varo",
@@ -8477,7 +8477,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual obra de Andy Warhol mostra latas de sopa?",
 		"options": [
 			"Flowers",
@@ -8507,7 +8507,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Quem pintou \"Almoço na Relva\" (1863)?",
 		"options": [
 			"Gustave Courbet",
@@ -8522,7 +8522,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual pintor é famoso por retratar bailarinas?",
 		"options": [
 			"Claude Monet",
@@ -8537,7 +8537,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual pintor pós-impressionista viveu e pintou no Taiti?",
 		"options": [
 			"Paul Cézanne",
@@ -8552,7 +8552,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual técnica de pequenos pontos de cor foi usada por Georges Seurat?",
 		"options": [
 			"Pontilhismo",
@@ -8582,7 +8582,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "A pintura feita sobre reboco ainda úmido se chama...",
 		"options": [
 			"Óleo sobre tela",
@@ -8597,7 +8597,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual pintor barroco é famoso pelo forte contraste entre luz e sombra?",
 		"options": [
 			"Monet",
@@ -8612,7 +8612,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem pintou \"O Beijo\", repleto de dourado?",
 		"options": [
 			"Edvard Munch",
@@ -8627,7 +8627,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual museu está a Mona Lisa?",
 		"options": [
 			"MoMA",
@@ -8657,7 +8657,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual cidade fica o MASP, famoso pelo vão livre?",
 		"options": [
 			"Rio de Janeiro",
@@ -8672,7 +8672,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Quem pintou \"As Meninas\" (Las Meninas)?",
 		"options": [
 			"Murillo",
@@ -8687,7 +8687,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Quem pintou \"Saturno Devorando um Filho\"?",
 		"options": [
 			"Hieronymus Bosch",
@@ -8702,7 +8702,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Quem pintou \"O Jardim das Delícias Terrenas\"?",
 		"options": [
 			"Hieronymus Bosch",
@@ -8717,7 +8717,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Quem pintou \"A Escola de Atenas\"?",
 		"options": [
 			"Rafael",
@@ -8792,7 +8792,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Qual artista criou os móbiles, esculturas que se movem com o ar?",
 		"options": [
 			"Alexander Calder",
@@ -8807,7 +8807,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Qual artista brasileira criou os \"Bichos\", esculturas articuladas?",
 		"options": [
 			"Beatriz Milhazes",
@@ -8822,7 +8822,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Quem pintou \"O Carnaval do Arlequim\"?",
 		"options": [
 			"Pablo Picasso",
@@ -8867,7 +8867,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Qual pintor é famoso pelas \"bandeirinhas\" de festa junina?",
 		"options": [
 			"Di Cavalcanti",
@@ -8882,7 +8882,7 @@
 		"subthemes": [
 			"base:painting"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Quem pintou \"A Mulher de Cabelos Verdes\"?",
 		"options": [
 			"Tarsila do Amaral",
@@ -8912,7 +8912,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 1.0,
+		"difficulty": 3.0,
 		"question": "Quantas teclas tem um piano padrão?",
 		"options": [
 			"100",
@@ -8942,7 +8942,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual compositor continuou compondo mesmo depois de ficar surdo?",
 		"options": [
 			"Mozart",
@@ -9002,7 +9002,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual ópera de Carlos Gomes fez sucesso no Teatro alla Scala em 1870?",
 		"options": [
 			"Aida",
@@ -9017,7 +9017,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual gênero nasceu no Rio de Janeiro no fim dos anos 1950 com João Gilberto e Tom Jobim?",
 		"options": [
 			"Forró",
@@ -9062,7 +9062,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem é conhecido como o \"Rei do Baião\"?",
 		"options": [
 			"Luiz Gonzaga",
@@ -9077,7 +9077,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual cantor liderou a Jovem Guarda e é chamado de \"Rei\"?",
 		"options": [
 			"Tim Maia",
@@ -9092,7 +9092,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual banda britânica teve John Lennon e Paul McCartney?",
 		"options": [
 			"The Beatles",
@@ -9107,7 +9107,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem era o vocalista do Queen?",
 		"options": [
 			"Mick Jagger",
@@ -9122,7 +9122,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual artista é chamado de \"Rei do Pop\"?",
 		"options": [
 			"Madonna",
@@ -9137,7 +9137,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual artista é chamado de \"Rei do Rock\"?",
 		"options": [
 			"Michael Jackson",
@@ -9182,7 +9182,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual destes instrumentos de corda é tocado com arco?",
 		"options": [
 			"Violoncelo",
@@ -9197,7 +9197,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual tambor grave marca o ritmo nas baterias de samba?",
 		"options": [
 			"Gaita de foles",
@@ -9227,7 +9227,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Na clave de sol, qual nota fica na segunda linha da pauta?",
 		"options": [
 			"Mi",
@@ -9242,7 +9242,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em compasso 4/4, quantos tempos vale uma semibreve?",
 		"options": [
 			"2",
@@ -9257,7 +9257,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em compasso 4/4, quantos tempos vale uma semínima?",
 		"options": [
 			"½",
@@ -9317,7 +9317,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Um grupo de três músicos é chamado de...",
 		"options": [
 			"Dueto",
@@ -9332,7 +9332,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quantas notas tem a escala cromática, sem repetir a oitava?",
 		"options": [
 			"8",
@@ -9377,7 +9377,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Quem compôs \"Clair de Lune\"?",
 		"options": [
 			"Maurice Ravel",
@@ -9392,7 +9392,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Quem compôs o \"Bolero\"?",
 		"options": [
 			"Igor Stravinsky",
@@ -9407,7 +9407,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual ópera de Bizet tem a ária \"Habanera\"?",
 		"options": [
 			"Rigoletto",
@@ -9422,7 +9422,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem compôs a ópera \"Aida\"?",
 		"options": [
 			"Gioachino Rossini",
@@ -9467,7 +9467,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual cantora é chamada de \"Rainha do Rock brasileiro\"?",
 		"options": [
 			"Rita Lee",
@@ -9482,7 +9482,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Bob Marley é o maior ícone de qual gênero jamaicano?",
 		"options": [
 			"Reggae",
@@ -9497,7 +9497,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual gênero nasceu em Nova Orleans, com raízes afro-americanas e improvisação?",
 		"options": [
 			"Disco",
@@ -9512,7 +9512,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "O tango é um gênero musical típico de qual país?",
 		"options": [
 			"Cuba",
@@ -9527,7 +9527,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "O fado é um gênero musical típico de qual país?",
 		"options": [
 			"Portugal",
@@ -9542,7 +9542,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quantos músicos formam um quarteto de cordas?",
 		"options": [
 			"3",
@@ -9557,7 +9557,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Como se chama quem rege uma orquestra?",
 		"options": [
 			"Spalla",
@@ -9587,7 +9587,7 @@
 		"subthemes": [
 			"base:music"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual instrumento de orquestra tem 47 cordas e pedais?",
 		"options": [
 			"Violão",
@@ -9752,7 +9752,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem criou o \"Sítio do Picapau Amarelo\"?",
 		"options": [
 			"Ana Maria Machado",
@@ -9767,7 +9767,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu \"Macunaíma\"?",
 		"options": [
 			"Manuel Bandeira",
@@ -9782,7 +9782,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu \"Morte e Vida Severina\"?",
 		"options": [
 			"João Cabral de Melo Neto",
@@ -9812,7 +9812,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu a \"Canção do Exílio\" (\"Minha terra tem palmeiras\")?",
 		"options": [
 			"Castro Alves",
@@ -9827,7 +9827,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu \"Os Sertões\", sobre a Guerra de Canudos?",
 		"options": [
 			"Graciliano Ramos",
@@ -9857,7 +9857,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual escritor português ganhou o Nobel de Literatura em 1998?",
 		"options": [
 			"José Saramago",
@@ -9902,7 +9902,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu \"Admirável Mundo Novo\"?",
 		"options": [
 			"Aldous Huxley",
@@ -10007,7 +10007,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu \"Crime e Castigo\"?",
 		"options": [
 			"Fiódor Dostoiévski",
@@ -10022,7 +10022,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu \"Guerra e Paz\"?",
 		"options": [
 			"Fiódor Dostoiévski",
@@ -10052,7 +10052,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem escreveu \"O Senhor dos Anéis\"?",
 		"options": [
 			"George R. R. Martin",
@@ -10067,7 +10067,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem escreveu a série \"Harry Potter\"?",
 		"options": [
 			"J. R. R. Tolkien",
@@ -10097,7 +10097,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem escreveu \"Hamlet\"?",
 		"options": [
 			"Christopher Marlowe",
@@ -10112,7 +10112,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu \"Moby Dick\"?",
 		"options": [
 			"Nathaniel Hawthorne",
@@ -10127,7 +10127,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu \"As Aventuras de Tom Sawyer\"?",
 		"options": [
 			"Mark Twain",
@@ -10142,7 +10142,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu \"Oliver Twist\"?",
 		"options": [
 			"Oscar Wilde",
@@ -10217,7 +10217,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Quem escreveu \"O Auto da Compadecida\"?",
 		"options": [
 			"Nelson Rodrigues",
@@ -10247,7 +10247,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu \"O Quinze\"?",
 		"options": [
 			"Cora Coralina",
@@ -10277,7 +10277,7 @@
 		"subthemes": [
 			"base:literature"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem escreveu \"Quarto de Despejo\"?",
 		"options": [
 			"Cecília Meireles",
@@ -10307,7 +10307,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Em qual cidade fica o Taj Mahal?",
 		"options": [
 			"Mumbai",
@@ -10367,7 +10367,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "A famosa casa de ópera com \"velas\" brancas fica em qual país?",
 		"options": [
 			"Austrália",
@@ -10382,7 +10382,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "O Cristo Redentor fica sobre qual morro?",
 		"options": [
 			"Dois Irmãos",
@@ -10412,7 +10412,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual estilo é marcado por paredes grossas e arcos redondos?",
 		"options": [
 			"Românico",
@@ -10472,7 +10472,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual paisagista projetou o calçadão de Copacabana?",
 		"options": [
 			"Roberto Burle Marx",
@@ -10502,7 +10502,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual arquiteto formulou os \"cinco pontos da nova arquitetura\"?",
 		"options": [
 			"Walter Gropius",
@@ -10532,7 +10532,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "A frase \"menos é mais\" é associada a qual arquiteto?",
 		"options": [
 			"Le Corbusier",
@@ -10547,7 +10547,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem projetou a casa \"Fallingwater\", construída sobre uma cachoeira?",
 		"options": [
 			"Renzo Piano",
@@ -10562,7 +10562,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem projetou o Museu Guggenheim de Bilbao?",
 		"options": [
 			"Norman Foster",
@@ -10577,7 +10577,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual era o edifício mais alto do mundo em 2024?",
 		"options": [
 			"Burj Khalifa",
@@ -10592,7 +10592,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual cidade fica o Burj Khalifa?",
 		"options": [
 			"Riad",
@@ -10607,7 +10607,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual cidade fica o Empire State Building?",
 		"options": [
 			"Nova York",
@@ -10637,7 +10637,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em qual cidade fica a Hagia Sophia (Santa Sofia)?",
 		"options": [
 			"Atenas",
@@ -10652,7 +10652,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em qual edifício de Londres fica o sino Big Ben?",
 		"options": [
 			"Torre de Londres",
@@ -10667,7 +10667,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual ponte vermelha e suspensa é símbolo de São Francisco?",
 		"options": [
 			"Rialto",
@@ -10682,7 +10682,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual cidade fica o Partenon?",
 		"options": [
 			"Atenas",
@@ -10697,7 +10697,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Qual coluna grega tem o capitel com volutas em espiral?",
 		"options": [
 			"Jônica",
@@ -10712,7 +10712,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual ordem grega é a mais ornamentada, com folhas de acanto?",
 		"options": [
 			"Coríntia",
@@ -10727,7 +10727,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual material os romanos popularizaram, permitindo cúpulas como a do Panteão?",
 		"options": [
 			"Bambu",
@@ -10742,7 +10742,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 4.0,
 		"question": "Quem projetou a cúpula da Catedral de Florença?",
 		"options": [
 			"Filippo Brunelleschi",
@@ -10757,7 +10757,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quem projetou a cúpula da Basílica de São Pedro, no Vaticano?",
 		"options": [
 			"Brunelleschi",
@@ -10772,7 +10772,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "O Edifício Chrysler, com formas geométricas, é exemplo de qual estilo?",
 		"options": [
 			"Art déco",
@@ -10787,7 +10787,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual estilo do fim do século XIX usa formas orgânicas inspiradas na natureza?",
 		"options": [
 			"Minimalismo",
@@ -10817,7 +10817,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual mausoléu indiano foi construído pelo imperador Shah Jahan para sua esposa?",
 		"options": [
 			"Qutub Minar",
@@ -10832,7 +10832,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual país fica Machu Picchu?",
 		"options": [
 			"Equador",
@@ -10862,7 +10862,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em qual país fica Angkor Wat?",
 		"options": [
 			"Tailândia",
@@ -10892,7 +10892,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é o famoso palácio-fortaleza mouro de Granada?",
 		"options": [
 			"Escorial",
@@ -10922,7 +10922,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem projetou a Catedral de Brasília, com suas colunas curvas?",
 		"options": [
 			"Oscar Niemeyer",
@@ -10937,7 +10937,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "O conjunto da Pampulha, com a Igreja de São Francisco de Assis, fica em qual cidade?",
 		"options": [
 			"Brasília",
@@ -10952,7 +10952,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Como se chama o braço transversal de uma igreja com planta em cruz?",
 		"options": [
 			"Abside",
@@ -10982,7 +10982,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual arquiteta foi a primeira mulher a ganhar o Prêmio Pritzker?",
 		"options": [
 			"Kazuyo Sejima",
@@ -10997,7 +10997,7 @@
 		"subthemes": [
 			"base:architecture"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual arquiteto brasileiro ganhou o Prêmio Pritzker em 2006?",
 		"options": [
 			"Paulo Mendes da Rocha",
@@ -11057,7 +11057,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quem dirigiu \"Pulp Fiction\"?",
 		"options": [
 			"Robert Rodriguez",
@@ -11192,7 +11192,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em \"O Rei Leão\", qual é o nome do pai de Simba?",
 		"options": [
 			"Scar",
@@ -11207,7 +11207,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual ator interpretou Jack Sparrow em \"Piratas do Caribe\"?",
 		"options": [
 			"Leonardo DiCaprio",
@@ -11222,7 +11222,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual ator ganhou o Oscar por \"O Regresso\" (2015)?",
 		"options": [
 			"Tom Hardy",
@@ -11237,7 +11237,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em \"Star Wars\", quem é o pai de Luke Skywalker?",
 		"options": [
 			"Han Solo",
@@ -11252,7 +11252,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é o nome da escola de magia de \"Harry Potter\"?",
 		"options": [
 			"Durmstrang",
@@ -11267,7 +11267,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual saga aparece o personagem Frodo Bolseiro?",
 		"options": [
 			"O Senhor dos Anéis",
@@ -11327,7 +11327,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual ator interpretou Tony Stark nos filmes da Marvel?",
 		"options": [
 			"Mark Ruffalo",
@@ -11342,7 +11342,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual vilão reúne as Joias do Infinito nos filmes dos Vingadores?",
 		"options": [
 			"Loki",
@@ -11372,7 +11372,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual filme brasileiro de 2007 tem o Capitão Nascimento, do BOPE?",
 		"options": [
 			"Cidade de Deus",
@@ -11387,7 +11387,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 3.0,
+		"difficulty": 1.0,
 		"question": "Qual filme brasileiro ganhou o Oscar de Melhor Filme Internacional em 2025?",
 		"options": [
 			"Bacurau",
@@ -11402,7 +11402,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual filme brasileiro ganhou a Palma de Ouro em Cannes, em 1962?",
 		"options": [
 			"Vidas Secas",
@@ -11447,7 +11447,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual astro do cinema mudo é famoso pelo personagem Carlitos?",
 		"options": [
 			"Stan Laurel",
@@ -11462,7 +11462,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual longa-metragem de 1927 é considerado o primeiro filme falado?",
 		"options": [
 			"Tempos Modernos",
@@ -11477,7 +11477,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual filme de 1993 mostra dinossauros recriados em um parque?",
 		"options": [
 			"Jurassic Park",
@@ -11492,7 +11492,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual filme de 1999 Neo descobre que vive numa simulação?",
 		"options": [
 			"Blade Runner",
@@ -11507,7 +11507,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "De qual franquia é a frase \"Que a Força esteja com você\"?",
 		"options": [
 			"Star Trek",
@@ -11522,7 +11522,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual filme de 2009 se passa no planeta Pandora?",
 		"options": [
 			"Interestelar",
@@ -11537,7 +11537,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é a maior bilheteria da história do cinema, sem ajuste pela inflação?",
 		"options": [
 			"Star Wars: O Despertar da Força",
@@ -11552,7 +11552,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual estúdio criou \"Toy Story\" e \"Procurando Nemo\"?",
 		"options": [
 			"Illumination",
@@ -11627,7 +11627,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual festival de cinema entrega o Leão de Ouro?",
 		"options": [
 			"Berlim",
@@ -11642,7 +11642,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual festival de cinema entrega o Urso de Ouro?",
 		"options": [
 			"Berlim",
@@ -11657,7 +11657,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Como se chama quem escreve o roteiro de um filme?",
 		"options": [
 			"Montador",
@@ -11672,7 +11672,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual personagem diz \"Ao infinito e além!\"?",
 		"options": [
 			"Rex",
@@ -11687,7 +11687,7 @@
 		"subthemes": [
 			"base:cinema"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em \"Procurando Nemo\", que tipo de peixe é o Nemo?",
 		"options": [
 			"Tubarão",
@@ -11747,7 +11747,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual princesa Mario costuma resgatar?",
 		"options": [
 			"Zelda",
@@ -11762,7 +11762,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é o nome do rei tartaruga, vilão dos jogos do Mario?",
 		"options": [
 			"King K. Rool",
@@ -11807,7 +11807,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual empresa criou o PlayStation?",
 		"options": [
 			"Microsoft",
@@ -11822,7 +11822,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual empresa criou o Xbox?",
 		"options": [
 			"Microsoft",
@@ -11837,7 +11837,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em que ano o primeiro PlayStation foi lançado no Japão?",
 		"options": [
 			"1994",
@@ -11852,7 +11852,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual jogo de 1980 um personagem amarelo come pastilhas num labirinto?",
 		"options": [
 			"Space Invaders",
@@ -11867,7 +11867,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em qual jogo Mario apareceu pela primeira vez, ainda como \"Jumpman\"?",
 		"options": [
 			"Mario Kart",
@@ -11882,7 +11882,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual jogo da Epic Games popularizou o battle royale com construção de estruturas?",
 		"options": [
 			"Free Fire",
@@ -11897,7 +11897,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual battle royale para celular, da Garena, é muito popular no Brasil?",
 		"options": [
 			"Free Fire",
@@ -11912,7 +11912,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em Minecraft, qual criatura verde explode perto do jogador?",
 		"options": [
 			"Esqueleto",
@@ -11942,7 +11942,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual jogo estão os personagens Steve e Alex?",
 		"options": [
 			"Terraria",
@@ -11957,7 +11957,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual jogo de futebol da EA se chamava FIFA até 2023?",
 		"options": [
 			"eFootball",
@@ -11972,7 +11972,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual série de jogos tem o personagem Kratos?",
 		"options": [
 			"God of War",
@@ -12002,7 +12002,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual série de jogos se passa no reino de Hyrule?",
 		"options": [
 			"Kingdom Hearts",
@@ -12062,7 +12062,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual jogo da Riot Games tem partidas de 5 contra 5 com campeões?",
 		"options": [
 			"Dota 2",
@@ -12092,7 +12092,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual jogo de tiro da Valve opõe terroristas e contraterroristas?",
 		"options": [
 			"Counter-Strike",
@@ -12122,7 +12122,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual console da Nintendo, de 2017, funciona como portátil e de mesa?",
 		"options": [
 			"Wii U",
@@ -12137,7 +12137,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual foi o primeiro console de videogame doméstico comercial (1972)?",
 		"options": [
 			"ColecoVision",
@@ -12197,7 +12197,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual personagem rosa da Nintendo engole inimigos e copia seus poderes?",
 		"options": [
 			"Kirby",
@@ -12242,7 +12242,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual série de terror da Capcom tem zumbis em Raccoon City?",
 		"options": [
 			"The Last of Us",
@@ -12257,7 +12257,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual jogo de 2013 da Naughty Dog acompanha Joel e Ellie?",
 		"options": [
 			"Days Gone",
@@ -12272,7 +12272,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "O que significa a sigla RPG?",
 		"options": [
 			"Rapid Play Game",
@@ -12302,7 +12302,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em jogos, o que é um NPC?",
 		"options": [
 			"Um item raro",
@@ -12317,7 +12317,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Como gênero de jogo, o que significa FPS?",
 		"options": [
 			"Corrida",
@@ -12332,7 +12332,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual jogo de dança da Ubisoft é famoso em festas?",
 		"options": [
 			"Guitar Hero",
@@ -12377,7 +12377,7 @@
 		"subthemes": [
 			"base:games"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em \"Among Us\", como são chamados os jogadores que sabotam a nave?",
 		"options": [
 			"Fantasmas",
@@ -12422,7 +12422,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em que ano o Brasil ganhou sua primeira Copa do Mundo?",
 		"options": [
 			"1970",
@@ -12437,7 +12437,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual país sediou a Copa do Mundo de 2014?",
 		"options": [
 			"Brasil",
@@ -12452,7 +12452,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual seleção ganhou a Copa do Mundo de 2022?",
 		"options": [
 			"Argentina",
@@ -12512,7 +12512,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quantos pontos vale uma cesta feita de fora da linha de três?",
 		"options": [
 			"4",
@@ -12542,7 +12542,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual piloto brasileiro foi tricampeão da Fórmula 1 e morreu em 1994?",
 		"options": [
 			"Rubens Barrichello",
@@ -12557,7 +12557,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quantos títulos mundiais de Fórmula 1 Lewis Hamilton tem (até 2024)?",
 		"options": [
 			"5",
@@ -12572,7 +12572,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual atleta jamaicano tem o recorde mundial dos 100 metros rasos?",
 		"options": [
 			"Carl Lewis",
@@ -12587,7 +12587,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual nadador americano tem mais medalhas de ouro olímpicas?",
 		"options": [
 			"Michael Phelps",
@@ -12617,7 +12617,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual cidade foram os Jogos Olímpicos de 2016?",
 		"options": [
 			"Tóquio",
@@ -12632,7 +12632,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "De quantos em quantos anos acontecem os Jogos Olímpicos de Verão?",
 		"options": [
 			"2",
@@ -12647,7 +12647,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual esporte é disputado no torneio de Wimbledon?",
 		"options": [
 			"Tênis",
@@ -12662,7 +12662,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual tenista brasileiro foi número 1 do mundo e venceu Roland Garros três vezes?",
 		"options": [
 			"Thomaz Bellucci",
@@ -12677,7 +12677,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em qual Grand Slam de tênis a quadra é de saibro?",
 		"options": [
 			"Australian Open",
@@ -12707,7 +12707,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quanto dura uma partida de futebol profissional, sem acréscimos?",
 		"options": [
 			"80 minutos",
@@ -12722,7 +12722,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "No futebol, quantos cartões amarelos no mesmo jogo resultam em expulsão?",
 		"options": [
 			"4",
@@ -12752,7 +12752,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em qual destes esportes existe o \"strike\"?",
 		"options": [
 			"Natação",
@@ -12767,7 +12767,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "No golfe, terminar um buraco com uma tacada abaixo do par é um...",
 		"options": [
 			"Eagle",
@@ -12782,7 +12782,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual arte marcial brasileira mistura luta, dança e música?",
 		"options": [
 			"Muay thai",
@@ -12797,7 +12797,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "De qual país vem o judô?",
 		"options": [
 			"Japão",
@@ -12827,7 +12827,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "O Super Bowl é a final de qual esporte?",
 		"options": [
 			"Basquete",
@@ -12842,7 +12842,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a principal liga de basquete profissional dos Estados Unidos?",
 		"options": [
 			"NBA",
@@ -12857,7 +12857,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual jogador da NBA é conhecido como \"King James\"?",
 		"options": [
 			"Kobe Bryant",
@@ -12872,7 +12872,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual jogador argentino ganhou oito Bolas de Ouro?",
 		"options": [
 			"Diego Maradona",
@@ -12887,7 +12887,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual jogador português é o maior artilheiro da história das seleções?",
 		"options": [
 			"Bruno Fernandes",
@@ -12902,7 +12902,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual brasileira foi eleita seis vezes a melhor jogadora do mundo pela FIFA?",
 		"options": [
 			"Cristiane",
@@ -12917,7 +12917,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual ginasta brasileira ganhou ouro olímpico no salto em Tóquio 2020?",
 		"options": [
 			"Jade Barbosa",
@@ -12932,7 +12932,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual skatista brasileira ganhou prata em Tóquio 2020, com 13 anos?",
 		"options": [
 			"Dora Varella",
@@ -12947,7 +12947,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual surfista foi o primeiro brasileiro campeão mundial, em 2014?",
 		"options": [
 			"Adriano de Souza",
@@ -12962,7 +12962,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quantos pontos vale um touchdown no futebol americano?",
 		"options": [
 			"3",
@@ -12977,7 +12977,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quantos jogadores de cada time ficam em quadra no vôlei de praia?",
 		"options": [
 			"3",
@@ -13007,7 +13007,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é a mais famosa corrida de ciclismo, disputada na França?",
 		"options": [
 			"Giro d'Italia",
@@ -13052,7 +13052,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual foi o placar de Brasil x Alemanha na semifinal da Copa de 2014?",
 		"options": [
 			"1 a 7",
@@ -13067,7 +13067,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "No xadrez, qual peça se move em \"L\"?",
 		"options": [
 			"Cavalo",
@@ -13082,7 +13082,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "No xadrez, como se chama o lance que ataca o rei sem que ele tenha como escapar?",
 		"options": [
 			"En passant",
@@ -13097,7 +13097,7 @@
 		"subthemes": [
 			"base:sports"
 		],
-		"difficulty": 3.0,
+		"difficulty": 5.0,
 		"question": "Qual clube é o maior campeão da Copa Libertadores?",
 		"options": [
 			"River Plate",
@@ -13217,7 +13217,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual palavra indica ordem decrescente?",
 		"options": [
 			"REVERSE",
@@ -13232,7 +13232,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual cláusula agrupa linhas com valores iguais?",
 		"options": [
 			"PARTITION",
@@ -13247,7 +13247,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual função conta o número de linhas?",
 		"options": [
 			"NUM()",
@@ -13262,7 +13262,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual função soma os valores de uma coluna?",
 		"options": [
 			"PLUS()",
@@ -13337,7 +13337,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "No LIKE, qual símbolo representa exatamente um caractere?",
 		"options": [
 			"#",
@@ -13382,7 +13382,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual operador verifica se um valor está dentro de um intervalo?",
 		"options": [
 			"RANGE",
@@ -13442,7 +13442,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual restrição identifica unicamente cada linha de uma tabela?",
 		"options": [
 			"CHECK",
@@ -13457,7 +13457,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual restrição faz referência à chave de outra tabela?",
 		"options": [
 			"PRIMARY KEY",
@@ -13472,7 +13472,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual restrição impede valores nulos em uma coluna?",
 		"options": [
 			"CHECK",
@@ -13502,7 +13502,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual comando cria uma nova tabela?",
 		"options": [
 			"ADD TABLE",
@@ -13517,7 +13517,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual comando apaga rapidamente todas as linhas, mantendo a estrutura da tabela?",
 		"options": [
 			"DELETE TABLE",
@@ -13652,7 +13652,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "O que acontece com os NULL em COUNT(coluna)?",
 		"options": [
 			"Contam como 1",
@@ -13712,7 +13712,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual comando concede permissões a um usuário?",
 		"options": [
 			"PERMIT",
@@ -13727,7 +13727,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual comando retira permissões de um usuário?",
 		"options": [
 			"REMOVE",
@@ -13742,7 +13742,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Qual forma normal exige valores atômicos e nenhum grupo repetido?",
 		"options": [
 			"1FN",
@@ -13772,7 +13772,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual tipo de dado é usado para números inteiros?",
 		"options": [
 			"TEXT",
@@ -13787,7 +13787,7 @@
 		"subthemes": [
 			"base:sql"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual função retorna o maior valor de uma coluna?",
 		"options": [
 			"TOP()",
@@ -13862,7 +13862,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual palavra-chave indica que uma classe herda de outra?",
 		"options": [
 			"implements",
@@ -13907,7 +13907,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual modificador deixa um membro visível apenas dentro da própria classe?",
 		"options": [
 			"public",
@@ -13922,7 +13922,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual modificador deixa um membro acessível de qualquer lugar?",
 		"options": [
 			"internal",
@@ -13997,7 +13997,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é o tamanho de um int em Java?",
 		"options": [
 			"64 bits",
@@ -14012,7 +14012,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual tipo primitivo guarda verdadeiro ou falso?",
 		"options": [
 			"Boolean",
@@ -14042,7 +14042,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual é o valor padrão de um campo int não inicializado?",
 		"options": [
 			"0",
@@ -14087,7 +14087,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual laço repete enquanto uma condição for verdadeira?",
 		"options": [
 			"try",
@@ -14117,7 +14117,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual palavra-chave sai imediatamente de um laço?",
 		"options": [
 			"break",
@@ -14147,7 +14147,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual estrutura trata exceções?",
 		"options": [
 			"do-while",
@@ -14177,7 +14177,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual palavra-chave lança uma exceção?",
 		"options": [
 			"throw",
@@ -14192,7 +14192,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Acessar uma posição inexistente de um array lança qual exceção?",
 		"options": [
 			"ArrayIndexOutOfBoundsException",
@@ -14207,7 +14207,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Chamar um método em uma referência null lança...",
 		"options": [
 			"StackOverflowError",
@@ -14237,7 +14237,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é o índice do primeiro elemento de um array em Java?",
 		"options": [
 			"0",
@@ -14252,7 +14252,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Como se obtém o tamanho de um array?",
 		"options": [
 			"size()",
@@ -14267,7 +14267,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Qual método informa o tamanho de uma String?",
 		"options": [
 			"length",
@@ -14297,7 +14297,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Em Java, objetos String são...",
 		"options": [
 			"Tipos primitivos",
@@ -14342,7 +14342,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual coleção armazena pares chave-valor?",
 		"options": [
 			"HashMap",
@@ -14387,7 +14387,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 3.0,
+		"difficulty": 4.0,
 		"question": "Desde o Java 8, que palavra-chave permite métodos com implementação em interfaces?",
 		"options": [
 			"abstract",
@@ -14477,7 +14477,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual anotação indica que um método sobrescreve outro?",
 		"options": [
 			"@Overload",
@@ -14492,7 +14492,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "O que libera automaticamente a memória de objetos sem referências?",
 		"options": [
 			"free()",
@@ -14507,7 +14507,7 @@
 		"subthemes": [
 			"base:java"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual palavra-chave traz classes de outros pacotes para o arquivo?",
 		"options": [
 			"include",
@@ -14612,7 +14612,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é o resultado de (2 + 3) * 4?",
 		"options": [
 			"14",
@@ -14627,7 +14627,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quantas vezes o laço for (i = 0; i < 5; i++) executa?",
 		"options": [
 			"6",
@@ -14657,7 +14657,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quantas vezes o laço for (i = 10; i > 0; i -= 2) executa?",
 		"options": [
 			"6",
@@ -14672,7 +14672,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Começando com x = 1, quanto vale x depois de repetir 3 vezes \"x = x * 2\"?",
 		"options": [
 			"6",
@@ -14687,7 +14687,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Quanto vale x após: x = 5; x += 3; x -= 2?",
 		"options": [
 			"3",
@@ -14732,7 +14732,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quantos valores diferentes cabem em 8 bits?",
 		"options": [
 			"512",
@@ -14792,7 +14792,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual estrutura escolhe entre caminhos com base em uma condição?",
 		"options": [
 			"Função recursiva",
@@ -14807,7 +14807,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Uma função que chama a si mesma é chamada de...",
 		"options": [
 			"Recursiva",
@@ -14852,7 +14852,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "A busca binária só funciona em listas...",
 		"options": [
 			"Com números pares",
@@ -14882,7 +14882,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Qual é a complexidade de percorrer uma lista inteira uma vez?",
 		"options": [
 			"O(n²)",
@@ -14912,7 +14912,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "A AND B é verdadeiro quando...",
 		"options": [
 			"Os dois são falsos",
@@ -14957,7 +14957,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 3.0,
 		"question": "Quantas linhas tem a tabela-verdade de uma expressão com 3 variáveis?",
 		"options": [
 			"9",
@@ -14987,7 +14987,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é o resultado de 5 > 3 && 2 > 4?",
 		"options": [
 			"true",
@@ -15002,7 +15002,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é o resultado de 5 > 3 || 2 > 4?",
 		"options": [
 			"true",
@@ -15017,7 +15017,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em linguagens derivadas do C, qual operador testa igualdade?",
 		"options": [
 			":=",
@@ -15032,7 +15032,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em C e Java, qual a diferença entre = e ==?",
 		"options": [
 			"= atribui; == compara",
@@ -15077,7 +15077,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Um laço while (true) sem break executa...",
 		"options": [
 			"Nenhuma vez",
@@ -15092,7 +15092,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "No pior caso, quantas comparações a busca linear faz numa lista de 100 itens?",
 		"options": [
 			"50",
@@ -15137,7 +15137,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é o próximo número da sequência 1, 1, 2, 3, 5, 8...?",
 		"options": [
 			"11",
@@ -15152,7 +15152,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Como se chama a sequência 1, 1, 2, 3, 5, 8...?",
 		"options": [
 			"Euler",
@@ -15182,7 +15182,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 3.0,
+		"difficulty": 2.0,
 		"question": "Quanto vale 2 elevado a 10?",
 		"options": [
 			"1000",
@@ -15197,7 +15197,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Qual é o resultado de 15 % 5?",
 		"options": [
 			"0",
@@ -15212,7 +15212,7 @@
 		"subthemes": [
 			"base:logic"
 		],
-		"difficulty": 2.0,
+		"difficulty": 1.0,
 		"question": "Em pseudocódigo: SE nota >= 7 ENTÃO \"aprovado\" SENÃO \"reprovado\". Com nota 7, o resultado é...",
 		"options": [
 			"erro",
@@ -15221,5 +15221,1475 @@
 			"aprovado"
 		],
 		"answer": 3
+	},
+	{
+		"id": "base:brazil_geo_54",
+		"subthemes": [
+			"base:brazil_geo"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é o ponto mais oriental do Brasil continental?",
+		"options": [
+			"Ponta do Calcanhar",
+			"Cabo de Santo Agostinho",
+			"Cabo de São Roque",
+			"Ponta do Seixas"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:brazil_geo_55",
+		"subthemes": [
+			"base:brazil_geo"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é o único estado brasileiro que faz fronteira com três países?",
+		"options": [
+			"Amazonas",
+			"Roraima",
+			"Acre",
+			"Pará"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:brazil_geo_56",
+		"subthemes": [
+			"base:brazil_geo"
+		],
+		"difficulty": 4.0,
+		"question": "Qual estado tem o litoral mais extenso do Brasil?",
+		"options": [
+			"Bahia",
+			"Maranhão",
+			"Rio de Janeiro",
+			"Ceará"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:brazil_geo_57",
+		"subthemes": [
+			"base:brazil_geo"
+		],
+		"difficulty": 5.0,
+		"question": "Qual é o maior município do Brasil em área?",
+		"options": [
+			"Corumbá (MS)",
+			"São Gabriel da Cachoeira (AM)",
+			"Altamira (PA)",
+			"Barcelos (AM)"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:brazil_geo_58",
+		"subthemes": [
+			"base:brazil_geo"
+		],
+		"difficulty": 5.0,
+		"question": "Qual é o segundo ponto mais alto do Brasil?",
+		"options": [
+			"Monte Roraima",
+			"Pedra da Mina",
+			"Pico da Bandeira",
+			"Pico 31 de Março"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:brazil_geo_59",
+		"subthemes": [
+			"base:brazil_geo"
+		],
+		"difficulty": 5.0,
+		"question": "Quantos municípios tem Minas Gerais?",
+		"options": [
+			"497",
+			"645",
+			"853",
+			"417"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:physical_geo_53",
+		"subthemes": [
+			"base:physical_geo"
+		],
+		"difficulty": 4.0,
+		"question": "Contando os territórios ultramarinos, qual país tem mais fusos horários?",
+		"options": [
+			"Reino Unido",
+			"Rússia",
+			"França",
+			"Estados Unidos"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:physical_geo_54",
+		"subthemes": [
+			"base:physical_geo"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é a sede de governo nacional mais alta do mundo?",
+		"options": [
+			"La Paz",
+			"Thimphu",
+			"Quito",
+			"Bogotá"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:physical_geo_55",
+		"subthemes": [
+			"base:physical_geo"
+		],
+		"difficulty": 5.0,
+		"question": "Qual é o maior lago de água doce do mundo em área?",
+		"options": [
+			"Lago Vitória",
+			"Lago Superior",
+			"Lago Baikal",
+			"Lago Huron"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:physical_geo_56",
+		"subthemes": [
+			"base:physical_geo"
+		],
+		"difficulty": 5.0,
+		"question": "Qual ponto da superfície terrestre fica mais distante do centro da Terra?",
+		"options": [
+			"Cume do Aconcágua",
+			"Cume do Everest",
+			"Cume do Chimborazo",
+			"Cume do Kilimanjaro"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:biology_51",
+		"subthemes": [
+			"base:biology"
+		],
+		"difficulty": 4.0,
+		"question": "Qual estrutura do olho não tem vasos sanguíneos e recebe oxigênio direto do ar?",
+		"options": [
+			"Esclera",
+			"Córnea",
+			"Retina",
+			"Íris"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:biology_52",
+		"subthemes": [
+			"base:biology"
+		],
+		"difficulty": 4.0,
+		"question": "Como se chama a produção de RNA a partir do DNA?",
+		"options": [
+			"Mutação",
+			"Tradução",
+			"Transcrição",
+			"Replicação"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:biology_53",
+		"subthemes": [
+			"base:biology"
+		],
+		"difficulty": 4.0,
+		"question": "Qual glândula é chamada de \"glândula mestra\"?",
+		"options": [
+			"Hipófise",
+			"Pineal",
+			"Tireoide",
+			"Suprarrenal"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:biology_54",
+		"subthemes": [
+			"base:biology"
+		],
+		"difficulty": 4.0,
+		"question": "Qual pesquisadora produziu a \"Fotografia 51\", essencial para descobrir a estrutura do DNA?",
+		"options": [
+			"Lynn Margulis",
+			"Marie Curie",
+			"Barbara McClintock",
+			"Rosalind Franklin"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:biology_55",
+		"subthemes": [
+			"base:biology"
+		],
+		"difficulty": 5.0,
+		"question": "Quantos pares de nervos cranianos tem o ser humano?",
+		"options": [
+			"8",
+			"31",
+			"10",
+			"12"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:biology_56",
+		"subthemes": [
+			"base:biology"
+		],
+		"difficulty": 5.0,
+		"question": "Qual célula produz a mielina no sistema nervoso central?",
+		"options": [
+			"Oligodendrócito",
+			"Célula de Schwann",
+			"Astrócito",
+			"Micróglia"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:biology_57",
+		"subthemes": [
+			"base:biology"
+		],
+		"difficulty": 5.0,
+		"question": "Qual é o maior órgão linfoide do corpo humano?",
+		"options": [
+			"Baço",
+			"Timo",
+			"Amígdala",
+			"Apêndice"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:chemistry_52",
+		"subthemes": [
+			"base:chemistry"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é o elemento químico mais eletronegativo?",
+		"options": [
+			"Oxigênio",
+			"Nitrogênio",
+			"Cloro",
+			"Flúor"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:chemistry_53",
+		"subthemes": [
+			"base:chemistry"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é o símbolo químico do tungstênio?",
+		"options": [
+			"Wo",
+			"Tg",
+			"W",
+			"Tu"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:chemistry_54",
+		"subthemes": [
+			"base:chemistry"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é o metal mais abundante na crosta terrestre?",
+		"options": [
+			"Cálcio",
+			"Alumínio",
+			"Ferro",
+			"Magnésio"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:chemistry_55",
+		"subthemes": [
+			"base:chemistry"
+		],
+		"difficulty": 4.0,
+		"question": "Qual gás tem cheiro de ovo podre?",
+		"options": [
+			"Amônia (NH3)",
+			"Metano (CH4)",
+			"Sulfeto de hidrogênio (H2S)",
+			"Monóxido de carbono (CO)"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:chemistry_56",
+		"subthemes": [
+			"base:chemistry"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é o número atômico do ferro?",
+		"options": [
+			"26",
+			"56",
+			"24",
+			"28"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:chemistry_57",
+		"subthemes": [
+			"base:chemistry"
+		],
+		"difficulty": 5.0,
+		"question": "Qual é o elemento mais denso conhecido, em condições normais?",
+		"options": [
+			"Ósmio",
+			"Ouro",
+			"Platina",
+			"Chumbo"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:chemistry_58",
+		"subthemes": [
+			"base:chemistry"
+		],
+		"difficulty": 5.0,
+		"question": "Qual químico criou a escala de pH, em 1909?",
+		"options": [
+			"Søren Sørensen",
+			"Svante Arrhenius",
+			"Gilbert Lewis",
+			"Linus Pauling"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:physics_51",
+		"subthemes": [
+			"base:physics"
+		],
+		"difficulty": 4.0,
+		"question": "Quem descobriu o elétron, em 1897?",
+		"options": [
+			"Niels Bohr",
+			"J. J. Thomson",
+			"Ernest Rutherford",
+			"John Dalton"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:physics_52",
+		"subthemes": [
+			"base:physics"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é, aproximadamente, a velocidade de escape da Terra?",
+		"options": [
+			"42 km/s",
+			"11,2 km/s",
+			"7,9 km/s",
+			"3,0 km/s"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:physics_53",
+		"subthemes": [
+			"base:physics"
+		],
+		"difficulty": 4.0,
+		"question": "Como se chama a condução de corrente sem resistência, abaixo de certa temperatura?",
+		"options": [
+			"Piezoeletricidade",
+			"Semicondução",
+			"Ferromagnetismo",
+			"Supercondutividade"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:physics_54",
+		"subthemes": [
+			"base:physics"
+		],
+		"difficulty": 5.0,
+		"question": "Qual é a unidade de indutância no SI?",
+		"options": [
+			"Weber",
+			"Henry",
+			"Tesla",
+			"Farad"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:physics_55",
+		"subthemes": [
+			"base:physics"
+		],
+		"difficulty": 5.0,
+		"question": "Qual é o valor aproximado da constante de Planck?",
+		"options": [
+			"6,63 × 10⁻³⁴ J·s",
+			"6,67 × 10⁻¹¹ J·s",
+			"9,11 × 10⁻³¹ J·s",
+			"1,38 × 10⁻²³ J·s"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:physics_56",
+		"subthemes": [
+			"base:physics"
+		],
+		"difficulty": 5.0,
+		"question": "Quem formulou as equações que unificaram eletricidade e magnetismo?",
+		"options": [
+			"James Clerk Maxwell",
+			"Michael Faraday",
+			"André-Marie Ampère",
+			"Heinrich Hertz"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:astronomy_51",
+		"subthemes": [
+			"base:astronomy"
+		],
+		"difficulty": 4.0,
+		"question": "Qual planeta tinha mais luas conhecidas em 2024?",
+		"options": [
+			"Júpiter",
+			"Saturno",
+			"Urano",
+			"Netuno"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:astronomy_52",
+		"subthemes": [
+			"base:astronomy"
+		],
+		"difficulty": 5.0,
+		"question": "Como se chama a massa máxima de uma anã branca antes de colapsar?",
+		"options": [
+			"Limite de Chandrasekhar",
+			"Raio de Schwarzschild",
+			"Limite de Roche",
+			"Limite de Eddington"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:astronomy_53",
+		"subthemes": [
+			"base:astronomy"
+		],
+		"difficulty": 5.0,
+		"question": "Qual grande lua de Netuno orbita em sentido retrógrado?",
+		"options": [
+			"Caronte",
+			"Proteu",
+			"Nereida",
+			"Tritão"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:astronomy_54",
+		"subthemes": [
+			"base:astronomy"
+		],
+		"difficulty": 5.0,
+		"question": "Aproximadamente, quantas unidades astronômicas separam o Sol de Netuno?",
+		"options": [
+			"10 UA",
+			"5 UA",
+			"30 UA",
+			"100 UA"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:empire_52",
+		"subthemes": [
+			"base:empire"
+		],
+		"difficulty": 5.0,
+		"question": "Qual tratado de 1825 levou Portugal a reconhecer a independência do Brasil?",
+		"options": [
+			"Tratado de Petrópolis",
+			"Tratado de Madri",
+			"Tratado do Rio de Janeiro",
+			"Tratado de Tordesilhas"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:world_wars_52",
+		"subthemes": [
+			"base:world_wars"
+		],
+		"difficulty": 5.0,
+		"question": "Qual era o nome do plano alemão de 1940 para invadir a Grã-Bretanha?",
+		"options": [
+			"Operação Tufão",
+			"Operação Leão-Marinho",
+			"Operação Barbarossa",
+			"Operação Cidadela"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:world_wars_53",
+		"subthemes": [
+			"base:world_wars"
+		],
+		"difficulty": 5.0,
+		"question": "Qual encouraçado alemão afundou o HMS Hood em 1941?",
+		"options": [
+			"Bismarck",
+			"Scharnhorst",
+			"Admiral Graf Spee",
+			"Tirpitz"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:ancient_51",
+		"subthemes": [
+			"base:ancient"
+		],
+		"difficulty": 4.0,
+		"question": "Qual imperador romano mandou construir uma muralha na Britânia?",
+		"options": [
+			"Cláudio",
+			"Adriano",
+			"Vespasiano",
+			"Trajano"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:ancient_52",
+		"subthemes": [
+			"base:ancient"
+		],
+		"difficulty": 4.0,
+		"question": "Qual batalha de 31 a.C. deu a Otaviano a vitória sobre Marco Antônio e Cleópatra?",
+		"options": [
+			"Filipos",
+			"Farsália",
+			"Zama",
+			"Áccio"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:ancient_53",
+		"subthemes": [
+			"base:ancient"
+		],
+		"difficulty": 4.0,
+		"question": "Qual general romano derrotou Aníbal na Batalha de Zama?",
+		"options": [
+			"Fábio Máximo",
+			"Pompeu",
+			"Caio Mário",
+			"Cipião Africano"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:ancient_54",
+		"subthemes": [
+			"base:ancient"
+		],
+		"difficulty": 4.0,
+		"question": "Qual rei persa foi derrotado por Alexandre, o Grande, em Gaugamela?",
+		"options": [
+			"Artaxerxes II",
+			"Ciro II",
+			"Dario III",
+			"Xerxes I"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:ancient_55",
+		"subthemes": [
+			"base:ancient"
+		],
+		"difficulty": 5.0,
+		"question": "Qual povo é considerado o primeiro a cunhar moedas, no século VII a.C.?",
+		"options": [
+			"Lídios",
+			"Fenícios",
+			"Sumérios",
+			"Egípcios"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:ancient_56",
+		"subthemes": [
+			"base:ancient"
+		],
+		"difficulty": 5.0,
+		"question": "Como se chamava o conselho de anciãos de Esparta?",
+		"options": [
+			"Areópago",
+			"Bulé",
+			"Gerúsia",
+			"Eclésia"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:painting_52",
+		"subthemes": [
+			"base:painting"
+		],
+		"difficulty": 5.0,
+		"question": "Quem pintou \"Independência ou Morte\" (1888), a cena do Grito do Ipiranga?",
+		"options": [
+			"Victor Meirelles",
+			"Pedro Américo",
+			"Almeida Júnior",
+			"Rodolfo Amoedo"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:music_51",
+		"subthemes": [
+			"base:music"
+		],
+		"difficulty": 4.0,
+		"question": "Quem compôs o ciclo de óperas \"O Anel do Nibelungo\"?",
+		"options": [
+			"Gustav Mahler",
+			"Richard Wagner",
+			"Richard Strauss",
+			"Giuseppe Verdi"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:music_52",
+		"subthemes": [
+			"base:music"
+		],
+		"difficulty": 4.0,
+		"question": "Quem compôs \"A Sagração da Primavera\"?",
+		"options": [
+			"Dmitri Shostakovich",
+			"Sergei Rachmaninoff",
+			"Igor Stravinsky",
+			"Sergei Prokofiev"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:music_53",
+		"subthemes": [
+			"base:music"
+		],
+		"difficulty": 4.0,
+		"question": "Quem compôs \"Aquarela do Brasil\" (1939)?",
+		"options": [
+			"Noel Rosa",
+			"Dorival Caymmi",
+			"Ary Barroso",
+			"Pixinguinha"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:music_54",
+		"subthemes": [
+			"base:music"
+		],
+		"difficulty": 5.0,
+		"question": "Quantos sustenidos tem a armadura de clave de Mi maior?",
+		"options": [
+			"2",
+			"4",
+			"3",
+			"5"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:music_55",
+		"subthemes": [
+			"base:music"
+		],
+		"difficulty": 5.0,
+		"question": "Qual compositor austríaco criou o dodecafonismo?",
+		"options": [
+			"Anton Webern",
+			"Arnold Schoenberg",
+			"Gustav Mahler",
+			"Alban Berg"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:music_56",
+		"subthemes": [
+			"base:music"
+		],
+		"difficulty": 5.0,
+		"question": "Qual é o intervalo entre as notas dó e sol (subindo)?",
+		"options": [
+			"Quarta justa",
+			"Sexta maior",
+			"Terça maior",
+			"Quinta justa"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:literature_51",
+		"subthemes": [
+			"base:literature"
+		],
+		"difficulty": 4.0,
+		"question": "Quem escreveu \"O Primo Basílio\"?",
+		"options": [
+			"Júlio Dinis",
+			"Almeida Garrett",
+			"Camilo Castelo Branco",
+			"Eça de Queirós"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:literature_52",
+		"subthemes": [
+			"base:literature"
+		],
+		"difficulty": 4.0,
+		"question": "Quem escreveu o livro de contos \"Sagarana\"?",
+		"options": [
+			"Jorge Amado",
+			"Graciliano Ramos",
+			"José Lins do Rego",
+			"Guimarães Rosa"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:literature_53",
+		"subthemes": [
+			"base:literature"
+		],
+		"difficulty": 4.0,
+		"question": "Quem escreveu \"Ensaio sobre a Cegueira\"?",
+		"options": [
+			"José Saramago",
+			"António Lobo Antunes",
+			"Mia Couto",
+			"Valter Hugo Mãe"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:literature_54",
+		"subthemes": [
+			"base:literature"
+		],
+		"difficulty": 4.0,
+		"question": "Quem escreveu \"Ulisses\" (1922)?",
+		"options": [
+			"T. S. Eliot",
+			"James Joyce",
+			"Virginia Woolf",
+			"Samuel Beckett"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:literature_55",
+		"subthemes": [
+			"base:literature"
+		],
+		"difficulty": 4.0,
+		"question": "Quem escreveu \"Em Busca do Tempo Perdido\"?",
+		"options": [
+			"André Gide",
+			"Marcel Proust",
+			"Gustave Flaubert",
+			"Émile Zola"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:literature_56",
+		"subthemes": [
+			"base:literature"
+		],
+		"difficulty": 5.0,
+		"question": "Qual poeta publicou em vida um único livro, \"Eu\" (1912)?",
+		"options": [
+			"Raimundo Correia",
+			"Augusto dos Anjos",
+			"Olavo Bilac",
+			"Cruz e Sousa"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:literature_57",
+		"subthemes": [
+			"base:literature"
+		],
+		"difficulty": 5.0,
+		"question": "Quem escreveu o poema épico \"O Uraguai\" (1769)?",
+		"options": [
+			"Basílio da Gama",
+			"Santa Rita Durão",
+			"Tomás Antônio Gonzaga",
+			"Cláudio Manuel da Costa"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:literature_58",
+		"subthemes": [
+			"base:literature"
+		],
+		"difficulty": 5.0,
+		"question": "Quem escreveu \"A Moreninha\" (1844)?",
+		"options": [
+			"José de Alencar",
+			"Joaquim Manuel de Macedo",
+			"Manuel Antônio de Almeida",
+			"Bernardo Guimarães"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:architecture_51",
+		"subthemes": [
+			"base:architecture"
+		],
+		"difficulty": 5.0,
+		"question": "Qual escritório de arquitetura projetou o Theatro Municipal de São Paulo?",
+		"options": [
+			"Lúcio Costa",
+			"Rino Levi",
+			"Vilanova Artigas",
+			"Ramos de Azevedo"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:architecture_52",
+		"subthemes": [
+			"base:architecture"
+		],
+		"difficulty": 5.0,
+		"question": "Qual arquiteto francês da Missão Artística de 1816 iniciou o ensino de arquitetura no Brasil?",
+		"options": [
+			"Jean-Baptiste Debret",
+			"Nicolas-Antoine Taunay",
+			"Le Corbusier",
+			"Grandjean de Montigny"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:cinema_51",
+		"subthemes": [
+			"base:cinema"
+		],
+		"difficulty": 4.0,
+		"question": "Quem dirigiu \"Cidadão Kane\" (1941)?",
+		"options": [
+			"John Ford",
+			"Billy Wilder",
+			"Howard Hawks",
+			"Orson Welles"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:cinema_52",
+		"subthemes": [
+			"base:cinema"
+		],
+		"difficulty": 4.0,
+		"question": "Qual ator ganhou mais Oscars de Melhor Ator?",
+		"options": [
+			"Jack Nicholson",
+			"Daniel Day-Lewis",
+			"Tom Hanks",
+			"Marlon Brando"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:cinema_53",
+		"subthemes": [
+			"base:cinema"
+		],
+		"difficulty": 4.0,
+		"question": "Quem dirigiu \"O Sétimo Selo\" (1957)?",
+		"options": [
+			"Federico Fellini",
+			"Ingmar Bergman",
+			"Andrei Tarkovsky",
+			"Carl Theodor Dreyer"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:cinema_54",
+		"subthemes": [
+			"base:cinema"
+		],
+		"difficulty": 5.0,
+		"question": "Qual filme ganhou o primeiro Oscar de Melhor Filme?",
+		"options": [
+			"Metrópolis",
+			"Asas (Wings)",
+			"O Cantor de Jazz",
+			"Aurora"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:cinema_55",
+		"subthemes": [
+			"base:cinema"
+		],
+		"difficulty": 5.0,
+		"question": "Qual atriz tem mais Oscars de atuação?",
+		"options": [
+			"Bette Davis",
+			"Ingrid Bergman",
+			"Katharine Hepburn",
+			"Meryl Streep"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:cinema_56",
+		"subthemes": [
+			"base:cinema"
+		],
+		"difficulty": 5.0,
+		"question": "Quem dirigiu \"Limite\" (1931), clássico do cinema mudo brasileiro?",
+		"options": [
+			"Mário Peixoto",
+			"Glauber Rocha",
+			"Humberto Mauro",
+			"Nelson Pereira dos Santos"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:games_51",
+		"subthemes": [
+			"base:games"
+		],
+		"difficulty": 4.0,
+		"question": "Quais foram os primeiros jogos Pokémon, lançados no Japão em 1996?",
+		"options": [
+			"Gold e Silver",
+			"Red e Blue",
+			"Red e Green",
+			"Yellow e Blue"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:games_52",
+		"subthemes": [
+			"base:games"
+		],
+		"difficulty": 4.0,
+		"question": "Qual estúdio desenvolveu \"Dark Souls\"?",
+		"options": [
+			"Square Enix",
+			"Capcom",
+			"FromSoftware",
+			"Konami"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:games_53",
+		"subthemes": [
+			"base:games"
+		],
+		"difficulty": 4.0,
+		"question": "Qual foi o último console de mesa lançado pela Sega?",
+		"options": [
+			"Dreamcast",
+			"Mega Drive",
+			"Master System",
+			"Saturn"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:games_54",
+		"subthemes": [
+			"base:games"
+		],
+		"difficulty": 5.0,
+		"question": "Qual era o nome original de Pac-Man no Japão?",
+		"options": [
+			"Puck Man",
+			"Munch Man",
+			"Paku Man",
+			"Pac-Chan"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:games_55",
+		"subthemes": [
+			"base:games"
+		],
+		"difficulty": 5.0,
+		"question": "Qual jogo de 1962, criado no MIT, foi um dos primeiros jogos de computador?",
+		"options": [
+			"Tennis for Two",
+			"Pong",
+			"Spacewar!",
+			"OXO"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:games_56",
+		"subthemes": [
+			"base:games"
+		],
+		"difficulty": 5.0,
+		"question": "Quem compôs a trilha de \"Super Mario Bros.\" (1985)?",
+		"options": [
+			"Yoko Shimomura",
+			"Koji Kondo",
+			"Nobuo Uematsu",
+			"Hirokazu Tanaka"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:sports_51",
+		"subthemes": [
+			"base:sports"
+		],
+		"difficulty": 4.0,
+		"question": "Em qual país o vôlei foi inventado?",
+		"options": [
+			"Brasil",
+			"Rússia",
+			"Estados Unidos",
+			"Japão"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:sports_52",
+		"subthemes": [
+			"base:sports"
+		],
+		"difficulty": 4.0,
+		"question": "Quem inventou o basquete, em 1891?",
+		"options": [
+			"Walter Camp",
+			"Abner Doubleday",
+			"James Naismith",
+			"William Morgan"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:sports_53",
+		"subthemes": [
+			"base:sports"
+		],
+		"difficulty": 4.0,
+		"question": "No máximo, quantos sets tem uma partida masculina de simples em Grand Slam?",
+		"options": [
+			"5",
+			"3",
+			"4",
+			"7"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:sports_54",
+		"subthemes": [
+			"base:sports"
+		],
+		"difficulty": 4.0,
+		"question": "Qual nadador foi o primeiro brasileiro a ganhar ouro olímpico na natação?",
+		"options": [
+			"Gustavo Borges",
+			"César Cielo",
+			"Thiago Pereira",
+			"Bruno Fratus"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:sports_55",
+		"subthemes": [
+			"base:sports"
+		],
+		"difficulty": 5.0,
+		"question": "Em qual cidade foram os primeiros Jogos Olímpicos de Inverno, em 1924?",
+		"options": [
+			"Lake Placid",
+			"Oslo",
+			"St. Moritz",
+			"Chamonix"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:sports_56",
+		"subthemes": [
+			"base:sports"
+		],
+		"difficulty": 5.0,
+		"question": "Qual foi a primeira brasileira a ganhar ouro olímpico numa prova individual?",
+		"options": [
+			"Sarah Menezes",
+			"Maurren Maggi",
+			"Daiane dos Santos",
+			"Rebeca Andrade"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:sql_51",
+		"subthemes": [
+			"base:sql"
+		],
+		"difficulty": 4.0,
+		"question": "Qual função de janela numera as linhas sem repetir números, mesmo com empate?",
+		"options": [
+			"NTILE()",
+			"RANK()",
+			"DENSE_RANK()",
+			"ROW_NUMBER()"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:sql_52",
+		"subthemes": [
+			"base:sql"
+		],
+		"difficulty": 4.0,
+		"question": "Qual palavra-chave inicia uma CTE (expressão de tabela comum)?",
+		"options": [
+			"WITH",
+			"TEMP",
+			"DEFINE",
+			"USING"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:sql_53",
+		"subthemes": [
+			"base:sql"
+		],
+		"difficulty": 5.0,
+		"question": "Com os valores 10, 20, 20, 30, qual é o DENSE_RANK() do 30 em ordem crescente?",
+		"options": [
+			"4",
+			"3",
+			"1",
+			"2"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:sql_54",
+		"subthemes": [
+			"base:sql"
+		],
+		"difficulty": 5.0,
+		"question": "No padrão SQL, qual nível de isolamento impede leituras fantasmas?",
+		"options": [
+			"READ COMMITTED",
+			"READ UNCOMMITTED",
+			"REPEATABLE READ",
+			"SERIALIZABLE"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:sql_55",
+		"subthemes": [
+			"base:sql"
+		],
+		"difficulty": 5.0,
+		"question": "Qual forma normal elimina as dependências transitivas?",
+		"options": [
+			"1FN",
+			"2FN",
+			"3FN",
+			"4FN"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:java_51",
+		"subthemes": [
+			"base:java"
+		],
+		"difficulty": 4.0,
+		"question": "Qual interface funcional recebe um valor e devolve um boolean?",
+		"options": [
+			"Consumer",
+			"Runnable",
+			"Supplier",
+			"Predicate"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:java_52",
+		"subthemes": [
+			"base:java"
+		],
+		"difficulty": 4.0,
+		"question": "Qual modificador garante que as threads vejam o valor mais recente de uma variável?",
+		"options": [
+			"final",
+			"transient",
+			"static",
+			"volatile"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:java_53",
+		"subthemes": [
+			"base:java"
+		],
+		"difficulty": 4.0,
+		"question": "Qual modificador impede que um campo seja serializado?",
+		"options": [
+			"volatile",
+			"transient",
+			"static",
+			"final"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:java_54",
+		"subthemes": [
+			"base:java"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é o tamanho de um long em Java?",
+		"options": [
+			"16 bits",
+			"64 bits",
+			"32 bits",
+			"128 bits"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:java_55",
+		"subthemes": [
+			"base:java"
+		],
+		"difficulty": 5.0,
+		"question": "Qual é o resultado de Integer.valueOf(127) == Integer.valueOf(127)?",
+		"options": [
+			"NullPointerException",
+			"true",
+			"false",
+			"Erro de compilação"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:java_56",
+		"subthemes": [
+			"base:java"
+		],
+		"difficulty": 5.0,
+		"question": "Com double, qual é o resultado de 0.1 + 0.2 == 0.3?",
+		"options": [
+			"ArithmeticException",
+			"Erro de compilação",
+			"true",
+			"false"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:java_57",
+		"subthemes": [
+			"base:java"
+		],
+		"difficulty": 5.0,
+		"question": "Em qual versão do Java os records se tornaram um recurso definitivo?",
+		"options": [
+			"Java 8",
+			"Java 11",
+			"Java 16",
+			"Java 21"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:logic_51",
+		"subthemes": [
+			"base:logic"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é a negação de \"Todos os gatos são pretos\"?",
+		"options": [
+			"Nenhum gato é preto",
+			"Todos os gatos são brancos",
+			"Algum gato é preto",
+			"Algum gato não é preto"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:logic_52",
+		"subthemes": [
+			"base:logic"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é a contrapositiva de \"Se chove, então a rua molha\"?",
+		"options": [
+			"Se a rua molha, então chove",
+			"Chove e a rua não molha",
+			"Se a rua não molha, então não chove",
+			"Se não chove, então a rua não molha"
+		],
+		"answer": 2.0
+	},
+	{
+		"id": "base:logic_53",
+		"subthemes": [
+			"base:logic"
+		],
+		"difficulty": 4.0,
+		"question": "Quantos subconjuntos tem um conjunto de 4 elementos?",
+		"options": [
+			"16",
+			"24",
+			"8",
+			"4"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:logic_54",
+		"subthemes": [
+			"base:logic"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é o resultado de 1 << 3 (deslocamento de bits)?",
+		"options": [
+			"16",
+			"4",
+			"3",
+			"8"
+		],
+		"answer": 3.0
+	},
+	{
+		"id": "base:logic_55",
+		"subthemes": [
+			"base:logic"
+		],
+		"difficulty": 4.0,
+		"question": "Qual é a complexidade do Bubble Sort no pior caso?",
+		"options": [
+			"O(n²)",
+			"O(log n)",
+			"O(n)",
+			"O(n log n)"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:logic_56",
+		"subthemes": [
+			"base:logic"
+		],
+		"difficulty": 5.0,
+		"question": "No máximo, quantas comparações a busca binária faz numa lista ordenada de 1.000 itens?",
+		"options": [
+			"100",
+			"10",
+			"500",
+			"32"
+		],
+		"answer": 1.0
+	},
+	{
+		"id": "base:logic_57",
+		"subthemes": [
+			"base:logic"
+		],
+		"difficulty": 5.0,
+		"question": "Qual é o resultado de 5 ^ 3, sendo ^ o XOR bit a bit?",
+		"options": [
+			"6",
+			"125",
+			"8",
+			"2"
+		],
+		"answer": 0.0
+	},
+	{
+		"id": "base:logic_58",
+		"subthemes": [
+			"base:logic"
+		],
+		"difficulty": 5.0,
+		"question": "\"Se P, então Q\" só é falsa quando...",
+		"options": [
+			"P é verdadeiro e Q é falso",
+			"P e Q são falsos",
+			"P é falso e Q é verdadeiro",
+			"P e Q são verdadeiros"
+		],
+		"answer": 0.0
 	}
 ]

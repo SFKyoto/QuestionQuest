@@ -3,7 +3,8 @@ extends Control
 ## lugar, com o preço de cada item (BackpackPanel.enable_offers("shop")).
 ##   comprar: arrastar da loja para a mochila (paga ao soltar; solto fora, volta) ou botão direito
 ##   vender: soltar um item seu na loja
-##   serviços (botões ao lado): curativo, aumentar a mochila, tirar gema do socket
+##   serviços (botões ao lado): curativo, aumentar a mochila, tirar gema do socket (um botão
+##     só: depois escolhe o item na mochila e, se ele tiver mais de uma, qual gema)
 ## "Sair da loja" (ou fechar a mochila) volta ao mapa. As regras ficam em Game e Shop.
 
 var _panel: BackpackPanel
@@ -40,9 +41,17 @@ func _refresh_services() -> void:
 		box.add_child(_service(tr("ui.shop.expand") % [to.x, to.y, price], Game.gold() < price, func():
 			Game.buy_expansion()))
 	var gem_price := Shop.gem_remove_price(Game.shop_type())
-	for pair in Game.socketed_gems():
-		box.add_child(_service(tr("ui.shop.remove_gem") % [pair.gem.display_name(), pair.item.display_name(), gem_price],
-			Game.gold() < gem_price, func(): Game.shop_remove_gem(pair.item, pair.gem)))
+	var picking := _panel.is_picking_gem()
+	var gem_text := tr("ui.gem.cancel_pick") if picking else tr("ui.shop.remove_gem") % gem_price
+	box.add_child(_service(gem_text, not picking and (Game.socketed_gems().is_empty() or Game.gold() < gem_price),
+		func(): _panel.pick_socketed_gem(tr("ui.gem.pick_note"), _remove_gem)))
+
+
+func _remove_gem(item: Item, gem: Item) -> void:
+	if Game.shop_remove_gem(item, gem):
+		Sound.play("buy")
+	_panel.open()
+	_refresh_services()
 
 
 func _service(text: String, disabled: bool, action: Callable) -> Button:
