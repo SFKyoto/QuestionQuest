@@ -14,7 +14,9 @@ dificuldade @@ pergunta pt @@ CERTA ^^ errada ^^ errada ^^ errada @@ question en
 
 - A resposta certa vem **sempre primeiro**; o script embaralha a posição (sempre igual para o mesmo id).
 - Se as opções em inglês forem iguais às em português, escreva só `=` no lugar delas.
-- Dificuldade: 1, 2 ou 3. A raridade do item define qual dificuldade aparece (comum → 1, incomum → 2, raro → 3).
+- Dificuldade: 1 a 5 (acerto esperado 85/70/55/40/25%). A carta pede a raridade dela + 1: comum → 1, incomum → 2,
+  rara → 3, épica → 4, lendária e exótica → 5. Sem pergunta nova no tier da carta, vem uma de um tier vizinho,
+  que dá ±15% de dano por tier.
 
 Para acrescentar perguntas, escreva linhas novas no `.txt` e rode:
 
@@ -42,7 +44,7 @@ Entradas cujo id já existe são puladas. Para mudar algo que já está no jogo,
 
 ## Mods prontos — `tools/mods/`
 
-Fontes de mods completos (hoje: `blackout` e `drake`). Cada mod tem um `content.py` (manifesto, temas,
+Fontes de mods completos (hoje: `blackout`, `drake` e `pinguim`). Cada mod tem um `content.py` (manifesto, temas,
 subtemas, skills, cartas, afixos, itens, inimigos e encontros, com nomes em pt_BR e en) e uma pasta
 `questions/` com `.txt` no mesmo formato acima, mas com cabeçalho `# <mod>:<subtema>`.
 

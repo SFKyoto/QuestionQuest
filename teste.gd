@@ -23,6 +23,9 @@ var _accuracy := ACCURACY_BY_TIER   # chance de acerto por tier (--accuracy= tro
 
 func _ready() -> void:
 	QuestionStats.persist = false   # respostas simuladas não entram no user://stats.json
+	# PLAYTEST: o registro só grava os bots com -- --playtest, numa pasta separada
+	Playtest.enabled = "--playtest" in OS.get_cmdline_user_args()   # PLAYTEST
+	Playtest.dir = "user://playtest_bots/"         # PLAYTEST
 	Profile.persist = false         # nem no perfil (builds desbloqueadas)
 	Profile.reset()
 	var args := OS.get_cmdline_user_args()
@@ -65,6 +68,7 @@ func _simulate_profile(bot_id: String, runs: int) -> void:
 	var deaths := {}      # "zona X" -> quantas runs morreram ali
 	var wins := 0
 	_bot = SimBots.create(bot_id, _stats, _accuracy)
+	Playtest.bot = bot_id                          # PLAYTEST
 	var started := Time.get_ticks_msec()
 	for r in runs:
 		var result := _simulate_run(r < VERBOSE_RUNS and "--verbose" in OS.get_cmdline_user_args())

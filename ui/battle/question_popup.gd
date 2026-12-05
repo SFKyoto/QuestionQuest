@@ -6,6 +6,8 @@ extends Control
 
 signal answered(correct: bool)
 
+var _pt_opened := 0                            # PLAYTEST
+
 var _header: Label
 var _question: Label
 var _options: VBoxContainer
@@ -52,6 +54,7 @@ func _ready() -> void:
 
 ## element = elemento da pergunta (carta multielemental: um dos dois; vazio = o da carta).
 func open(card: Dictionary, question: Dictionary, element := "") -> void:
+	_pt_opened = Time.get_ticks_msec()             # PLAYTEST
 	if element == "":
 		element = card.element
 	_header.text = "%s · %s · %s" % [
@@ -84,6 +87,7 @@ func open(card: Dictionary, question: Dictionary, element := "") -> void:
 
 
 func _on_option(index: int, question: Dictionary, chosen: Button) -> void:
+	Playtest.note_answer(Time.get_ticks_msec() - _pt_opened)   # PLAYTEST: tempo até clicar
 	var right := int(question.answer)
 	_correct = index == right
 	for button in _options.get_children():

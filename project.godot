@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Questions Quest"
-config/version="0.5.2"
+config/version="0.6.0"
 run/main_scene="res://ui/main_menu/main_menu.tscn"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="QuestionsQuest"
@@ -24,6 +24,7 @@ Registry="*uid://dbg433evhf1v0"
 Settings="*uid://2p13v41dkpc1"
 Game="*uid://cpxl6ydg8u4sm"
 Sound="*res://core/sound.gd"
+Playtest="*res://core/playtest.gd"
 
 [display]
 

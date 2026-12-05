@@ -63,8 +63,8 @@ def read_questions(mod_id, mod_dir, subthemes, problems):
             diff, pt_q, pt_opts, en_q, en_opts = parts
             pt = [o.strip() for o in pt_opts.split("^^")]
             en = pt if en_opts == "=" else [o.strip() for o in en_opts.split("^^")]
-            if diff not in ("1", "2", "3"):
-                problems.append(f"{where}: dificuldade '{diff}' (use 1, 2 ou 3)")
+            if diff not in ("1", "2", "3", "4", "5"):
+                problems.append(f"{where}: dificuldade '{diff}' (use 1 a 5)")
                 continue
             if len(pt) != 4 or len(en) != 4:
                 problems.append(f"{where}: precisa de 4 opções ({len(pt)}/{len(en)})")
@@ -240,8 +240,8 @@ def build(mod_name, out_root):
         key = (q["subthemes"][0], q["difficulty"])
         per_sub[key] = per_sub.get(key, 0) + 1
     for s in sorted(subthemes):
-        d = [per_sub.get((s, k), 0) for k in (1, 2, 3)]
-        print(f"  {s}: {sum(d)} perguntas (nível 1/2/3: {d[0]}/{d[1]}/{d[2]})")
+        d = [per_sub.get((s, k), 0) for k in (1, 2, 3, 4, 5)]
+        print(f"  {s}: {sum(d)} perguntas (nível 1/2/3/4/5: {d[0]}/{d[1]}/{d[2]}/{d[3]}/{d[4]})")
     print(f"  {len(c.SKILLS)} skills, {len(c.CARDS)} cartas, {len(c.AFFIXES)} afixos, {len(c.ITEMS)} itens, "
           f"{len(c.ENEMIES)} inimigos, {len(c.ENCOUNTERS)} encontros")
     return True

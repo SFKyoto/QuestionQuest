@@ -43,14 +43,14 @@ SKILLS = [
 
 CARDS = [
     # Hot Wheels (fogo)
-    ({"id": "blackout:nitro_boost", "element": "fire", "cost": 1, "target": "enemy", "hit": {"damage": 8, "burn": 2}, "miss": {"damage": 1}}, ("Nitro", "Nitro Boost")),
+    ({"id": "blackout:nitro_boost", "rarity": "base:uncommon", "element": "fire", "cost": 1, "target": "enemy", "hit": {"damage": 8, "burn": 2}, "miss": {"damage": 1}}, ("Nitro", "Nitro Boost")),
     ({"id": "blackout:loop_de_loop", "rarity": "base:uncommon", "element": "fire", "cost": 2, "target": "enemy", "hit": {"damage": 14, "block": 4}, "miss": {"block": 3}}, ("Looping", "Loop de Loop")),
     # Steven Universo (terra)
-    ({"id": "blackout:bubble_shield", "element": "earth", "cost": 1, "target": "self", "hit": {"block": 10, "fortified": 1}, "miss": {"block": 3}}, ("Bolha Protetora", "Bubble Shield")),
+    ({"id": "blackout:bubble_shield", "rarity": "base:uncommon", "element": "earth", "cost": 1, "target": "self", "hit": {"block": 10, "fortified": 1}, "miss": {"block": 3}}, ("Bolha Protetora", "Bubble Shield")),
     ({"id": "blackout:gem_fusion", "rarity": "base:uncommon", "element": "earth", "cost": 2, "target": "enemy", "hit": {"damage": 16}, "miss": {"damage": 4}}, ("Fusão", "Gem Fusion")),
     # Sekiro (metal)
     ({"id": "blackout:deflect", "element": "metal", "cost": 1, "target": "enemy", "hit": {"damage": 4, "block": 6}, "miss": {"block": 2}}, ("Desviar", "Deflect")),
-    ({"id": "blackout:mikiri", "element": "metal", "cost": 1, "target": "enemy", "hit": {"damage": 10, "bleed": 2}, "miss": {"damage": 0}}, ("Contra-ataque Mikiri", "Mikiri Counter")),
+    ({"id": "blackout:mikiri", "rarity": "base:uncommon", "element": "metal", "cost": 1, "target": "enemy", "hit": {"damage": 10, "bleed": 2}, "miss": {"damage": 0}}, ("Contra-ataque Mikiri", "Mikiri Counter")),
     ({"id": "blackout:ichimonji", "rarity": "base:rare", "element": "metal", "cost": 2, "target": "enemy", "hit": {"damage": 17, "bleed": 3}, "miss": {"damage": 2}}, ("Ichimonji", "Ichimonji")),
     # Ben 10 (madeira)
     ({"id": "blackout:omnitrix_slam", "element": "wood", "cost": 1, "target": "enemy", "hit": {"damage": 7, "block": 2}, "miss": {"damage": 2}}, ("Golpe do Omnitrix", "Omnitrix Slam")),

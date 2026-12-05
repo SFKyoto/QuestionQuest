@@ -53,6 +53,7 @@ func _ready() -> void:
 	_confirm.confirmed.connect(_go_build_select)
 	add_child(_confirm)
 	_add_version_label()
+	_add_playtest_button()                     # PLAYTEST
 
 	start_button.pressed.connect(_on_start_pressed)
 	themes_button.pressed.connect(func():
@@ -66,6 +67,17 @@ func _ready() -> void:
 
 ## Versão do jogo no canto inferior direito ("v0.5.2"), para quem testa dizer em que
 ## versão achou um bug. Vem de Project Settings → Application → Config → Version.
+## PLAYTEST (temporário): abre a pasta de dados do jogo, com playtest/, profile.json e
+## stats.json, para o tester mandar tudo compactado.
+func _add_playtest_button() -> void:
+	var button := Button.new()
+	button.text = tr("ui.menu.playtest_folder")
+	button.tooltip_text = tr("ui.menu.playtest_folder_tip")
+	button.pressed.connect(func(): OS.shell_open(ProjectSettings.globalize_path("user://")))
+	add_child(button)
+	button.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_LEFT, Control.PRESET_MODE_MINSIZE, 12)
+
+
 func _add_version_label() -> void:
 	var version := str(ProjectSettings.get_setting("application/config/version", ""))
 	if version.is_empty():

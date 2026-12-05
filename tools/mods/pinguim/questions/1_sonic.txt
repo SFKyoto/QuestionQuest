@@ -1,0 +1,47 @@
+# pinguim:sonic_speed
+1 @@ Qual empresa criou o Sonic? @@ Sega ^^ Nintendo ^^ Capcom ^^ Konami @@ Which company created Sonic? @@ =
+1 @@ De que cor é o Sonic? @@ Azul ^^ Verde ^^ Vermelho ^^ Amarelo @@ What color is Sonic? @@ Blue ^^ Green ^^ Red ^^ Yellow
+1 @@ Que tipo de animal é o Sonic? @@ Ouriço ^^ Raposa ^^ Tatu ^^ Equidna @@ What kind of animal is Sonic? @@ Hedgehog ^^ Fox ^^ Armadillo ^^ Echidna
+1 @@ Que tipo de animal é o Tails? @@ Raposa ^^ Esquilo ^^ Coelho ^^ Gato @@ What kind of animal is Tails? @@ Fox ^^ Squirrel ^^ Rabbit ^^ Cat
+1 @@ Quantas caudas tem o Tails? @@ Duas ^^ Uma ^^ Três ^^ Nove @@ How many tails does Tails have? @@ Two ^^ One ^^ Three ^^ Nine
+1 @@ Qual é o principal vilão da série Sonic? @@ Dr. Eggman ^^ Big the Cat ^^ Vector ^^ Charmy @@ Who is the main villain of the Sonic series? @@ =
+1 @@ Que objeto dourado o Sonic coleta pelas fases? @@ Anéis ^^ Moedas ^^ Estrelas ^^ Cristais @@ What golden object does Sonic collect through the stages? @@ Rings ^^ Coins ^^ Stars ^^ Crystals
+1 @@ Que tipo de animal é o Knuckles? @@ Equidna ^^ Ouriço ^^ Toupeira ^^ Tatu @@ What kind of animal is Knuckles? @@ Echidna ^^ Hedgehog ^^ Mole ^^ Armadillo
+1 @@ Qual é a primeira fase do primeiro Sonic the Hedgehog? @@ Green Hill Zone ^^ Chemical Plant Zone ^^ Emerald Hill Zone ^^ Station Square @@ What is the first stage of the first Sonic the Hedgehog? @@ =
+1 @@ Quantas Esmeraldas do Caos existem, normalmente? @@ Sete ^^ Cinco ^^ Seis ^^ Oito @@ How many Chaos Emeralds are there, usually? @@ Seven ^^ Five ^^ Six ^^ Eight
+1 @@ Em que ano saiu o primeiro Sonic the Hedgehog? @@ 1991 ^^ 1989 ^^ 1993 ^^ 1995 @@ In what year did the first Sonic the Hedgehog come out? @@ =
+1 @@ Para qual console saiu o primeiro Sonic the Hedgehog? @@ Mega Drive ^^ Super Nintendo ^^ Nintendo 64 ^^ PlayStation @@ Which console did the first Sonic the Hedgehog come out for? @@ Mega Drive (Genesis) ^^ Super Nintendo ^^ Nintendo 64 ^^ PlayStation
+1 @@ Qual ouriço rosa vive correndo atrás do Sonic, com um martelo? @@ Amy Rose ^^ Cream ^^ Rouge ^^ Blaze @@ Which pink hedgehog keeps chasing Sonic, hammer in hand? @@ =
+1 @@ Em que forma dourada o Sonic fica ao juntar as sete Esmeraldas do Caos? @@ Super Sonic ^^ Dark Sonic ^^ Sonic Boom ^^ Excalibur Sonic @@ What golden form does Sonic take after gathering the seven Chaos Emeralds? @@ =
+2 @@ Qual ouriço preto e vermelho foi criado como a "Forma de Vida Suprema"? @@ Shadow ^^ Silver ^^ Mephiles ^^ Scourge @@ Which black and red hedgehog was created as the "Ultimate Lifeform"? @@ =
+2 @@ Em qual jogo o Shadow estreou? @@ Sonic Adventure 2 ^^ Sonic Heroes ^^ Sonic Adventure ^^ Sonic CD @@ In which game did Shadow debut? @@ =
+2 @@ Qual ouriço prateado com poderes psíquicos vem do futuro? @@ Silver ^^ Shadow ^^ Espio ^^ Metal Sonic @@ Which silver hedgehog with psychic powers comes from the future? @@ =
+2 @@ Qual é o nome verdadeiro do Tails? @@ Miles Prower ^^ Tails Prower ^^ Miles Fox ^^ Michael Prower @@ What is Tails' real name? @@ =
+2 @@ Qual esmeralda gigante o Knuckles protege? @@ Esmeralda Mestre ^^ Esmeralda Sol ^^ Rubi Fantasma ^^ Esmeralda Prisma @@ Which giant emerald does Knuckles guard? @@ Master Emerald ^^ Sol Emerald ^^ Phantom Ruby ^^ Prism Emerald
+2 @@ Em que ilha flutuante fica a Esmeralda Mestre? @@ Angel Island ^^ South Island ^^ Little Planet ^^ Christmas Island @@ On which floating island is the Master Emerald? @@ =
+2 @@ Qual estação espacial do Eggman aparece em Sonic 2 e Sonic 3? @@ Death Egg ^^ Space Colony ARK ^^ Egg Carrier ^^ Egg Fleet @@ Which Eggman space station appears in Sonic 2 and Sonic 3? @@ =
+2 @@ Qual movimento estreou em Sonic 2, em que o Sonic gira parado antes de disparar? @@ Spin Dash ^^ Homing Attack ^^ Boost ^^ Drop Dash @@ Which move debuted in Sonic 2, where Sonic spins in place before taking off? @@ =
+2 @@ Qual ataque, que mira sozinho nos inimigos, ficou famoso a partir de Sonic Adventure? @@ Homing Attack ^^ Spin Dash ^^ Peel Out ^^ Insta-Shield @@ Which attack, which locks onto enemies by itself, became famous starting with Sonic Adventure? @@ =
+2 @@ Para qual console saiu Sonic Adventure? @@ Dreamcast ^^ Saturn ^^ PlayStation 2 ^^ GameCube @@ Which console did Sonic Adventure come out for? @@ =
+2 @@ Como se chama o avião biplano do Tails? @@ Tornado ^^ Typhoon ^^ Cyclone ^^ Hurricane @@ What is the name of Tails' biplane? @@ =
+2 @@ Qual personagem de Sonic é uma morcega caçadora de tesouros? @@ Rouge ^^ Blaze ^^ Wave ^^ Tikal @@ Which Sonic character is a treasure-hunting bat? @@ =
+2 @@ Qual ator interpreta o Dr. Robotnik nos filmes do Sonic? @@ Jim Carrey ^^ Ben Schwartz ^^ Idris Elba ^^ Keanu Reeves @@ Which actor plays Dr. Robotnik in the Sonic movies? @@ =
+2 @@ Em Sonic Unleashed, o Sonic vira o quê à noite? @@ Um lobisomem ^^ Um vampiro ^^ Um zumbi ^^ Um dragão @@ In Sonic Unleashed, what does Sonic turn into at night? @@ A werehog ^^ A vampire ^^ A zombie ^^ A dragon
+3 @@ Quem dá voz ao Sonic nos filmes, na versão original? @@ Ben Schwartz ^^ Roger Craig Smith ^^ Jason Griffith ^^ Jaleel White @@ Who voices Sonic in the movies? @@ =
+3 @@ Em qual jogo o Metal Sonic estreou? @@ Sonic CD ^^ Sonic 2 ^^ Sonic 3 ^^ Sonic Adventure @@ In which game did Metal Sonic debut? @@ =
+3 @@ Em Sonic CD, como se chama o planeta onde a aventura acontece? @@ Little Planet ^^ Angel Island ^^ South Island ^^ Mobius @@ In Sonic CD, what is the planet where the adventure happens called? @@ =
+3 @@ Qual criatura de água é o vilão de Sonic Adventure? @@ Chaos ^^ Dark Gaia ^^ Mephiles ^^ Infinite @@ Which water creature is the villain of Sonic Adventure? @@ =
+3 @@ Quem foi o programador principal do primeiro Sonic? @@ Yuji Naka ^^ Naoto Ohshima ^^ Takashi Iizuka ^^ Hirokazu Yasuhara @@ Who was the lead programmer of the first Sonic? @@ =
+3 @@ Qual é o vilão de Sonic Forces, mascarado e com o Rubi Fantasma? @@ Infinite ^^ Mephiles ^^ Erazor Djinn ^^ Zavok @@ Who is the masked villain of Sonic Forces, wielding the Phantom Ruby? @@ =
+3 @@ Qual grupo de detetives tem Vector, Espio e Charmy? @@ Chaotix ^^ Team Rose ^^ Babylon Rogues ^^ Deadly Six @@ Which detective group has Vector, Espio and Charmy? @@ =
+3 @@ Em Sonic Riders, como se chama o grupo de Jet, Wave e Storm? @@ Babylon Rogues ^^ Chaotix ^^ Deadly Six ^^ Hooligans @@ In Sonic Riders, what is the group of Jet, Wave and Storm called? @@ =
+3 @@ Qual banda canta "Live and Learn", tema de Sonic Adventure 2? @@ Crush 40 ^^ Hyper Potions ^^ Dreams Come True ^^ Cash Cash @@ Which band sings "Live and Learn", the theme of Sonic Adventure 2? @@ =
+3 @@ Em qual jogo o Knuckles estreou? @@ Sonic the Hedgehog 3 ^^ Sonic the Hedgehog 2 ^^ Sonic CD ^^ Sonic & Knuckles @@ In which game did Knuckles debut? @@ =
+4 @@ Quem desenhou o personagem Sonic? @@ Naoto Ohshima ^^ Yuji Naka ^^ Yuji Uekawa ^^ Kazuyuki Hoshino @@ Who designed the Sonic character? @@ =
+4 @@ O baixista de qual banda japonesa compôs a trilha do primeiro Sonic? @@ Dreams Come True ^^ Crush 40 ^^ X Japan ^^ L'Arc-en-Ciel @@ The bassist of which Japanese band composed the first Sonic's soundtrack? @@ =
+4 @@ Qual é o primeiro nome do Dr. Robotnik? @@ Ivo ^^ Gerald ^^ Julian ^^ Victor @@ What is Dr. Robotnik's first name? @@ =
+4 @@ Em qual jogo estreou o Boost, a mecânica de acelerar ao máximo? @@ Sonic Rush ^^ Sonic Unleashed ^^ Sonic Heroes ^^ Sonic Colors @@ In which game did the Boost mechanic debut? @@ =
+4 @@ Qual é o nome da neta do Professor Gerald, ligada ao passado do Shadow? @@ Maria Robotnik ^^ Tikal ^^ Elise ^^ Sally Acorn @@ What is the name of Professor Gerald's granddaughter, tied to Shadow's past? @@ Maria Robotnik ^^ Tikal ^^ Elise ^^ Sally Acorn
+5 @@ Qual é a altura oficial do Sonic, segundo a Sega? @@ 100 cm ^^ 80 cm ^^ 90 cm ^^ 120 cm @@ What is Sonic's official height, according to Sega? @@ =
+5 @@ Em que dia a Sega comemora o aniversário do Sonic? @@ 23 de junho ^^ 15 de maio ^^ 31 de outubro ^^ 1º de dezembro @@ On what day does Sega celebrate Sonic's birthday? @@ June 23 ^^ May 15 ^^ October 31 ^^ December 1
+5 @@ Como se chamava a namorada humana do Sonic, cortada do primeiro jogo? @@ Madonna ^^ Elise ^^ Maria ^^ Amy @@ What was the name of Sonic's human girlfriend, cut from the first game? @@ =

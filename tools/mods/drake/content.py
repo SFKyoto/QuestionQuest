@@ -44,7 +44,7 @@ CARDS = [
     # multielemental: Presa de Fogo (Fogo + Madeira: o Pokémon e a zoologia)
     ({"id": "drake:fire_fang", "rarity": "base:uncommon", "element": "fire", "element2": "wood", "cost": 1, "target": "enemy", "hit": {"damage": 3, "damage2": 3, "burn": 1}, "miss": {"damage": 1, "damage2": 1}}, ("Presa de Fogo", "Fire Fang")),
     # Harry Potter (água)
-    ({"id": "drake:stupefy", "element": "water", "cost": 1, "target": "enemy", "hit": {"damage": 8, "weak": 1}, "miss": {"damage": 1}}, ("Estupefaça", "Stupefy")),
+    ({"id": "drake:stupefy", "rarity": "base:uncommon", "element": "water", "cost": 1, "target": "enemy", "hit": {"damage": 8, "weak": 1}, "miss": {"damage": 1}}, ("Estupefaça", "Stupefy")),
     ({"id": "drake:expelliarmus", "element": "water", "cost": 1, "target": "enemy", "hit": {"damage": 5, "block": 4}, "miss": {"block": 2}}, ("Expelliarmus", "Expelliarmus")),
     ({"id": "drake:expecto_patronum", "rarity": "base:uncommon", "element": "water", "cost": 2, "target": "self", "hit": {"block": 12, "heal": 4}, "miss": {"block": 4}}, ("Expecto Patronum", "Expecto Patronum")),
     # Monster Hunter (terra)
@@ -55,7 +55,7 @@ CARDS = [
     ({"id": "drake:judgment", "rarity": "base:uncommon", "element": "metal", "cost": 2, "target": "enemy", "hit": {"damage": 5, "hits": 3, "bleed": 1}, "miss": {"damage": 1, "hits": 3}}, ("Julgamento", "Judgment")),
     # Zoologia (madeira)
     ({"id": "drake:pack_hunt", "element": "wood", "cost": 1, "target": "enemy", "hit": {"damage": 6, "block": 2, "bleed": 1}, "miss": {"damage": 2}}, ("Caça em Bando", "Pack Hunt")),
-    ({"id": "drake:camouflage", "element": "wood", "cost": 1, "target": "self", "hit": {"block": 9, "growth": 2}, "miss": {"block": 3}}, ("Camuflagem", "Camouflage")),
+    ({"id": "drake:camouflage", "rarity": "base:uncommon", "element": "wood", "cost": 1, "target": "self", "hit": {"block": 9, "growth": 2}, "miss": {"block": 3}}, ("Camuflagem", "Camouflage")),
 ]
 
 AFFIXES = [

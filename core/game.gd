@@ -113,6 +113,9 @@ func new_run(build := "") -> void:
 	world = WorldMap.new(ZONES_PER_RUN, BOSS_EVERY, WORLD_COLUMNS)
 	zone_map = null
 	screen = "world_map"
+	var pt := get_node_or_null("/root/Playtest")   # PLAYTEST (no início do jogo ainda não existe)
+	if pt:                                         # PLAYTEST
+		pt.run_started()                           # PLAYTEST
 
 
 # ---------------------------------------------------------------- atributos da mochila
@@ -227,8 +230,10 @@ func floor_number() -> int:
 
 
 func choose_zone(zone: Dictionary) -> bool:
+	var pt_options := world.available()            # PLAYTEST
 	if not world.choose(zone):
 		return false
+	Playtest.zone_chosen(zone, pt_options)         # PLAYTEST
 	clear_floor()
 	zone_map = ZoneMap.new(world.current, ZONE_FLOORS, ZONE_COLUMNS)
 	Profile.reach_zone(zone_number())
@@ -236,8 +241,10 @@ func choose_zone(zone: Dictionary) -> bool:
 
 
 func choose_node(node: Dictionary) -> bool:
+	var pt_options := zone_map.available() if zone_map else []   # PLAYTEST
 	if zone_map == null or not zone_map.choose(node):
 		return false
+	Playtest.node_chosen(node, pt_options)         # PLAYTEST
 	clear_floor()
 	save_run("node")                 # sair no meio do nó volta para ele (a luta recomeça)
 	return true
@@ -270,6 +277,7 @@ func default_build() -> Dictionary:
 
 ## Run perdida (a tela de luta chama): conta no perfil.
 func lose_run() -> void:
+	Playtest.run_ended(false)                      # PLAYTEST
 	flush_stats()
 	Profile.end_run(false)
 	RunSave.delete()
@@ -338,8 +346,10 @@ func finish_fight() -> Dictionary:
 		for item in ItemFactory.enemy_drops(next_encounter().get("enemies", [])):
 			drop_to_floor(item)                 # item do inimigo ("drops_from"): sempre cai
 		pending_reward = {"options": options, "picks": mini(rule.picks, options.size()), "taken": []}
+		Playtest.reward_offered(options, pending_reward.picks, player_hp - hp_before, gold_won)   # PLAYTEST
 		save_run("reward")
 	else:
+		Playtest.run_ended(true)                   # PLAYTEST
 		RunSave.delete()
 	return {"healed": player_hp - hp_before, "gold": gold_won, "next": next}
 
@@ -417,6 +427,8 @@ func claim_rewards() -> void:
 func confirm_rewards() -> void:
 	claim_rewards()
 	var taken: Array = pending_reward.get("taken", [])
+	if not pending_reward.is_empty():              # PLAYTEST
+		Playtest.reward_taken(taken, pending_reward.get("options", []))   # PLAYTEST
 	for option in pending_reward.get("options", []):
 		if option in taken:
 			continue
@@ -456,6 +468,7 @@ func rest_heal_amount() -> int:
 func rest(option: String) -> void:
 	if current_node().get("done", false):
 		return
+	Playtest.rest_chosen(option)                   # PLAYTEST
 	match option:
 		"heal":
 			heal(rest_heal_amount())
@@ -469,6 +482,7 @@ func rest(option: String) -> void:
 func rest_remove_gem(item: Item, gem: Item) -> bool:
 	if current_node().get("done", false) or not _destroy_gem(item, gem):
 		return false
+	Playtest.rest_chosen("remove_gem")             # PLAYTEST
 	current_node()["done"] = true
 	return true
 
@@ -518,6 +532,7 @@ func buy_expansion() -> bool:
 		return false
 	backpack.size += grow
 	backpack_expansions += 1
+	Playtest.shop_action("shop_service", {"service": "expansion", "size": [backpack.size.x, backpack.size.y]})   # PLAYTEST
 	return true
 
 
@@ -528,6 +543,7 @@ func shop_stock() -> Array:
 	var node := current_node()
 	if not node.has("stock"):
 		node["stock"] = Shop.make_stock(node.get("shop_type", "mixed"))
+		Playtest.shop_entered(node.get("shop_type", "mixed"), node.stock)   # PLAYTEST
 	return node.stock
 
 
@@ -563,6 +579,7 @@ func buy_item(item: Item) -> bool:
 		if entry.item == item and not entry.sold and spend(entry.price):
 			entry.sold = true
 			shop_area().remove(item)
+			Playtest.shop_action("shop_buy", {"item": Playtest.item_info(item), "price": entry.price})   # PLAYTEST
 			return true
 	return false
 
@@ -575,6 +592,7 @@ func sell_item(item: Item) -> bool:
 	backpack.remove(item)
 	floor_area.remove(item)
 	add_gold(Shop.sell_price(item))
+	Playtest.shop_action("shop_sell", {"item": Playtest.item_info(item), "price": Shop.sell_price(item)})   # PLAYTEST
 	return true
 
 
@@ -586,6 +604,7 @@ func buy(entry: Dictionary) -> bool:
 	if current_node().has("shop_area"):
 		shop_area().remove(entry.item)
 	drop_to_floor(entry.item)
+	Playtest.shop_action("shop_buy", {"item": Playtest.item_info(entry.item), "price": entry.price})   # PLAYTEST
 	return true
 
 
@@ -595,6 +614,7 @@ func sell(item: Item) -> bool:
 		return false
 	floor_area.remove(item)
 	add_gold(Shop.sell_price(item))
+	Playtest.shop_action("shop_sell", {"item": Playtest.item_info(item), "price": Shop.sell_price(item)})   # PLAYTEST
 	return true
 
 
@@ -602,6 +622,7 @@ func sell(item: Item) -> bool:
 func shop_remove_gem(item: Item, gem: Item) -> bool:
 	if not gem in item.gems or not spend(Shop.gem_remove_price(shop_type())):
 		return false
+	Playtest.shop_action("shop_service", {"service": "remove_gem", "item": item.def.id, "gem": gem.def.id})   # PLAYTEST
 	return _destroy_gem(item, gem)
 
 
@@ -609,6 +630,7 @@ func buy_heal() -> bool:
 	if player_hp >= max_hp() or not spend(Shop.HEAL_PRICE):
 		return false
 	heal(Shop.HEAL_AMOUNT)
+	Playtest.shop_action("shop_service", {"service": "heal"})   # PLAYTEST
 	return true
 
 
@@ -650,6 +672,7 @@ func to_save() -> Dictionary:
 		"asked_questions": asked_questions.duplicate(), "asked_count": _asked_count,
 		"tag_weights": tag_weights.duplicate(), "stats": run_stats.duplicate(),
 		"world": world.to_save(), "zone_map": zone_map.to_save() if zone_map else {},
+		"playtest_run": Playtest.run_id,           # PLAYTEST
 	}
 
 
@@ -734,6 +757,7 @@ func continue_run() -> bool:
 	if data.is_empty() or not from_save(data):
 		new_run()
 		return false
+	Playtest.run_continued(str(data.get("playtest_run", "")))   # PLAYTEST
 	return true
 
 

@@ -189,6 +189,8 @@ ui.pause.quit_menu,Sair para o menu,Quit to menu
 ui.pause.quit_game,Sair do jogo,Quit game
 ui.pause.saved_note,"A run fica salva: use Continuar na tela inicial.","Your run is saved: use Continue on the title screen."
 ui.pause.battle_note,"A luta não é salva: ao continuar a run, ela recomeça do início.","Battles are not saved: when you continue the run, this fight starts over."
+ui.menu.playtest_folder,Dados do playtest (abrir pasta),Playtest data (open folder)
+ui.menu.playtest_folder_tip,"Compacte a pasta inteira e mande para o desenvolvedor: a pasta playtest tem o registro de cada run, e profile.json e stats.json têm seu histórico. Mande antes de desinstalar o jogo.","Zip the whole folder and send it to the developer: the playtest folder has a log of every run, and profile.json and stats.json hold your history. Send it before uninstalling the game."
 ui.menu.continue,Continuar run,Continue Run
 ui.menu.new_run_confirm,"Começar uma nova run apaga a run salva. Começar mesmo assim?","Starting a new run deletes your saved run. Start anyway?"
 ui.menu.load_failed,"Não deu para carregar a run salva (versão antiga ou arquivo com problema).","Could not load the saved run (old version or broken file)."

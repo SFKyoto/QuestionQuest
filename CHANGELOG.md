@@ -26,14 +26,19 @@ As versões até 0.5.1 foram reconstruídas em 2026-12-05 a partir das notas de 
 
 ## Não lançado
 
+## 0.6.0 — 2026-12-05
+
+- added: **temporário** — registro de playtest para balanceamento: cada run grava um arquivo em `playtest/` na pasta de dados do jogo (mapa, lutas carta a carta com pergunta, acerto e tempo de resposta, turnos, recompensas, loja, descanso, mochila). Botão "Dados do playtest" no menu principal abre a pasta. Nada é enviado pela internet. Sai antes do lançamento
+- added: 98 perguntas difíceis (★★★★ e ★★★★★), em pt_BR e en: todo tópico tem agora pelo menos 5 de ★★★★ e 3 de ★★★★★
+- added: mod Pinguim (em tools/mods/pinguim) com Sonic, NieR Replicant, Kingdom Hearts, Mega Man X, Mega Man Zero e Inazuma Eleven (Super Onze): 257 perguntas de ★ a ★★★★★ em pt_BR e en, 14 cartas (uma épica multielemental), 6 skills, 15 itens (a Esmeralda do Caos é exótica e cai do Dr. Eggman), 22 inimigos com chefes e elites, a classe Artilheiro (liberada ao derrotar o Kidou) e a zona South Island
 - changed: tirar gema virou um botão só, na loja e no descanso — clique nele, escolha o item na mochila ou no chão (contorno roxo) e, se o item tiver mais de uma gema, escolha qual no menu. Botão direito, Esc ou o próprio botão cancelam
 - changed: a simulação (`teste.tscn`) joga com 7 arquétipos de jogador (`sim_bots.gd`): Randy (aleatório), Fernando (um elemento), Bia (dois elementos que se ajudam), Mat (números e combos), Jack (5 elementos e Wu Xing), Duda (defensiva) e Olga (ousada); fecha com uma tabela comparando os bots. Opções: `--bots=`, `--bots-only`, `--verbose`
 - changed: HUD de combate — botão de encerrar turno menor e, embaixo dele, contadores de cartas na compra e no descarte (passar o mouse lista as cartas; a compra em ordem alfabética). Os números saíram da barra do topo, e as cartas da mão ficam centralizadas na tela
-- added: 98 perguntas difíceis (★★★★ e ★★★★★), em pt_BR e en: todo tópico tem agora pelo menos 5 de ★★★★ e 3 de ★★★★★
 - changed: perguntas em 5 tiers (★ a ★★★★★) em vez de 3. A carta pede a raridade + 1: comum ★, incomum ★★, rara ★★★, épica ★★★★, lendária e exótica ★★★★★. O campo `difficulty` vai de 1 a 5 **[mods]**
 - changed: a dificuldade da pergunta não dá mais bônus de dano por si só; o poder vem da carta (cartas melhores têm números melhores e perguntas mais difíceis). Sem pergunta nova no tier da carta, vem uma de um tier acima ou abaixo: acima dá +15% de dano por tier, abaixo −15%. O popup avisa quando isso acontece
 - balance: acerto esperado por nível 85/70/55/40/25% (antes 80/55/30%)
 - balance: as 1015 perguntas antigas foram relidas e reclassificadas de 1 a 5 (362/361/217/61/14); muitas que eram "médias" ficaram fáceis
+- balance: mods Blackout e Drake nas regras novas — as 565 perguntas reclassificadas de 1 a 5, mais 30 perguntas ★★★★/★★★★★ (todo subtema tem pelo menos 5 de ★★★★ e 3 de ★★★★★); Nitro, Bolha Protetora, Contra-ataque Mikiri, Estupefaça e Camuflagem passam de comum a incomum, porque os números estavam acima das comuns do jogo base
 - fixed: com muitas gemas encaixadas, os botões de serviço empurravam o painel da loja (e o botão de sair) para fora da tela
 - fixed: na escolha de recompensa, um item comprido devolvido voltava girado e ficava por cima do vizinho; agora volta sempre no lugar e no giro originais
 

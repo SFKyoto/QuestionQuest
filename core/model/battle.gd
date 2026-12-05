@@ -63,6 +63,7 @@ func _init(encounter: Dictionary, backpack: Backpack, scale: Dictionary = {}) ->
 	_heal_player(ctx.heal)
 	_apply_skill_statuses(ctx)
 	start_turn()
+	Playtest.fight_started(self)                   # PLAYTEST
 
 
 func alive_enemies() -> Array:
@@ -112,6 +113,12 @@ func draw(count: int) -> void:
 
 
 func end_turn() -> void:
+	var pt_before := Playtest.before_turn_end(self)   # PLAYTEST
+	_end_turn()
+	Playtest.turn_ended(self, pt_before)           # PLAYTEST
+
+
+func _end_turn() -> void:
 	discard.append_array(hand)
 	hand.clear()
 	_player_status_moment("turn_end")
@@ -325,6 +332,12 @@ func pick_question(card: Dictionary) -> Dictionary:
 
 ## Resolve a carta depois que o jogador respondeu.
 func play(card: Dictionary, target, question: Dictionary, correct: bool) -> void:
+	var pt_before := Playtest.before_card(self, card, question)   # PLAYTEST
+	_play(card, target, question, correct)
+	Playtest.card_played(self, card, target, question, correct, pt_before)   # PLAYTEST
+
+
+func _play(card: Dictionary, target, question: Dictionary, correct: bool) -> void:
 	energy -= card.cost
 	hand.erase(card)
 	discard.append(card)
