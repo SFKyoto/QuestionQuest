@@ -1,0 +1,125 @@
+keys,pt_BR,en
+rarities.base:common,Comum,Common
+rarities.base:uncommon,Incomum,Uncommon
+rarities.base:rare,Raro,Rare
+rarities.base:epic,Épico,Epic
+affixes.base:ancient,Ancestral,Ancient
+affixes.base:fierce,Feroz,Fierce
+affixes.base:celestial,Celeste,Celestial
+affixes.base:resilient,Resistente,Resilient
+affixes.base:steady,Constante,Steady
+affixes.base:shrewd,Sagaz,Shrewd
+affixes.base:of_the_grove,do Bosque,of the Grove
+affixes.base:of_flame,da Chama,of Flame
+affixes.base:of_the_mountain,da Montanha,of the Mountain
+affixes.base:of_steel,do Aço,of Steel
+affixes.base:of_the_tide,da Maré,of the Tide
+affixes.base:of_the_sage,do Sábio,of the Sage
+affixes.base:of_vigor,do Vigor,of Vigor
+items.base:branch,Galho Retorcido,Twisted Branch
+items.base:torch,Tocha,Torch
+items.base:rune_stone,Pedra Rúnica,Rune Stone
+items.base:dagger,Adaga,Dagger
+items.base:canteen,Cantil,Canteen
+items.base:grindstone,Pedra de Amolar,Grindstone
+items.base:grimoire,Grimório,Grimoire
+items.base:bamboo_spear,Lança de Bambu,Bamboo Spear
+items.base:iron_sword,Espada de Ferro,Iron Sword
+items.base:tide_jar,Jarro de Maré,Tide Jar
+items.base:bronze_shield,Escudo de Bronze,Bronze Shield
+items.base:resonance_amulet,Amuleto da Ressonância,Resonance Amulet
+items.base:metronome,Metrônomo,Metronome
+items.base:ruby,Rubi,Ruby
+items.base:sapphire,Safira,Sapphire
+items.base:onyx,Ônix,Onyx
+items.base:jade,Jade,Jade
+items.base:coins,Moedas,Coins
+rarities.base:legendary,Lendário,Legendary
+affixes.base:blazing,Flamejante,Blazing
+affixes.base:verdant,Verdejante,Verdant
+affixes.base:glacial,Glacial,Glacial
+affixes.base:earthen,Terrestre,Earthen
+affixes.base:keen,Cortante,Keen
+affixes.base:mighty,Imponente,Mighty
+affixes.base:colossal,Colossal,Colossal
+affixes.base:immortal,Imortal,Immortal
+affixes.base:of_embers,das Brasas,of Embers
+affixes.base:of_thorns,dos Espinhos,of Thorns
+affixes.base:of_fortitude,da Firmeza,of Fortitude
+affixes.base:of_the_storm,da Tempestade,of the Storm
+affixes.base:of_frenzy,do Frenesi,of Frenzy
+affixes.base:of_the_phoenix,da Fênix,of the Phoenix
+items.base:oak_staff,Cajado de Carvalho,Oak Staff
+items.base:moss_cloak,Manto de Musgo,Moss Cloak
+items.base:fire_tome,Tomo de Fogo,Fire Tome
+items.base:ember_charm,Amuleto de Brasa,Ember Charm
+items.base:stone_hammer,Martelo de Pedra,Stone Hammer
+items.base:clay_heart,Coração de Argila,Clay Heart
+items.base:katana,Katana,Katana
+items.base:buckler,Broquel,Buckler
+items.base:coral_trident,Tridente de Coral,Coral Trident
+items.base:rain_flask,Frasco de Chuva,Rain Flask
+items.base:hourglass,Ampulheta,Hourglass
+items.base:war_banner,Estandarte de Guerra,War Banner
+items.base:phoenix_feather,Pena de Fênix,Phoenix Feather
+items.base:sage_scroll,Pergaminho do Sábio,Sage Scroll
+items.base:emerald,Esmeralda,Emerald
+items.base:topaz,Topázio,Topaz
+items.base:amethyst,Ametista,Amethyst
+items.base:diamond,Diamante,Diamond
+items.base:money_changer_scale,Balança do Cambista,Money Changer's Scale
+items.base:gilded_shield,Escudo Dourado,Gilded Shield
+items.base:serpent_staff,Cajado da Serpente,Serpent Staff
+items.base:living_bark,Casca Viva,Living Bark
+items.base:flame_daggers,Adagas Flamejantes,Flame Daggers
+items.base:storm_brazier,Braseiro da Tempestade,Storm Brazier
+items.base:sand_pouch,Bolsa de Areia,Sand Pouch
+items.base:bedrock_shield,Escudo de Rocha,Bedrock Shield
+items.base:rapier,Rapieira,Rapier
+items.base:awl_lance,Lança Furadora,Awl Lance
+items.base:tide_shell,Concha da Maré,Tide Shell
+items.base:fog_lantern,Lanterna de Névoa,Fog Lantern
+affixes.base:brittle,Quebradiço,Brittle
+affixes.base:blunt,Embotado,Blunt
+affixes.base:of_frailty,da Fragilidade,of Frailty
+affixes.base:of_sloth,da Preguiça,of Sloth
+items.base:ember_wand,Varinha de Brasa,Ember Wand
+items.base:forge_lantern,Lanterna da Forja,Forge Lantern
+items.base:thorn_rod,Bastão de Espinhos,Thorn Rod
+items.base:vine_mantle,Manto de Vinhas,Vine Mantle
+items.base:quarry_maul,Marreta da Pedreira,Quarry Maul
+items.base:granite_shield,Escudo de Granito,Granite Shield
+items.base:serrated_blade,Lâmina Serrilhada,Serrated Blade
+items.base:hunting_spear,Lança de Caça,Hunting Spear
+items.base:tide_bottle,Garrafa da Maré,Tide Bottle
+items.base:rain_lamp,Lamparina da Chuva,Rain Lamp
+items.base:knight_crest,Brasão do Cavaleiro,Knight's Crest
+items.base:arcane_compass,Bússola Arcana,Arcane Compass
+items.base:heavy_crown,Coroa Pesada,Heavy Crown
+items.base:fools_charm,Amuleto do Tolo,Fool's Charm
+items.base:seed_of_ages,Semente das Eras,Seed of Ages
+items.base:hungry_flame,Chama Faminta,Hungry Flame
+items.base:cornerstone,Pedra Angular,Cornerstone
+items.base:hawk_eye,Olho do Falcão,Hawk Eye
+items.base:endless_drop,Gota Sem Fim,Endless Drop
+items.base:plague_vial,Frasco da Praga,Plague Vial
+items.base:blood_pact,Pacto de Sangue,Blood Pact
+items.base:ancient_whetstone,Pedra de Amolar Ancestral,Ancient Whetstone
+rarities.base:exotic,Exótico,Exotic
+items.base:eternal_forest_heart,Coração da Floresta Eterna,Heart of the Eternal Forest
+items.base:black_sun_lantern,Lanterna do Sol Negro,Black Sun Lantern
+items.base:first_mountain_hammer,Martelo do Primeiro Monte,Hammer of the First Mountain
+items.base:nameless_blade,Lâmina Sem Nome,Nameless Blade
+items.base:endless_tide_chalice,Cálice da Maré Infinita,Chalice of the Endless Tide
+items.base:dragon_pearl,Pérola do Dragão,Dragon Pearl
+items.base:five_elements_mandala,Mandala dos Cinco Elementos,Five Elements Mandala
+builds.base:wanderer,Viajante,Wanderer
+builds.base:wanderer.desc,"Um pouco de cada elemento, sem relíquia. Bom para conhecer o jogo.","A bit of every element, no relic. Good for learning the game."
+builds.base:knight,Cavaleiro,Knight
+builds.base:knight.desc,"Espadas e escudos de Metal e Terra. Brasão do Cavaleiro: mais espadas e armaduras no loot.","Metal and Earth swords and shields. Knight's Crest: more swords and armor in the loot."
+builds.base:mage,Mago,Mage
+builds.base:mage.desc,"Livros, cajado e berloques de Fogo, Madeira e Água. Bússola Arcana: mais magia no loot.","Fire, Wood and Water books, staff and trinkets. Arcane Compass: more magic in the loot."
+builds.base:hunter,Caçador,Hunter
+builds.base:hunter.desc,"Adagas e lanças de Metal, Fogo e Madeira. Olho do Falcão: começa cada luta com Precisão.","Metal, Fire and Wood daggers and spears. Hawk Eye: start each battle with Precision."
+builds.base:druid,Druida,Druid
+builds.base:druid.desc,"Veneno, vinhas e marés de Madeira, Água e Terra. Semente das Eras: começa cada luta com Crescimento.","Wood, Water and Earth poison, vines and tides. Seed of Ages: start each battle with Growth."

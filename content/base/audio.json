@@ -1,0 +1,49 @@
+{
+	"_comment": "Sons do jogo (Sound). Caminhos relativos à pasta do pack, como \"image\". sfx: evento -> arquivo; music: trilha -> lista tocada em ordem e repetida. Mods podem trazer audio.json e trocar qualquer chave.",
+	"sfx": {
+		"ui_click": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Buttons/sfx_sounds_button6.wav",
+		"pause_open": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Pause Sounds/sfx_sounds_pause1_in.wav",
+		"pause_close": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Pause Sounds/sfx_sounds_pause1_out.wav",
+		"map_choose": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Movement/Portals and Transitions/sfx_movement_portal2.wav",
+		"card_pick": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Menu Sounds/sfx_menu_move1.wav",
+		"question_open": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Simple Bleeps/sfx_sounds_Blip1.wav",
+		"answer_correct": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Positive Sounds/sfx_sounds_powerup2.wav",
+		"answer_wrong": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_error1.wav",
+		"hit_enemy": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Impacts/sfx_sounds_impact11.wav",
+		"player_hurt": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_damage1.wav",
+		"block_gain": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Interactions/sfx_sounds_interaction11.wav",
+		"block_absorb": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Impacts/sfx_sounds_impact3.wav",
+		"enemy_defeated": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Explosions/Shortest/sfx_exp_shortest_soft3.wav",
+		"battle_won": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Fanfares/sfx_sounds_fanfare1.wav",
+		"battle_lost": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_negative1.wav",
+		"run_won": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Fanfares/sfx_sounds_fanfare3.wav",
+		"error": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_error4.wav",
+		"item_pick": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Menu Sounds/sfx_menu_move3.wav",
+		"item_drop": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Menu Sounds/sfx_menu_select2.wav",
+		"item_rotate": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Simple Bleeps/sfx_sounds_Blip3.wav",
+		"gold": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Coins/sfx_coin_single1.wav",
+		"buy": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Coins/sfx_coin_cluster3.wav",
+		"sell": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Coins/sfx_coin_double2.wav",
+		"reward_confirm": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Menu Sounds/sfx_menu_select4.wav",
+		"rest": "audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Positive Sounds/sfx_sounds_powerup10.wav"
+	},
+	"music": {
+		"menu": [
+			"audio/CHIPTUNE_Loop_The_Old_Tower_Inn.wav",
+			"audio/Juhani Junkala [Chiptune Adventures] WAV/Juhani Junkala [Chiptune Adventures] 4. Stage Select.wav",
+			"audio/Juhani Junkala [Chiptune Adventures] WAV/Juhani Junkala [Chiptune Adventures] 1. Stage 1.wav",
+			"audio/Juhani Junkala [Chiptune Adventures] WAV/Juhani Junkala [Chiptune Adventures] 2. Stage2.wav"
+		],
+		"battle": [
+			"audio/5 Action Chiptunes By Juhani Junkala/Juhani Junkala [Retro Game Music Pack] Level 1.wav",
+			"audio/5 Action Chiptunes By Juhani Junkala/Juhani Junkala [Retro Game Music Pack] Level 2.wav",
+			"audio/5 Action Chiptunes By Juhani Junkala/Juhani Junkala [Retro Game Music Pack] Level 3.wav"
+		],
+		"boss": [
+			"audio/Juhani Junkala [Chiptune Adventures] WAV/Juhani Junkala [Chiptune Adventures] 3. Boss Fight.wav"
+		],
+		"victory": [
+			"audio/5 Action Chiptunes By Juhani Junkala/Juhani Junkala [Retro Game Music Pack] Ending.wav"
+		]
+	}
+}

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ds31kh2c20hyy"
+path="res://.godot/imported/sfx_lowhealth_alarmloop7.wav-23357faea0208265599d95c0bce66d42.sample"
+
+[deps]
+
+source_file="res://content/base/audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Alarms/Low health Alarms/sfx_lowhealth_alarmloop7.wav"
+dest_files=["res://.godot/imported/sfx_lowhealth_alarmloop7.wav-23357faea0208265599d95c0bce66d42.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

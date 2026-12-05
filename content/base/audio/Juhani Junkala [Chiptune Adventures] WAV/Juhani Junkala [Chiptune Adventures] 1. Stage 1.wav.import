@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://btntld2q1w7gm"
+path="res://.godot/imported/Juhani Junkala [Chiptune Adventures] 1. Stage 1.wav-ed105a40d9d08cf24bbcc53d72138480.sample"
+
+[deps]
+
+source_file="res://content/base/audio/Juhani Junkala [Chiptune Adventures] WAV/Juhani Junkala [Chiptune Adventures] 1. Stage 1.wav"
+dest_files=["res://.godot/imported/Juhani Junkala [Chiptune Adventures] 1. Stage 1.wav-ed105a40d9d08cf24bbcc53d72138480.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

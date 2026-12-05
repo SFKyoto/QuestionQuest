@@ -1,0 +1,20 @@
+[
+	{
+		"id": "base:geography"
+	},
+	{
+		"id": "base:science"
+	},
+	{
+		"id": "base:history"
+	},
+	{
+		"id": "base:art"
+	},
+	{
+		"id": "base:entertainment"
+	},
+	{
+		"id": "base:programming"
+	}
+]

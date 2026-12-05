@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cpyn2up1h7vir"
+path="res://.godot/imported/Juhani Junkala [Chiptune Adventures] 3. Boss Fight.wav-dd8b4b2e5ab9beef5438ac7acd8791c6.sample"
+
+[deps]
+
+source_file="res://content/base/audio/Juhani Junkala [Chiptune Adventures] WAV/Juhani Junkala [Chiptune Adventures] 3. Boss Fight.wav"
+dest_files=["res://.godot/imported/Juhani Junkala [Chiptune Adventures] 3. Boss Fight.wav-dd8b4b2e5ab9beef5438ac7acd8791c6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

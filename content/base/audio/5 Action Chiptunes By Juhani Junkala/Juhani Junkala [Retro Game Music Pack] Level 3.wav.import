@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://r5kvnjmyndim"
+path="res://.godot/imported/Juhani Junkala [Retro Game Music Pack] Level 3.wav-04bf46000ee719e81a53b452e71c033a.sample"
+
+[deps]
+
+source_file="res://content/base/audio/5 Action Chiptunes By Juhani Junkala/Juhani Junkala [Retro Game Music Pack] Level 3.wav"
+dest_files=["res://.godot/imported/Juhani Junkala [Retro Game Music Pack] Level 3.wav-04bf46000ee719e81a53b452e71c033a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

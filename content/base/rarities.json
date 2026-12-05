@@ -1,0 +1,18 @@
+[
+	{ "id": "base:common", "tier": 0, "weight": 55, "color": "#d0d0d0", "points": 1,
+	  "budget": 3, "slack": 1, "debt": 0,
+	  "affixes": [0, 1], "sockets": [0, 0], "skills": [0, 0] },
+	{ "id": "base:uncommon", "tier": 1, "weight": 28, "color": "#5fd35f", "points": 2,
+	  "budget": 5, "slack": 1, "debt": 0,
+	  "affixes": [1, 1], "sockets": [0, 1], "skills": [0, 0] },
+	{ "id": "base:rare", "tier": 2, "weight": 13, "color": "#4f8cff", "points": 3,
+	  "budget": 8, "slack": 1, "debt": 1,
+	  "affixes": [1, 2], "sockets": [0, 1], "skills": [0, 1] },
+	{ "id": "base:epic", "tier": 3, "weight": 4, "color": "#b45cff", "points": 5,
+	  "budget": 12, "slack": 1, "debt": 2,
+	  "affixes": [2, 2], "sockets": [1, 2], "skills": [1, 1], "stats": { "power": 2 } },
+	{ "id": "base:legendary", "tier": 4, "weight": 1, "color": "#ff9f1a", "points": 8,
+	  "budget": 17, "slack": 1, "debt": 2,
+	  "affixes": [2, 2], "sockets": [1, 2], "skills": [1, 2], "stats": { "power": 3, "max_hp": 6 } },
+	{ "id": "base:exotic", "tier": 5, "weight": 0, "color": "#ff4fd8", "points": 12, "fixed": true }
+]

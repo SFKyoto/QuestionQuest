@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dsh05qjy8d77o"
+path="res://.godot/imported/sfx_sounds_interaction22.wav-9d695c3fa22758f4b0ab01060e0c1521.sample"
+
+[deps]
+
+source_file="res://content/base/audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Interactions/sfx_sounds_interaction22.wav"
+dest_files=["res://.godot/imported/sfx_sounds_interaction22.wav-9d695c3fa22758f4b0ab01060e0c1521.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

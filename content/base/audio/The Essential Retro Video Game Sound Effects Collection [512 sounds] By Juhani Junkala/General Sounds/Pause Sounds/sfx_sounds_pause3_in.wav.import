@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cy8l8rxxyd62n"
+path="res://.godot/imported/sfx_sounds_pause3_in.wav-dd0cdb63bdf8a9213271c819b33fc952.sample"
+
+[deps]
+
+source_file="res://content/base/audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Pause Sounds/sfx_sounds_pause3_in.wav"
+dest_files=["res://.godot/imported/sfx_sounds_pause3_in.wav-dd0cdb63bdf8a9213271c819b33fc952.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

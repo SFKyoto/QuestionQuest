@@ -1,0 +1,195 @@
+# base:biology
+1 @@ Qual órgão bombeia o sangue pelo corpo? @@ Coração ^^ Pulmão ^^ Fígado ^^ Rim @@ Which organ pumps blood through the body? @@ Heart ^^ Lung ^^ Liver ^^ Kidney
+1 @@ Qual gás as plantas absorvem na fotossíntese? @@ Gás carbônico ^^ Oxigênio ^^ Nitrogênio ^^ Hélio @@ Which gas do plants absorb during photosynthesis? @@ Carbon dioxide ^^ Oxygen ^^ Nitrogen ^^ Helium
+1 @@ Qual pigmento dá a cor verde às plantas? @@ Clorofila ^^ Melanina ^^ Hemoglobina ^^ Caroteno @@ Which pigment gives plants their green color? @@ Chlorophyll ^^ Melanin ^^ Hemoglobin ^^ Carotene
+2 @@ Em qual organela ocorre a fotossíntese? @@ Cloroplasto ^^ Mitocôndria ^^ Ribossomo ^^ Vacúolo @@ In which organelle does photosynthesis happen? @@ Chloroplast ^^ Mitochondrion ^^ Ribosome ^^ Vacuole
+2 @@ Qual organela produz proteínas? @@ Ribossomo ^^ Lisossomo ^^ Centríolo ^^ Vacúolo @@ Which organelle makes proteins? @@ Ribosome ^^ Lysosome ^^ Centriole ^^ Vacuole
+2 @@ Onde fica o material genético de uma célula eucarionte? @@ Núcleo ^^ Citoplasma ^^ Membrana ^^ Parede celular @@ Where is the genetic material of a eukaryotic cell? @@ Nucleus ^^ Cytoplasm ^^ Membrane ^^ Cell wall
+1 @@ Qual é o maior órgão do corpo humano? @@ Pele ^^ Fígado ^^ Intestino ^^ Cérebro @@ What is the largest organ of the human body? @@ Skin ^^ Liver ^^ Intestine ^^ Brain
+2 @@ Qual é a maior glândula do corpo humano? @@ Fígado ^^ Tireoide ^^ Pâncreas ^^ Hipófise @@ What is the largest gland in the human body? @@ Liver ^^ Thyroid ^^ Pancreas ^^ Pituitary gland
+1 @@ Quantos ossos tem um ser humano adulto? @@ 206 ^^ 150 ^^ 300 ^^ 412 @@ How many bones does an adult human have? @@ =
+2 @@ Qual é o maior osso do corpo humano? @@ Fêmur ^^ Úmero ^^ Tíbia ^^ Esterno @@ What is the largest bone in the human body? @@ Femur ^^ Humerus ^^ Tibia ^^ Sternum
+2 @@ Qual é o menor osso do corpo humano? @@ Estribo ^^ Martelo ^^ Falange ^^ Rádio @@ What is the smallest bone in the human body? @@ Stapes ^^ Malleus ^^ Phalanx ^^ Radius
+2 @@ Qual célula do sangue transporta oxigênio? @@ Hemácia ^^ Leucócito ^^ Plaqueta ^^ Neurônio @@ Which blood cell carries oxygen? @@ Red blood cell ^^ White blood cell ^^ Platelet ^^ Neuron
+2 @@ Qual célula do sangue atua na defesa do corpo? @@ Leucócito ^^ Hemácia ^^ Plaqueta ^^ Osteócito @@ Which blood cell defends the body? @@ White blood cell ^^ Red blood cell ^^ Platelet ^^ Osteocyte
+2 @@ Qual componente do sangue ajuda na coagulação? @@ Plaquetas ^^ Hemácias ^^ Plasma ^^ Leucócitos @@ Which blood component helps with clotting? @@ Platelets ^^ Red blood cells ^^ Plasma ^^ White blood cells
+2 @@ Qual hormônio reduz o açúcar no sangue? @@ Insulina ^^ Adrenalina ^^ Melatonina ^^ Testosterona @@ Which hormone lowers blood sugar? @@ Insulin ^^ Adrenaline ^^ Melatonin ^^ Testosterone
+2 @@ Qual órgão produz a insulina? @@ Pâncreas ^^ Fígado ^^ Rim ^^ Baço @@ Which organ produces insulin? @@ Pancreas ^^ Liver ^^ Kidney ^^ Spleen
+1 @@ Qual é a unidade básica dos seres vivos? @@ Célula ^^ Átomo ^^ Tecido ^^ Órgão @@ What is the basic unit of living things? @@ Cell ^^ Atom ^^ Tissue ^^ Organ
+2 @@ Quem propôs a teoria da evolução por seleção natural? @@ Charles Darwin ^^ Gregor Mendel ^^ Louis Pasteur ^^ Lamarck @@ Who proposed the theory of evolution by natural selection? @@ =
+2 @@ Quem é considerado o pai da genética? @@ Gregor Mendel ^^ Charles Darwin ^^ James Watson ^^ Lineu @@ Who is considered the father of genetics? @@ Gregor Mendel ^^ Charles Darwin ^^ James Watson ^^ Carl Linnaeus
+3 @@ Qual é a forma da molécula de DNA? @@ Dupla hélice ^^ Hélice simples ^^ Anel ^^ Folha beta @@ What is the shape of the DNA molecule? @@ Double helix ^^ Single helix ^^ Ring ^^ Beta sheet
+2 @@ Quantas cavidades tem o coração humano? @@ 4 ^^ 2 ^^ 3 ^^ 5 @@ How many chambers does the human heart have? @@ =
+2 @@ Em qual reino ficam os fungos? @@ Fungi ^^ Plantae ^^ Monera ^^ Protista @@ Which kingdom do fungi belong to? @@ =
+2 @@ As bactérias são células... @@ Procariontes ^^ Eucariontes ^^ Vegetais ^^ Animais @@ Bacteria are... @@ Prokaryotes ^^ Eukaryotes ^^ Plant cells ^^ Animal cells
+1 @@ Qual destes animais é um mamífero? @@ Baleia ^^ Tubarão ^^ Pinguim ^^ Crocodilo @@ Which of these animals is a mammal? @@ Whale ^^ Shark ^^ Penguin ^^ Crocodile
+1 @@ Qual destes animais é um anfíbio? @@ Sapo ^^ Lagarto ^^ Cobra ^^ Tartaruga @@ Which of these animals is an amphibian? @@ Frog ^^ Lizard ^^ Snake ^^ Turtle
+2 @@ Qual é o maior animal que já existiu? @@ Baleia-azul ^^ Tiranossauro ^^ Elefante-africano ^^ Megalodon @@ What is the largest animal that has ever lived? @@ Blue whale ^^ Tyrannosaurus ^^ African elephant ^^ Megalodon
+2 @@ Qual processo divide uma célula em duas células idênticas? @@ Mitose ^^ Meiose ^^ Fotossíntese ^^ Osmose @@ Which process divides a cell into two identical cells? @@ Mitosis ^^ Meiosis ^^ Photosynthesis ^^ Osmosis
+3 @@ Qual processo dá origem aos gametas? @@ Meiose ^^ Mitose ^^ Fissão binária ^^ Brotamento @@ Which process produces gametes? @@ Meiosis ^^ Mitosis ^^ Binary fission ^^ Budding
+2 @@ Onde ocorre a maior parte da absorção dos nutrientes? @@ Intestino delgado ^^ Estômago ^^ Intestino grosso ^^ Esôfago @@ Where does most nutrient absorption happen? @@ Small intestine ^^ Stomach ^^ Large intestine ^^ Esophagus
+2 @@ Qual vitamina o corpo produz com a luz do sol? @@ Vitamina D ^^ Vitamina C ^^ Vitamina A ^^ Vitamina K @@ Which vitamin does the body make with sunlight? @@ Vitamin D ^^ Vitamin C ^^ Vitamin A ^^ Vitamin K
+2 @@ A falta de qual vitamina causa o escorbuto? @@ Vitamina C ^^ Vitamina D ^^ Vitamina B12 ^^ Vitamina A @@ A lack of which vitamin causes scurvy? @@ Vitamin C ^^ Vitamin D ^^ Vitamin B12 ^^ Vitamin A
+2 @@ Qual órgão filtra o sangue e produz a urina? @@ Rim ^^ Fígado ^^ Bexiga ^^ Baço @@ Which organ filters blood and produces urine? @@ Kidney ^^ Liver ^^ Bladder ^^ Spleen
+1 @@ Cérebro, medula espinhal e nervos formam qual sistema? @@ Nervoso ^^ Digestório ^^ Circulatório ^^ Respiratório @@ The brain, spinal cord and nerves form which system? @@ Nervous ^^ Digestive ^^ Circulatory ^^ Respiratory
+2 @@ Como se chama a célula do sistema nervoso? @@ Neurônio ^^ Néfron ^^ Alvéolo ^^ Hepatócito @@ What is the cell of the nervous system called? @@ Neuron ^^ Nephron ^^ Alveolus ^^ Hepatocyte
+2 @@ Em que estruturas dos pulmões acontecem as trocas gasosas? @@ Alvéolos ^^ Brônquios ^^ Traqueia ^^ Laringe @@ In which lung structures does gas exchange happen? @@ Alveoli ^^ Bronchi ^^ Trachea ^^ Larynx
+3 @@ Qual tipo sanguíneo é o doador universal de hemácias? @@ O negativo ^^ AB positivo ^^ A positivo ^^ B negativo @@ Which blood type is the universal red cell donor? @@ O negative ^^ AB positive ^^ A positive ^^ B negative
+3 @@ Qual tipo sanguíneo é o receptor universal de hemácias? @@ AB positivo ^^ O negativo ^^ A negativo ^^ B positivo @@ Which blood type is the universal red cell recipient? @@ AB positive ^^ O negative ^^ A negative ^^ B positive
+2 @@ Quem desenvolveu a primeira vacina, contra a varíola? @@ Edward Jenner ^^ Louis Pasteur ^^ Alexander Fleming ^^ Oswaldo Cruz @@ Who developed the first vaccine, against smallpox? @@ =
+2 @@ Quem descobriu a penicilina? @@ Alexander Fleming ^^ Louis Pasteur ^^ Edward Jenner ^^ Robert Koch @@ Who discovered penicillin? @@ =
+3 @@ Qual organela faz a digestão dentro da célula? @@ Lisossomo ^^ Ribossomo ^^ Complexo de Golgi ^^ Cloroplasto @@ Which organelle handles digestion inside the cell? @@ Lysosome ^^ Ribosome ^^ Golgi apparatus ^^ Chloroplast
+2 @@ Qual parte da planta absorve água do solo? @@ Raiz ^^ Folha ^^ Flor ^^ Caule @@ Which part of a plant absorbs water from the soil? @@ Root ^^ Leaf ^^ Flower ^^ Stem
+2 @@ Como se chama a relação em que duas espécies se beneficiam? @@ Mutualismo ^^ Parasitismo ^^ Predação ^^ Competição @@ What is a relationship in which two species both benefit called? @@ Mutualism ^^ Parasitism ^^ Predation ^^ Competition
+2 @@ Em uma cadeia alimentar, as plantas são... @@ Produtores ^^ Consumidores primários ^^ Decompositores ^^ Consumidores secundários @@ In a food chain, plants are... @@ Producers ^^ Primary consumers ^^ Decomposers ^^ Secondary consumers
+3 @@ Quantos pares de cromossomos tem uma célula humana comum? @@ 23 ^^ 46 ^^ 22 ^^ 24 @@ How many pairs of chromosomes does a typical human cell have? @@ =
+2 @@ Animais que se alimentam apenas de plantas são chamados de... @@ Herbívoros ^^ Carnívoros ^^ Onívoros ^^ Detritívoros @@ Animals that eat only plants are called... @@ Herbivores ^^ Carnivores ^^ Omnivores ^^ Detritivores
+3 @@ Quem criou o sistema de nomes científicos com gênero e espécie? @@ Lineu ^^ Darwin ^^ Mendel ^^ Aristóteles @@ Who created the scientific naming system with genus and species? @@ Carl Linnaeus ^^ Darwin ^^ Mendel ^^ Aristotle
+2 @@ Qual doença é transmitida pelo mosquito Aedes aegypti? @@ Dengue ^^ Malária ^^ Tuberculose ^^ Sarampo @@ Which disease is transmitted by the Aedes aegypti mosquito? @@ Dengue ^^ Malaria ^^ Tuberculosis ^^ Measles
+
+# base:chemistry
+1 @@ Qual é a fórmula da água? @@ H2O ^^ CO2 ^^ O2 ^^ H2O2 @@ What is the formula of water? @@ =
+1 @@ Qual é o símbolo químico do ouro? @@ Au ^^ Ag ^^ Go ^^ Or @@ What is the chemical symbol for gold? @@ =
+1 @@ Qual é o símbolo químico da prata? @@ Ag ^^ Au ^^ Pt ^^ Pb @@ What is the chemical symbol for silver? @@ =
+2 @@ Qual é o símbolo químico do ferro? @@ Fe ^^ Ir ^^ F ^^ Pb @@ What is the chemical symbol for iron? @@ =
+2 @@ Qual é o símbolo químico do potássio? @@ K ^^ P ^^ Po ^^ Pt @@ What is the chemical symbol for potassium? @@ =
+2 @@ Qual é o símbolo químico do chumbo? @@ Pb ^^ Ch ^^ Cu ^^ Sn @@ What is the chemical symbol for lead? @@ =
+1 @@ Qual é o símbolo químico do oxigênio? @@ O ^^ Ox ^^ Og ^^ Os @@ What is the chemical symbol for oxygen? @@ =
+2 @@ Qual gás é o mais abundante na atmosfera terrestre? @@ Nitrogênio ^^ Oxigênio ^^ Argônio ^^ Gás carbônico @@ Which gas is most abundant in Earth's atmosphere? @@ Nitrogen ^^ Oxygen ^^ Argon ^^ Carbon dioxide
+2 @@ Qual é o elemento mais abundante do universo? @@ Hidrogênio ^^ Hélio ^^ Oxigênio ^^ Carbono @@ What is the most abundant element in the universe? @@ Hydrogen ^^ Helium ^^ Oxygen ^^ Carbon
+1 @@ Qual é o número atômico do hidrogênio? @@ 1 ^^ 2 ^^ 0 ^^ 4 @@ What is the atomic number of hydrogen? @@ =
+2 @@ O número atômico indica a quantidade de... @@ Prótons ^^ Nêutrons ^^ Moléculas ^^ Ligações @@ The atomic number indicates the number of... @@ Protons ^^ Neutrons ^^ Molecules ^^ Bonds
+2 @@ Qual partícula do átomo tem carga negativa? @@ Elétron ^^ Próton ^^ Nêutron ^^ Pósitron @@ Which particle of the atom has a negative charge? @@ Electron ^^ Proton ^^ Neutron ^^ Positron
+2 @@ Qual partícula do núcleo não tem carga elétrica? @@ Nêutron ^^ Próton ^^ Elétron ^^ Íon @@ Which particle in the nucleus has no electric charge? @@ Neutron ^^ Proton ^^ Electron ^^ Ion
+2 @@ Quem organizou a primeira tabela periódica amplamente aceita? @@ Mendeleev ^^ Lavoisier ^^ Dalton ^^ Bohr @@ Who organized the first widely accepted periodic table? @@ =
+2 @@ Quem formulou a lei da conservação das massas? @@ Lavoisier ^^ Mendeleev ^^ Newton ^^ Rutherford @@ Who formulated the law of conservation of mass? @@ =
+2 @@ Qual é o pH da água pura a 25 °C? @@ 7 ^^ 0 ^^ 14 ^^ 5 @@ What is the pH of pure water at 25 °C? @@ =
+2 @@ Uma solução com pH 12 é... @@ Básica ^^ Ácida ^^ Neutra ^^ Salina @@ A solution with pH 12 is... @@ Basic ^^ Acidic ^^ Neutral ^^ Saline
+1 @@ Qual é a fórmula do gás carbônico? @@ CO2 ^^ CO ^^ C2O ^^ CH4 @@ What is the formula of carbon dioxide? @@ =
+2 @@ Qual é a fórmula do sal de cozinha? @@ NaCl ^^ KCl ^^ NaOH ^^ CaCO3 @@ What is the formula of table salt? @@ =
+2 @@ Qual é a fórmula do metano? @@ CH4 ^^ C2H6 ^^ CO2 ^^ NH3 @@ What is the formula of methane? @@ =
+2 @@ Qual é a fórmula da amônia? @@ NH3 ^^ NH4 ^^ N2O ^^ HNO3 @@ What is the formula of ammonia? @@ =
+2 @@ Ligação química formada pelo compartilhamento de elétrons: @@ Covalente ^^ Iônica ^^ Metálica ^^ De hidrogênio @@ A chemical bond formed by sharing electrons: @@ Covalent ^^ Ionic ^^ Metallic ^^ Hydrogen
+2 @@ Ligação formada pela transferência de elétrons entre metal e não metal: @@ Iônica ^^ Covalente ^^ Metálica ^^ Polar @@ A bond formed by transferring electrons between a metal and a nonmetal: @@ Ionic ^^ Covalent ^^ Metallic ^^ Polar
+1 @@ Como se chama a passagem do sólido para o líquido? @@ Fusão ^^ Solidificação ^^ Condensação ^^ Sublimação @@ What is the change from solid to liquid called? @@ Melting ^^ Freezing ^^ Condensation ^^ Sublimation
+2 @@ Como se chama a passagem direta do sólido para o gasoso? @@ Sublimação ^^ Fusão ^^ Evaporação ^^ Condensação @@ What is the direct change from solid to gas called? @@ Sublimation ^^ Melting ^^ Evaporation ^^ Condensation
+2 @@ Como se chama a passagem do vapor para o líquido? @@ Condensação ^^ Vaporização ^^ Fusão ^^ Sublimação @@ What is the change from vapor to liquid called? @@ Condensation ^^ Vaporization ^^ Melting ^^ Sublimation
+2 @@ A que temperatura a água ferve ao nível do mar? @@ 100 °C ^^ 90 °C ^^ 120 °C ^^ 80 °C @@ At what temperature does water boil at sea level? @@ =
+2 @@ Qual metal é líquido à temperatura ambiente? @@ Mercúrio ^^ Chumbo ^^ Alumínio ^^ Sódio @@ Which metal is liquid at room temperature? @@ Mercury ^^ Lead ^^ Aluminum ^^ Sodium
+3 @@ Qual é o único não metal líquido à temperatura ambiente? @@ Bromo ^^ Iodo ^^ Cloro ^^ Flúor @@ What is the only nonmetal that is liquid at room temperature? @@ Bromine ^^ Iodine ^^ Chlorine ^^ Fluorine
+2 @@ Qual elemento é a base da química orgânica? @@ Carbono ^^ Silício ^^ Nitrogênio ^^ Enxofre @@ Which element is the basis of organic chemistry? @@ Carbon ^^ Silicon ^^ Nitrogen ^^ Sulfur
+2 @@ Qual gás é necessário para a combustão? @@ Oxigênio ^^ Nitrogênio ^^ Hélio ^^ Argônio @@ Which gas is needed for combustion? @@ Oxygen ^^ Nitrogen ^^ Helium ^^ Argon
+2 @@ O vinagre é uma solução diluída de qual ácido? @@ Ácido acético ^^ Ácido clorídrico ^^ Ácido sulfúrico ^^ Ácido cítrico @@ Vinegar is a dilute solution of which acid? @@ Acetic acid ^^ Hydrochloric acid ^^ Sulfuric acid ^^ Citric acid
+2 @@ Qual ácido está presente no suco gástrico? @@ Ácido clorídrico ^^ Ácido acético ^^ Ácido nítrico ^^ Ácido fórmico @@ Which acid is found in gastric juice? @@ Hydrochloric acid ^^ Acetic acid ^^ Nitric acid ^^ Formic acid
+3 @@ Qual é, aproximadamente, o número de Avogadro? @@ 6,02 × 10²³ ^^ 3,14 × 10⁸ ^^ 9,8 × 10² ^^ 1,6 × 10⁻¹⁹ @@ What is Avogadro's number, approximately? @@ 6.02 × 10²³ ^^ 3.14 × 10⁸ ^^ 9.8 × 10² ^^ 1.6 × 10⁻¹⁹
+2 @@ Os elementos do grupo 1 (exceto o hidrogênio) são os... @@ Metais alcalinos ^^ Halogênios ^^ Gases nobres ^^ Metais de transição @@ Group 1 elements (except hydrogen) are the... @@ Alkali metals ^^ Halogens ^^ Noble gases ^^ Transition metals
+2 @@ Cloro, flúor e iodo pertencem a qual família? @@ Halogênios ^^ Metais alcalinos ^^ Gases nobres ^^ Calcogênios @@ Chlorine, fluorine and iodine belong to which family? @@ Halogens ^^ Alkali metals ^^ Noble gases ^^ Chalcogens
+3 @@ Átomos do mesmo elemento com números de nêutrons diferentes são... @@ Isótopos ^^ Isóbaros ^^ Isótonos ^^ Alótropos @@ Atoms of the same element with different numbers of neutrons are... @@ Isotopes ^^ Isobars ^^ Isotones ^^ Allotropes
+3 @@ Diamante e grafite são formas alotrópicas de qual elemento? @@ Carbono ^^ Silício ^^ Enxofre ^^ Fósforo @@ Diamond and graphite are allotropes of which element? @@ Carbon ^^ Silicon ^^ Sulfur ^^ Phosphorus
+2 @@ Qual gás forma a camada que protege a Terra dos raios UV? @@ Ozônio ^^ Metano ^^ Nitrogênio ^^ Hélio @@ Which gas forms the layer that protects Earth from UV rays? @@ Ozone ^^ Methane ^^ Nitrogen ^^ Helium
+2 @@ Qual é a fórmula do ozônio? @@ O3 ^^ O2 ^^ CO ^^ H2O2 @@ What is the formula of ozone? @@ =
+2 @@ A reação entre um ácido e uma base produz sal e... @@ Água ^^ Gás carbônico ^^ Hidrogênio ^^ Oxigênio @@ The reaction between an acid and a base produces salt and... @@ Water ^^ Carbon dioxide ^^ Hydrogen ^^ Oxygen
+2 @@ A ferrugem resulta da oxidação de qual metal? @@ Ferro ^^ Cobre ^^ Alumínio ^^ Ouro @@ Rust results from the oxidation of which metal? @@ Iron ^^ Copper ^^ Aluminum ^^ Gold
+2 @@ Qual metal é mais usado em fios elétricos? @@ Cobre ^^ Ouro ^^ Chumbo ^^ Mercúrio @@ Which metal is most used in electrical wires? @@ Copper ^^ Gold ^^ Lead ^^ Mercury
+3 @@ Qual é a massa molar aproximada da água? @@ 18 g/mol ^^ 16 g/mol ^^ 20 g/mol ^^ 10 g/mol @@ What is the approximate molar mass of water? @@ =
+2 @@ O que caracteriza uma mistura homogênea? @@ Uma única fase visível ^^ Duas fases visíveis ^^ Ser uma substância pura ^^ Ser um elemento químico @@ What characterizes a homogeneous mixture? @@ A single visible phase ^^ Two visible phases ^^ Being a pure substance ^^ Being a chemical element
+2 @@ Qual processo obtém sal a partir da água do mar? @@ Evaporação ^^ Filtração ^^ Decantação ^^ Imantação @@ Which process obtains salt from seawater? @@ Evaporation ^^ Filtration ^^ Decantation ^^ Magnetic separation
+3 @@ Quem propôs o modelo atômico com núcleo após o experimento da folha de ouro? @@ Rutherford ^^ Dalton ^^ Thomson ^^ Bohr @@ Who proposed the nuclear atomic model after the gold foil experiment? @@ =
+
+# base:physics
+1 @@ Qual é a unidade de energia no SI? @@ Joule ^^ Watt ^^ Newton ^^ Volt @@ What is the SI unit of energy? @@ =
+1 @@ Qual é a unidade de potência no SI? @@ Watt ^^ Joule ^^ Ampère ^^ Pascal @@ What is the SI unit of power? @@ Watt ^^ Joule ^^ Ampere ^^ Pascal
+2 @@ Qual é a unidade de corrente elétrica no SI? @@ Ampère ^^ Volt ^^ Ohm ^^ Coulomb @@ What is the SI unit of electric current? @@ Ampere ^^ Volt ^^ Ohm ^^ Coulomb
+2 @@ Qual é a unidade de resistência elétrica? @@ Ohm ^^ Volt ^^ Watt ^^ Tesla @@ What is the unit of electrical resistance? @@ =
+2 @@ Qual é a unidade de pressão no SI? @@ Pascal ^^ Bar ^^ Newton ^^ Joule @@ What is the SI unit of pressure? @@ =
+2 @@ Qual é a unidade de frequência? @@ Hertz ^^ Decibel ^^ Watt ^^ Joule @@ What is the unit of frequency? @@ =
+1 @@ Quem formulou a lei da gravitação universal? @@ Isaac Newton ^^ Albert Einstein ^^ Galileu Galilei ^^ Johannes Kepler @@ Who formulated the law of universal gravitation? @@ Isaac Newton ^^ Albert Einstein ^^ Galileo Galilei ^^ Johannes Kepler
+2 @@ Quem formulou a teoria da relatividade? @@ Albert Einstein ^^ Isaac Newton ^^ Niels Bohr ^^ Max Planck @@ Who formulated the theory of relativity? @@ =
+2 @@ Qual é, aproximadamente, a aceleração da gravidade na Terra? @@ 9,8 m/s² ^^ 5,5 m/s² ^^ 15 m/s² ^^ 1,6 m/s² @@ What is the approximate acceleration due to gravity on Earth? @@ 9.8 m/s² ^^ 5.5 m/s² ^^ 15 m/s² ^^ 1.6 m/s²
+2 @@ A Primeira Lei de Newton também é chamada de... @@ Lei da Inércia ^^ Lei da Ação e Reação ^^ Lei da Gravitação ^^ Lei de Hooke @@ Newton's First Law is also called the... @@ Law of Inertia ^^ Law of Action and Reaction ^^ Law of Gravitation ^^ Hooke's Law
+2 @@ "Toda ação tem uma reação de mesma intensidade e sentido oposto" é a... @@ Terceira Lei de Newton ^^ Primeira Lei de Newton ^^ Lei de Ohm ^^ Lei de Coulomb @@ "Every action has an equal and opposite reaction" is... @@ Newton's Third Law ^^ Newton's First Law ^^ Ohm's Law ^^ Coulomb's Law
+2 @@ Qual fórmula representa a Lei de Ohm? @@ V = R·I ^^ P = V·I ^^ F = k·x ^^ E = m·c² @@ Which formula represents Ohm's Law? @@ =
+3 @@ Qual fórmula representa a energia cinética? @@ E = m·v²/2 ^^ E = m·g·h ^^ E = m·c² ^^ E = F·d @@ Which formula represents kinetic energy? @@ =
+2 @@ Qual fórmula representa a energia potencial gravitacional? @@ E = m·g·h ^^ E = m·v²/2 ^^ E = P·t ^^ E = q·V @@ Which formula represents gravitational potential energy? @@ =
+2 @@ Em qual meio o som se propaga mais rápido? @@ Sólido ^^ Líquido ^^ Gasoso ^^ Vácuo @@ In which medium does sound travel fastest? @@ Solid ^^ Liquid ^^ Gas ^^ Vacuum
+2 @@ O som consegue se propagar no vácuo? @@ Não ^^ Sim ^^ Só se for agudo ^^ Só se for grave @@ Can sound travel through a vacuum? @@ No ^^ Yes ^^ Only if high-pitched ^^ Only if low-pitched
+2 @@ Qual é a velocidade aproximada do som no ar? @@ 340 m/s ^^ 1.500 m/s ^^ 30 m/s ^^ 3.000 m/s @@ What is the approximate speed of sound in air? @@ 340 m/s ^^ 1,500 m/s ^^ 30 m/s ^^ 3,000 m/s
+2 @@ Que fenômeno faz um lápis parecer quebrado dentro de um copo d'água? @@ Refração ^^ Reflexão ^^ Difração ^^ Dispersão @@ What makes a pencil look broken inside a glass of water? @@ Refraction ^^ Reflection ^^ Diffraction ^^ Dispersion
+2 @@ A separação da luz branca em cores por um prisma é chamada de... @@ Dispersão ^^ Reflexão ^^ Polarização ^^ Interferência @@ The splitting of white light into colors by a prism is called... @@ Dispersion ^^ Reflection ^^ Polarization ^^ Interference
+2 @@ Qual cor da luz visível tem o maior comprimento de onda? @@ Vermelho ^^ Violeta ^^ Azul ^^ Verde @@ Which color of visible light has the longest wavelength? @@ Red ^^ Violet ^^ Blue ^^ Green
+2 @@ A temperatura de 0 K corresponde ao... @@ Zero absoluto ^^ Congelamento da água ^^ 0 °C ^^ Ponto de ebulição do nitrogênio @@ A temperature of 0 K is... @@ Absolute zero ^^ Water's freezing point ^^ 0 °C ^^ Nitrogen's boiling point
+2 @@ Quanto vale 0 °C em kelvin, aproximadamente? @@ 273 K ^^ 0 K ^^ 100 K ^^ 373 K @@ What is 0 °C in kelvin, approximately? @@ =
+2 @@ Quanto vale 100 °C em graus Fahrenheit? @@ 212 °F ^^ 100 °F ^^ 180 °F ^^ 273 °F @@ What is 100 °C in degrees Fahrenheit? @@ =
+2 @@ Transferência de calor por ondas eletromagnéticas: @@ Irradiação ^^ Condução ^^ Convecção ^^ Compressão @@ Heat transfer through electromagnetic waves: @@ Radiation ^^ Conduction ^^ Convection ^^ Compression
+2 @@ Transferência de calor pelo movimento de fluidos: @@ Convecção ^^ Condução ^^ Irradiação ^^ Reflexão @@ Heat transfer through the movement of fluids: @@ Convection ^^ Conduction ^^ Radiation ^^ Reflection
+1 @@ Polos iguais de dois ímãs... @@ Se repelem ^^ Se atraem ^^ Não interagem ^^ Se anulam @@ Like poles of two magnets... @@ Repel each other ^^ Attract each other ^^ Do not interact ^^ Cancel each other out
+2 @@ Qual instrumento mede a corrente elétrica? @@ Amperímetro ^^ Voltímetro ^^ Termômetro ^^ Barômetro @@ Which instrument measures electric current? @@ Ammeter ^^ Voltmeter ^^ Thermometer ^^ Barometer
+2 @@ Qual instrumento mede a pressão atmosférica? @@ Barômetro ^^ Higrômetro ^^ Anemômetro ^^ Dinamômetro @@ Which instrument measures atmospheric pressure? @@ Barometer ^^ Hygrometer ^^ Anemometer ^^ Dynamometer
+2 @@ A massa é medida em quilogramas; o peso é medido em... @@ Newtons ^^ Quilogramas ^^ Joules ^^ Watts @@ Mass is measured in kilograms; weight is measured in... @@ Newtons ^^ Kilograms ^^ Joules ^^ Watts
+2 @@ Um corpo em queda livre, sem resistência do ar, cai com aceleração... @@ Constante ^^ Crescente ^^ Nula ^^ Decrescente @@ A body in free fall, without air resistance, falls with... acceleration @@ Constant ^^ Increasing ^^ Zero ^^ Decreasing
+3 @@ No vácuo, uma pena e um martelo soltos juntos... @@ Caem juntos ^^ O martelo chega antes ^^ A pena chega antes ^^ Flutuam @@ In a vacuum, a feather and a hammer dropped together... @@ Fall together ^^ The hammer lands first ^^ The feather lands first ^^ Float
+2 @@ Qual partícula é a unidade da luz? @@ Fóton ^^ Elétron ^^ Nêutron ^^ Glúon @@ Which particle is the unit of light? @@ Photon ^^ Electron ^^ Neutron ^^ Gluon
+3 @@ Quem explicou o efeito fotoelétrico e ganhou o Nobel por isso? @@ Albert Einstein ^^ Max Planck ^^ Niels Bohr ^^ Marie Curie @@ Who explained the photoelectric effect and won the Nobel Prize for it? @@ =
+2 @@ Quem descobriu os elementos rádio e polônio? @@ Marie e Pierre Curie ^^ Isaac Newton ^^ Michael Faraday ^^ Nikola Tesla @@ Who discovered the elements radium and polonium? @@ Marie and Pierre Curie ^^ Isaac Newton ^^ Michael Faraday ^^ Nikola Tesla
+2 @@ Qual fórmula representa a velocidade média? @@ v = Δs/Δt ^^ v = m·a ^^ v = F/m ^^ v = P/t @@ Which formula represents average speed? @@ =
+3 @@ Quanto vale 1 quilowatt-hora em joules? @@ 3,6 × 10⁶ J ^^ 1.000 J ^^ 3.600 J ^^ 10⁹ J @@ How many joules are in 1 kilowatt-hour? @@ 3.6 × 10⁶ J ^^ 1,000 J ^^ 3,600 J ^^ 10⁹ J
+2 @@ Que tipo de espelho amplia o campo de visão em retrovisores? @@ Convexo ^^ Côncavo ^^ Plano ^^ Prismático @@ Which type of mirror widens the field of view in rear-view mirrors? @@ Convex ^^ Concave ^^ Flat ^^ Prismatic
+2 @@ Qual lente é usada para corrigir a miopia? @@ Divergente ^^ Convergente ^^ Cilíndrica ^^ Bifocal @@ Which lens is used to correct nearsightedness? @@ Diverging ^^ Converging ^^ Cylindrical ^^ Bifocal
+3 @@ Qual princípio diz que a pressão aplicada a um fluido se transmite igualmente? @@ Princípio de Pascal ^^ Princípio de Arquimedes ^^ Lei de Hooke ^^ Lei de Boyle @@ Which principle says pressure applied to a fluid is transmitted equally? @@ Pascal's principle ^^ Archimedes' principle ^^ Hooke's law ^^ Boyle's law
+2 @@ Qual princípio explica por que um navio flutua? @@ Empuxo de Arquimedes ^^ Lei de Ohm ^^ Inércia ^^ Efeito Doppler @@ Which principle explains why a ship floats? @@ Archimedes' buoyancy ^^ Ohm's law ^^ Inertia ^^ Doppler effect
+3 @@ A mudança no som da sirene de uma ambulância que passa é o... @@ Efeito Doppler ^^ Efeito Joule ^^ Efeito estufa ^^ Efeito fotoelétrico @@ The change in pitch of a passing ambulance siren is the... @@ Doppler effect ^^ Joule effect ^^ Greenhouse effect ^^ Photoelectric effect
+2 @@ A energia armazenada em uma mola comprimida é energia... @@ Potencial elástica ^^ Cinética ^^ Térmica ^^ Nuclear @@ The energy stored in a compressed spring is... energy @@ Elastic potential ^^ Kinetic ^^ Thermal ^^ Nuclear
+2 @@ Usinas hidrelétricas transformam a energia da água em energia... @@ Elétrica ^^ Nuclear ^^ Química ^^ Solar @@ Hydroelectric plants turn the energy of water into... energy @@ Electrical ^^ Nuclear ^^ Chemical ^^ Solar
+2 @@ Qual é a carga elétrica do próton? @@ Positiva ^^ Negativa ^^ Nula ^^ Variável @@ What is the electric charge of a proton? @@ Positive ^^ Negative ^^ Neutral ^^ Variable
+3 @@ Em um circuito em série, a corrente elétrica... @@ É a mesma em todos os componentes ^^ Se divide entre os componentes ^^ É zero ^^ Dobra a cada componente @@ In a series circuit, the electric current... @@ Is the same through every component ^^ Splits between the components ^^ Is zero ^^ Doubles at each component
+2 @@ O que um dinamômetro mede? @@ Força ^^ Massa ^^ Temperatura ^^ Velocidade @@ What does a dynamometer measure? @@ Force ^^ Mass ^^ Temperature ^^ Speed
+3 @@ Qual é a unidade de carga elétrica no SI? @@ Coulomb ^^ Ampère ^^ Volt ^^ Farad @@ What is the SI unit of electric charge? @@ Coulomb ^^ Ampere ^^ Volt ^^ Farad
+
+# base:astronomy
+1 @@ Qual planeta é conhecido como Planeta Vermelho? @@ Marte ^^ Vênus ^^ Júpiter ^^ Saturno @@ Which planet is known as the Red Planet? @@ Mars ^^ Venus ^^ Jupiter ^^ Saturn
+1 @@ Qual planeta é famoso por seus grandes anéis visíveis? @@ Saturno ^^ Marte ^^ Mercúrio ^^ Vênus @@ Which planet is famous for its large visible rings? @@ Saturn ^^ Mars ^^ Mercury ^^ Venus
+1 @@ Qual é a estrela mais próxima da Terra? @@ Sol ^^ Próxima Centauri ^^ Sirius ^^ Betelgeuse @@ What is the closest star to Earth? @@ The Sun ^^ Proxima Centauri ^^ Sirius ^^ Betelgeuse
+2 @@ Qual é a estrela mais próxima do Sol? @@ Próxima Centauri ^^ Sirius ^^ Vega ^^ Estrela Polar @@ What is the closest star to the Sun? @@ Proxima Centauri ^^ Sirius ^^ Vega ^^ Polaris
+1 @@ Qual é o satélite natural da Terra? @@ Lua ^^ Fobos ^^ Europa ^^ Titã @@ What is Earth's natural satellite? @@ The Moon ^^ Phobos ^^ Europa ^^ Titan
+2 @@ Qual é o planeta mais quente do Sistema Solar? @@ Vênus ^^ Mercúrio ^^ Marte ^^ Júpiter @@ What is the hottest planet in the Solar System? @@ Venus ^^ Mercury ^^ Mars ^^ Jupiter
+2 @@ Qual planeta gira "deitado", com o eixo muito inclinado? @@ Urano ^^ Netuno ^^ Saturno ^^ Marte @@ Which planet spins "on its side", with a highly tilted axis? @@ Uranus ^^ Neptune ^^ Saturn ^^ Mars
+2 @@ Qual é o planeta mais distante do Sol? @@ Netuno ^^ Urano ^^ Plutão ^^ Saturno @@ Which planet is farthest from the Sun? @@ Neptune ^^ Uranus ^^ Pluto ^^ Saturn
+2 @@ Em 2006, Plutão passou a ser classificado como... @@ Planeta anão ^^ Asteroide ^^ Cometa ^^ Satélite @@ In 2006, Pluto was reclassified as a... @@ Dwarf planet ^^ Asteroid ^^ Comet ^^ Moon
+1 @@ Quanto tempo a Terra leva para dar uma volta ao redor do Sol? @@ Cerca de 365 dias ^^ 24 horas ^^ 30 dias ^^ Cerca de 100 dias @@ How long does Earth take to orbit the Sun? @@ About 365 days ^^ 24 hours ^^ 30 days ^^ About 100 days
+1 @@ O giro da Terra em torno do próprio eixo se chama... @@ Rotação ^^ Translação ^^ Precessão ^^ Nutação @@ Earth spinning around its own axis is called... @@ Rotation ^^ Revolution ^^ Precession ^^ Nutation
+2 @@ O que causa as estações do ano? @@ A inclinação do eixo da Terra ^^ A distância variável até o Sol ^^ As fases da Lua ^^ As manchas solares @@ What causes the seasons? @@ The tilt of Earth's axis ^^ Earth's changing distance to the Sun ^^ The phases of the Moon ^^ Sunspots
+2 @@ Quanto tempo a luz do Sol leva para chegar à Terra? @@ Cerca de 8 minutos ^^ Cerca de 8 segundos ^^ Cerca de 1 hora ^^ Cerca de 1 dia @@ How long does sunlight take to reach Earth? @@ About 8 minutes ^^ About 8 seconds ^^ About 1 hour ^^ About 1 day
+2 @@ Qual é o nome da nossa galáxia? @@ Via Láctea ^^ Andrômeda ^^ Triângulo ^^ Sombrero @@ What is the name of our galaxy? @@ Milky Way ^^ Andromeda ^^ Triangulum ^^ Sombrero
+2 @@ Qual é a grande galáxia mais próxima da Via Láctea? @@ Andrômeda ^^ Sombrero ^^ Redemoinho ^^ Cata-vento @@ What is the nearest large galaxy to the Milky Way? @@ Andromeda ^^ Sombrero ^^ Whirlpool ^^ Pinwheel
+2 @@ Qual é o maior satélite natural do Sistema Solar? @@ Ganimedes ^^ Titã ^^ Lua ^^ Europa @@ What is the largest moon in the Solar System? @@ Ganymede ^^ Titan ^^ The Moon ^^ Europa
+3 @@ Titã, uma lua com atmosfera densa, orbita qual planeta? @@ Saturno ^^ Júpiter ^^ Urano ^^ Netuno @@ Titan, a moon with a dense atmosphere, orbits which planet? @@ Saturn ^^ Jupiter ^^ Uranus ^^ Neptune
+2 @@ Quem foi o primeiro ser humano a pisar na Lua? @@ Neil Armstrong ^^ Buzz Aldrin ^^ Yuri Gagarin ^^ John Glenn @@ Who was the first person to walk on the Moon? @@ =
+2 @@ Em que ano o ser humano pisou na Lua pela primeira vez? @@ 1969 ^^ 1961 ^^ 1972 ^^ 1957 @@ In what year did humans first walk on the Moon? @@ =
+2 @@ Quem foi o primeiro ser humano a ir ao espaço? @@ Yuri Gagarin ^^ Neil Armstrong ^^ Valentina Tereshkova ^^ Alan Shepard @@ Who was the first person to go to space? @@ =
+2 @@ Qual foi o primeiro satélite artificial da história? @@ Sputnik 1 ^^ Apollo 11 ^^ Hubble ^^ Voyager 1 @@ What was the first artificial satellite in history? @@ =
+3 @@ Qual sonda é o objeto humano mais distante da Terra? @@ Voyager 1 ^^ Voyager 2 ^^ New Horizons ^^ Pioneer 10 @@ Which probe is the most distant human-made object from Earth? @@ =
+2 @@ Uma "estrela cadente" é, na verdade... @@ Um meteoro ^^ Uma estrela morrendo ^^ Um cometa ^^ Um satélite @@ A "shooting star" is actually... @@ A meteor ^^ A dying star ^^ A comet ^^ A satellite
+2 @@ Como se chama um meteoroide que chega ao solo? @@ Meteorito ^^ Meteoro ^^ Cometa ^^ Asteroide @@ What is a meteoroid that reaches the ground called? @@ Meteorite ^^ Meteor ^^ Comet ^^ Asteroid
+2 @@ O principal cinturão de asteroides fica entre quais planetas? @@ Marte e Júpiter ^^ Terra e Marte ^^ Júpiter e Saturno ^^ Vênus e Terra @@ The main asteroid belt lies between which planets? @@ Mars and Jupiter ^^ Earth and Mars ^^ Jupiter and Saturn ^^ Venus and Earth
+2 @@ Qual cometa famoso passa perto da Terra a cada 75–76 anos? @@ Halley ^^ Hale-Bopp ^^ Encke ^^ Shoemaker-Levy 9 @@ Which famous comet passes near Earth every 75–76 years? @@ =
+2 @@ O que um ano-luz mede? @@ Distância ^^ Tempo ^^ Velocidade ^^ Massa @@ What does a light-year measure? @@ Distance ^^ Time ^^ Speed ^^ Mass
+2 @@ Quando a Lua fica entre a Terra e o Sol, ocorre um eclipse... @@ Solar ^^ Lunar ^^ Equinocial ^^ Polar @@ When the Moon is between Earth and the Sun, there is a... eclipse @@ Solar ^^ Lunar ^^ Equinoctial ^^ Polar
+2 @@ Em qual fase a Lua aparece totalmente iluminada? @@ Cheia ^^ Nova ^^ Crescente ^^ Minguante @@ In which phase does the Moon appear fully lit? @@ Full moon ^^ New moon ^^ Waxing crescent ^^ Waning crescent
+3 @@ Quem propôs o modelo heliocêntrico no século XVI? @@ Nicolau Copérnico ^^ Ptolomeu ^^ Galileu Galilei ^^ Tycho Brahe @@ Who proposed the heliocentric model in the 16th century? @@ Nicolaus Copernicus ^^ Ptolemy ^^ Galileo Galilei ^^ Tycho Brahe
+2 @@ Quem descobriu as quatro maiores luas de Júpiter? @@ Galileu Galilei ^^ Johannes Kepler ^^ Isaac Newton ^^ Edwin Hubble @@ Who discovered Jupiter's four largest moons? @@ Galileo Galilei ^^ Johannes Kepler ^^ Isaac Newton ^^ Edwin Hubble
+3 @@ Qual astrônomo mostrou que o universo está em expansão? @@ Edwin Hubble ^^ Carl Sagan ^^ Copérnico ^^ Kepler @@ Which astronomer showed that the universe is expanding? @@ Edwin Hubble ^^ Carl Sagan ^^ Copernicus ^^ Kepler
+3 @@ As leis das órbitas elípticas dos planetas são de... @@ Kepler ^^ Newton ^^ Galileu ^^ Copérnico @@ The laws of elliptical planetary orbits are by... @@ Kepler ^^ Newton ^^ Galileo ^^ Copernicus
+2 @@ Qual planeta tem a famosa Grande Mancha Vermelha? @@ Júpiter ^^ Marte ^^ Saturno ^^ Netuno @@ Which planet has the famous Great Red Spot? @@ Jupiter ^^ Mars ^^ Saturn ^^ Neptune
+2 @@ Qual é a teoria mais aceita para a origem do universo? @@ Big Bang ^^ Estado estacionário ^^ Panspermia ^^ Deriva continental @@ What is the most accepted theory for the origin of the universe? @@ Big Bang ^^ Steady state ^^ Panspermia ^^ Continental drift
+2 @@ Que tipo de estrela é o Sol? @@ Anã amarela ^^ Gigante vermelha ^^ Anã branca ^^ Supergigante azul @@ What type of star is the Sun? @@ Yellow dwarf ^^ Red giant ^^ White dwarf ^^ Blue supergiant
+3 @@ Uma região do espaço da qual nem a luz escapa é um... @@ Buraco negro ^^ Quasar ^^ Pulsar ^^ Nebulosa @@ A region of space from which not even light escapes is a... @@ Black hole ^^ Quasar ^^ Pulsar ^^ Nebula
+2 @@ Uma nuvem de gás e poeira onde nascem estrelas é uma... @@ Nebulosa ^^ Galáxia ^^ Supernova ^^ Constelação @@ A cloud of gas and dust where stars are born is a... @@ Nebula ^^ Galaxy ^^ Supernova ^^ Constellation
+2 @@ A explosão de uma estrela massiva no fim da vida é uma... @@ Supernova ^^ Nebulosa ^^ Aurora ^^ Anã marrom @@ The explosion of a massive star at the end of its life is a... @@ Supernova ^^ Nebula ^^ Aurora ^^ Brown dwarf
+1 @@ Qual constelação aparece na bandeira do Brasil e ajuda a achar o sul? @@ Cruzeiro do Sul ^^ Órion ^^ Ursa Maior ^^ Escorpião @@ Which constellation appears on Brazil's flag and helps find south? @@ Southern Cross ^^ Orion ^^ Big Dipper ^^ Scorpius
+2 @@ Qual estrela indica o norte no hemisfério norte? @@ Estrela Polar ^^ Sirius ^^ Vega ^^ Antares @@ Which star points north in the Northern Hemisphere? @@ Polaris ^^ Sirius ^^ Vega ^^ Antares
+2 @@ Qual é a estrela mais brilhante do céu noturno? @@ Sirius ^^ Polaris ^^ Betelgeuse ^^ Rigel @@ What is the brightest star in the night sky? @@ =
+2 @@ Em quantos dias, aproximadamente, a Lua completa seu ciclo de fases? @@ 29,5 ^^ 7 ^^ 15 ^^ 365 @@ About how many days does the Moon take to complete its cycle of phases? @@ 29.5 ^^ 7 ^^ 15 ^^ 365
+3 @@ Qual telescópio espacial, lançado em 2021, observa principalmente no infravermelho? @@ James Webb ^^ Hubble ^^ Kepler ^^ Chandra @@ Which space telescope, launched in 2021, observes mainly in infrared? @@ =
+2 @@ Em qual planeta um dia dura mais que um ano? @@ Vênus ^^ Mercúrio ^^ Marte ^^ Netuno @@ On which planet is a day longer than a year? @@ Venus ^^ Mercury ^^ Mars ^^ Neptune
+2 @@ Qual é a agência espacial dos Estados Unidos? @@ NASA ^^ ESA ^^ Roscosmos ^^ JAXA @@ What is the space agency of the United States? @@ =
+2 @@ O Sol é formado principalmente por... @@ Hidrogênio e hélio ^^ Ferro e níquel ^^ Oxigênio e carbono ^^ Rocha e gelo @@ The Sun is made mainly of... @@ Hydrogen and helium ^^ Iron and nickel ^^ Oxygen and carbon ^^ Rock and ice

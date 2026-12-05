@@ -1,0 +1,15 @@
+[
+	{ "id": "base:normal", "plain": true, "weight": 30, "elements": {"mode": "pair"} },
+	{ "id": "base:poison", "image": "art/zones/poison.png", "color": "#7bc043", "weight": 17.5,
+	  "elements": {"mode": "main", "main": ["wood"], "partner": {"generates": 2, "none": 1}},
+	  "enemy_on_attack": {"base:poison": 1}, "tag_weights": {"poison": 2.0} },
+	{ "id": "base:bleeding", "image": "art/zones/bleeding.png", "color": "#d84a4a", "weight": 17.5,
+	  "elements": {"mode": "main", "main": ["metal"], "partner": {"generates": 2, "none": 1}},
+	  "enemy_on_attack": {"base:bleed": 1}, "tag_weights": {"bleed": 2.0} },
+	{ "id": "base:chaos", "image": "art/zones/chaos.png", "color": "#b388ff", "weight": 17.5, "elements": {"mode": "all"}, "difficulty": 1.15 },
+	{ "id": "base:fury", "image": "art/zones/fury.png", "color": "#ff8a3d", "weight": 17.5, "min_level": 2,
+	  "elements": {"mode": "main", "main": ["wood", "fire", "earth", "metal", "water"], "partner": {"none": 1}},
+	  "difficulty": 1.3 },
+	{ "id": "base:golems", "image": "art/zones/golems.png", "color": "#b0a090", "subtheme": true, "chance": 0.2, "themes": ["base:normal", "base:fury"],
+	  "enemy_tags": ["golem"], "boss": "base:stone_colossus", "tag_weights": {"earth": 1.5} }
+]

@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://cssgq5vefx155"]
+
+[ext_resource type="Script" uid="uid://by5aggvhmcgw2" path="res://ui/topics/topics_screen.gd" id="1_2tawi"]
+
+[node name="TopicsScreen" type="Control" unique_id=1370274237]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2tawi")
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=342171090]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="VBox" type="VBoxContainer" parent="Margin" unique_id=112799654]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Margin/VBox" unique_id=2119625899]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Question Quest"
+
+[node name="Subtitle" type="Label" parent="Margin/VBox" unique_id=565397044]
+layout_mode = 2
+text = "ui.topics.subtitle"
+
+[node name="Columns" type="HBoxContainer" parent="Margin/VBox" unique_id=1481640913]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 40
+
+[node name="Left" type="VBoxContainer" parent="Margin/VBox/Columns" unique_id=989343884]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ElementsTitle" type="Label" parent="Margin/VBox/Columns/Left" unique_id=980267422]
+layout_mode = 2
+text = "ui.topics.elements"
+
+[node name="Allocation" type="VBoxContainer" parent="Margin/VBox/Columns/Left" unique_id=1884205351]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Right" type="VBoxContainer" parent="Margin/VBox/Columns" unique_id=231686514]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CustomTitle" type="Label" parent="Margin/VBox/Columns/Right" unique_id=899626805]
+layout_mode = 2
+text = "ui.topics.custom_title"
+
+[node name="CustomName" type="LineEdit" parent="Margin/VBox/Columns/Right" unique_id=84429891]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "ui.topics.custom_placeholder"
+
+[node name="Scroll" type="ScrollContainer" parent="Margin/VBox/Columns/Right" unique_id=1133412415]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SubthemeList" type="VBoxContainer" parent="Margin/VBox/Columns/Right/Scroll" unique_id=1575207495]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CreateButton" type="Button" parent="Margin/VBox/Columns/Right" unique_id=232089539]
+unique_name_in_owner = true
+layout_mode = 2
+text = "ui.topics.create"
+
+[node name="CustomList" type="VBoxContainer" parent="Margin/VBox/Columns/Right" unique_id=1929821725]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Footer" type="HBoxContainer" parent="Margin/VBox" unique_id=1495125285]
+layout_mode = 2
+
+[node name="InfoLabel" type="Label" parent="Margin/VBox/Footer" unique_id=686841133]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 2
+
+[node name="ModsButton" type="Button" parent="Margin/VBox/Footer" unique_id=575965793]
+unique_name_in_owner = true
+layout_mode = 2
+text = "ui.topics.open_mods"
+
+[node name="BackButton" type="Button" parent="Margin/VBox/Footer" unique_id=2093107537]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 44)
+layout_mode = 2
+text = "ui.common.back"

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dtj5y5t4t8gt"
+path="res://.godot/imported/sfx_movement_ladder2a.wav-ed8a0ea89a50cd59e4d803e103f936fb.sample"
+
+[deps]
+
+source_file="res://content/base/audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Movement/Climbing Ladder/sfx_movement_ladder2a.wav"
+dest_files=["res://.godot/imported/sfx_movement_ladder2a.wav-ed8a0ea89a50cd59e4d803e103f936fb.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

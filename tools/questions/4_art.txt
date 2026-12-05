@@ -1,0 +1,195 @@
+# base:painting
+1 @@ Quem pintou "O Grito"? @@ Edvard Munch ^^ Vincent van Gogh ^^ Pablo Picasso ^^ Claude Monet @@ Who painted "The Scream"? @@ =
+1 @@ Quem pintou o teto da Capela Sistina? @@ Michelangelo ^^ Leonardo da Vinci ^^ Rafael ^^ Caravaggio @@ Who painted the ceiling of the Sistine Chapel? @@ Michelangelo ^^ Leonardo da Vinci ^^ Raphael ^^ Caravaggio
+2 @@ Quem pintou "Guernica"? @@ Pablo Picasso ^^ Salvador Dalí ^^ Joan Miró ^^ Francisco Goya @@ Who painted "Guernica"? @@ =
+2 @@ Quem pintou "A Última Ceia", em Milão? @@ Leonardo da Vinci ^^ Michelangelo ^^ Rafael ^^ Ticiano @@ Who painted "The Last Supper" in Milan? @@ Leonardo da Vinci ^^ Michelangelo ^^ Raphael ^^ Titian
+2 @@ Quem pintou "O Nascimento de Vênus"? @@ Sandro Botticelli ^^ Rafael ^^ Leonardo da Vinci ^^ Ticiano @@ Who painted "The Birth of Venus"? @@ Sandro Botticelli ^^ Raphael ^^ Leonardo da Vinci ^^ Titian
+2 @@ Quem pintou "Moça com Brinco de Pérola"? @@ Johannes Vermeer ^^ Rembrandt ^^ Rubens ^^ Jan van Eyck @@ Who painted "Girl with a Pearl Earring"? @@ =
+2 @@ Quem pintou "A Persistência da Memória", com relógios derretidos? @@ Salvador Dalí ^^ René Magritte ^^ Pablo Picasso ^^ Max Ernst @@ Who painted "The Persistence of Memory", with melting clocks? @@ =
+2 @@ Qual pintor cortou parte da própria orelha? @@ Vincent van Gogh ^^ Paul Gauguin ^^ Edgar Degas ^^ Henri Matisse @@ Which painter cut off part of his own ear? @@ =
+2 @@ Claude Monet ajudou a fundar qual movimento? @@ Impressionismo ^^ Cubismo ^^ Surrealismo ^^ Barroco @@ Claude Monet helped found which movement? @@ Impressionism ^^ Cubism ^^ Surrealism ^^ Baroque
+2 @@ Qual quadro de Monet deu nome ao Impressionismo? @@ Impressão, Sol Nascente ^^ Ninfeias ^^ A Ponte Japonesa ^^ Catedral de Rouen @@ Which Monet painting gave Impressionism its name? @@ Impression, Sunrise ^^ Water Lilies ^^ The Japanese Footbridge ^^ Rouen Cathedral
+2 @@ Picasso e Braque são os principais nomes de qual movimento? @@ Cubismo ^^ Impressionismo ^^ Romantismo ^^ Expressionismo @@ Picasso and Braque are the main names of which movement? @@ Cubism ^^ Impressionism ^^ Romanticism ^^ Expressionism
+2 @@ Quem pintou "A Ronda Noturna"? @@ Rembrandt ^^ Vermeer ^^ Frans Hals ^^ Rubens @@ Who painted "The Night Watch"? @@ =
+2 @@ Quem pintou "Operários" (1933), com rostos de trabalhadores de São Paulo? @@ Tarsila do Amaral ^^ Candido Portinari ^^ Di Cavalcanti ^^ Anita Malfatti @@ Who painted "Operários" (1933), showing faces of São Paulo workers? @@ =
+2 @@ Quem pintou "Retirantes" e os painéis "Guerra e Paz", na ONU? @@ Candido Portinari ^^ Tarsila do Amaral ^^ Di Cavalcanti ^^ Lasar Segall @@ Who painted "Retirantes" and the "War and Peace" panels at the UN? @@ =
+2 @@ Qual evento de 1922 marcou o Modernismo brasileiro? @@ Semana de Arte Moderna ^^ Bienal de São Paulo ^^ Exposição Universal ^^ Salão Nacional @@ Which 1922 event marked Brazilian Modernism? @@ Modern Art Week ^^ São Paulo Biennial ^^ World's Fair ^^ National Salon
+3 @@ Qual pintora expôs em 1917 e foi duramente criticada por Monteiro Lobato? @@ Anita Malfatti ^^ Tarsila do Amaral ^^ Djanira ^^ Lygia Clark @@ Which painter exhibited in 1917 and was harshly criticized by Monteiro Lobato? @@ =
+2 @@ Qual pintora mexicana é famosa por seus autorretratos? @@ Frida Kahlo ^^ Remedios Varo ^^ Leonora Carrington ^^ Tarsila do Amaral @@ Which Mexican painter is famous for her self-portraits? @@ =
+2 @@ Qual muralista mexicano foi casado com Frida Kahlo? @@ Diego Rivera ^^ José Clemente Orozco ^^ David Siqueiros ^^ Rufino Tamayo @@ Which Mexican muralist was married to Frida Kahlo? @@ =
+2 @@ Andy Warhol é o principal nome de qual movimento? @@ Pop Art ^^ Cubismo ^^ Dadaísmo ^^ Fauvismo @@ Andy Warhol is the leading name of which movement? @@ Pop Art ^^ Cubism ^^ Dada ^^ Fauvism
+2 @@ Qual obra de Andy Warhol mostra latas de sopa? @@ Campbell's Soup Cans ^^ Marilyn Diptych ^^ Flowers ^^ Elvis I and II @@ Which Andy Warhol work shows soup cans? @@ =
+2 @@ Quem pintou a série "Ninfeias"? @@ Claude Monet ^^ Édouard Manet ^^ Pierre-Auguste Renoir ^^ Paul Cézanne @@ Who painted the "Water Lilies" series? @@ =
+3 @@ Quem pintou "Almoço na Relva" (1863)? @@ Édouard Manet ^^ Claude Monet ^^ Gustave Courbet ^^ Edgar Degas @@ Who painted "Luncheon on the Grass" (1863)? @@ =
+2 @@ Qual pintor é famoso por retratar bailarinas? @@ Edgar Degas ^^ Claude Monet ^^ Paul Cézanne ^^ Henri Rousseau @@ Which painter is famous for depicting ballet dancers? @@ =
+2 @@ Qual pintor pós-impressionista viveu e pintou no Taiti? @@ Paul Gauguin ^^ Vincent van Gogh ^^ Georges Seurat ^^ Paul Cézanne @@ Which post-impressionist painter lived and painted in Tahiti? @@ =
+3 @@ Qual técnica de pequenos pontos de cor foi usada por Georges Seurat? @@ Pontilhismo ^^ Afresco ^^ Sfumato ^^ Claro-escuro @@ Which technique of small dots of color was used by Georges Seurat? @@ Pointillism ^^ Fresco ^^ Sfumato ^^ Chiaroscuro
+3 @@ Como se chama a técnica de contornos esfumados usada por Leonardo na Mona Lisa? @@ Sfumato ^^ Pontilhismo ^^ Têmpera ^^ Colagem @@ What is the soft-edged technique Leonardo used in the Mona Lisa called? @@ Sfumato ^^ Pointillism ^^ Tempera ^^ Collage
+2 @@ A pintura feita sobre reboco ainda úmido se chama... @@ Afresco ^^ Aquarela ^^ Óleo sobre tela ^^ Guache @@ Painting on wet plaster is called... @@ Fresco ^^ Watercolor ^^ Oil on canvas ^^ Gouache
+2 @@ Qual pintor barroco é famoso pelo forte contraste entre luz e sombra? @@ Caravaggio ^^ Botticelli ^^ Monet ^^ Klimt @@ Which Baroque painter is famous for strong contrast between light and shadow? @@ =
+2 @@ Quem pintou "O Beijo", repleto de dourado? @@ Gustav Klimt ^^ Egon Schiele ^^ Marc Chagall ^^ Edvard Munch @@ Who painted "The Kiss", full of gold? @@ =
+2 @@ Em qual museu está a Mona Lisa? @@ Louvre ^^ Prado ^^ Uffizi ^^ MoMA @@ Which museum houses the Mona Lisa? @@ =
+2 @@ Em qual cidade fica o Museu do Prado? @@ Madri ^^ Paris ^^ Roma ^^ Lisboa @@ In which city is the Prado Museum? @@ Madrid ^^ Paris ^^ Rome ^^ Lisbon
+2 @@ Em qual cidade fica o MASP, famoso pelo vão livre? @@ São Paulo ^^ Rio de Janeiro ^^ Belo Horizonte ^^ Curitiba @@ In which city is MASP, famous for its open span? @@ =
+3 @@ Quem pintou "As Meninas" (Las Meninas)? @@ Diego Velázquez ^^ Francisco Goya ^^ El Greco ^^ Murillo @@ Who painted "Las Meninas"? @@ =
+3 @@ Quem pintou "Saturno Devorando um Filho"? @@ Francisco Goya ^^ Peter Paul Rubens ^^ Caravaggio ^^ Hieronymus Bosch @@ Who painted "Saturn Devouring His Son"? @@ =
+3 @@ Quem pintou "O Jardim das Delícias Terrenas"? @@ Hieronymus Bosch ^^ Pieter Bruegel ^^ Jan van Eyck ^^ Albrecht Dürer @@ Who painted "The Garden of Earthly Delights"? @@ =
+2 @@ Quem pintou "A Escola de Atenas"? @@ Rafael ^^ Michelangelo ^^ Leonardo da Vinci ^^ Donatello @@ Who painted "The School of Athens"? @@ Raphael ^^ Michelangelo ^^ Leonardo da Vinci ^^ Donatello
+2 @@ Quem pintou a série "Os Girassóis"? @@ Vincent van Gogh ^^ Paul Gauguin ^^ Claude Monet ^^ Henri Matisse @@ Who painted the "Sunflowers" series? @@ =
+2 @@ Quais são as cores primárias tradicionais da pintura? @@ Vermelho, amarelo e azul ^^ Verde, laranja e roxo ^^ Preto, branco e cinza ^^ Vermelho, verde e azul @@ What are the traditional primary colors in painting? @@ Red, yellow and blue ^^ Green, orange and purple ^^ Black, white and gray ^^ Red, green and blue
+1 @@ Misturar azul e amarelo resulta em... @@ Verde ^^ Roxo ^^ Laranja ^^ Marrom @@ Mixing blue and yellow makes... @@ Green ^^ Purple ^^ Orange ^^ Brown
+2 @@ Cores opostas no círculo cromático são chamadas de... @@ Complementares ^^ Análogas ^^ Primárias ^^ Neutras @@ Colors opposite each other on the color wheel are called... @@ Complementary ^^ Analogous ^^ Primary ^^ Neutral
+2 @@ Qual artista criou os móbiles, esculturas que se movem com o ar? @@ Alexander Calder ^^ Henry Moore ^^ Jeff Koons ^^ Joan Miró @@ Which artist created mobiles, sculptures that move with the air? @@ =
+3 @@ Qual artista brasileira criou os "Bichos", esculturas articuladas? @@ Lygia Clark ^^ Tarsila do Amaral ^^ Tomie Ohtake ^^ Beatriz Milhazes @@ Which Brazilian artist created the "Bichos", hinged sculptures? @@ =
+2 @@ Quem pintou "O Carnaval do Arlequim"? @@ Joan Miró ^^ Pablo Picasso ^^ Salvador Dalí ^^ Juan Gris @@ Who painted "Harlequin's Carnival"? @@ =
+1 @@ O que é um autorretrato? @@ Um retrato que o artista faz de si mesmo ^^ O retrato de um rei ^^ Uma pintura de paisagem ^^ Uma pintura de objetos @@ What is a self-portrait? @@ A portrait the artist makes of themself ^^ A portrait of a king ^^ A landscape painting ^^ A painting of objects
+2 @@ Uma pintura de objetos inanimados, como frutas e vasos, é chamada de... @@ Natureza-morta ^^ Paisagem ^^ Retrato ^^ Marinha @@ A painting of inanimate objects, like fruit and vases, is called a... @@ Still life ^^ Landscape ^^ Portrait ^^ Seascape
+3 @@ Qual pintor é famoso pelas "bandeirinhas" de festa junina? @@ Alfredo Volpi ^^ Di Cavalcanti ^^ Candido Portinari ^^ Iberê Camargo @@ Which painter is famous for his "little flags" of June festivals? @@ =
+3 @@ Quem pintou "A Mulher de Cabelos Verdes"? @@ Anita Malfatti ^^ Tarsila do Amaral ^^ Di Cavalcanti ^^ Lasar Segall @@ Who painted "The Woman with Green Hair"? @@ =
+
+# base:music
+1 @@ Quantas cordas tem um violão comum? @@ 6 ^^ 4 ^^ 5 ^^ 7 @@ How many strings does a standard acoustic guitar have? @@ =
+1 @@ Quantas teclas tem um piano padrão? @@ 88 ^^ 76 ^^ 61 ^^ 100 @@ How many keys does a standard piano have? @@ =
+2 @@ Quem compôs a ópera "A Flauta Mágica"? @@ Mozart ^^ Beethoven ^^ Haydn ^^ Schubert @@ Who composed the opera "The Magic Flute"? @@ =
+2 @@ Qual compositor continuou compondo mesmo depois de ficar surdo? @@ Beethoven ^^ Mozart ^^ Bach ^^ Vivaldi @@ Which composer kept composing even after going deaf? @@ =
+2 @@ Quem compôs "As Quatro Estações"? @@ Antonio Vivaldi ^^ Johann Sebastian Bach ^^ Mozart ^^ Handel @@ Who composed "The Four Seasons"? @@ =
+2 @@ Quem compôs "O Lago dos Cisnes"? @@ Tchaikovsky ^^ Stravinsky ^^ Rachmaninoff ^^ Prokofiev @@ Who composed "Swan Lake"? @@ =
+2 @@ Qual compositor brasileiro criou as "Bachianas Brasileiras"? @@ Heitor Villa-Lobos ^^ Carlos Gomes ^^ Tom Jobim ^^ Chiquinha Gonzaga @@ Which Brazilian composer created the "Bachianas Brasileiras"? @@ =
+2 @@ Qual ópera de Carlos Gomes fez sucesso no Teatro alla Scala em 1870? @@ O Guarani ^^ Aida ^^ Carmen ^^ La Traviata @@ Which Carlos Gomes opera was a hit at La Scala in 1870? @@ Il Guarany ^^ Aida ^^ Carmen ^^ La Traviata
+2 @@ Qual gênero nasceu no Rio de Janeiro no fim dos anos 1950 com João Gilberto e Tom Jobim? @@ Bossa nova ^^ Samba-enredo ^^ Forró ^^ Axé @@ Which genre was born in Rio de Janeiro in the late 1950s with João Gilberto and Tom Jobim? @@ =
+2 @@ Quem compôs "Garota de Ipanema" com Vinicius de Moraes? @@ Tom Jobim ^^ Chico Buarque ^^ Caetano Veloso ^^ Gilberto Gil @@ Who composed "The Girl from Ipanema" with Vinicius de Moraes? @@ =
+2 @@ Qual movimento musical dos anos 1960 teve Caetano Veloso e Gilberto Gil? @@ Tropicália ^^ Jovem Guarda ^^ Bossa nova ^^ Clube da Esquina @@ Which 1960s music movement included Caetano Veloso and Gilberto Gil? @@ =
+2 @@ Quem é conhecido como o "Rei do Baião"? @@ Luiz Gonzaga ^^ Dominguinhos ^^ Jackson do Pandeiro ^^ Gonzaguinha @@ Who is known as the "King of Baião"? @@ =
+2 @@ Qual cantor liderou a Jovem Guarda e é chamado de "Rei"? @@ Roberto Carlos ^^ Erasmo Carlos ^^ Tim Maia ^^ Wilson Simonal @@ Which singer led the Jovem Guarda and is called "the King"? @@ =
+2 @@ Qual banda britânica teve John Lennon e Paul McCartney? @@ The Beatles ^^ The Rolling Stones ^^ Queen ^^ The Who @@ Which British band featured John Lennon and Paul McCartney? @@ =
+2 @@ Quem era o vocalista do Queen? @@ Freddie Mercury ^^ Mick Jagger ^^ Robert Plant ^^ Bono @@ Who was Queen's lead singer? @@ =
+2 @@ Qual artista é chamado de "Rei do Pop"? @@ Michael Jackson ^^ Elvis Presley ^^ Prince ^^ Madonna @@ Which artist is called the "King of Pop"? @@ =
+2 @@ Qual artista é chamado de "Rei do Rock"? @@ Elvis Presley ^^ Chuck Berry ^^ Little Richard ^^ Michael Jackson @@ Which artist is called the "King of Rock and Roll"? @@ =
+1 @@ Qual instrumento tem teclas pretas e brancas? @@ Piano ^^ Violino ^^ Flauta ^^ Bateria @@ Which instrument has black and white keys? @@ Piano ^^ Violin ^^ Flute ^^ Drums
+1 @@ Qual destes é um instrumento de sopro? @@ Flauta ^^ Violino ^^ Tambor ^^ Harpa @@ Which of these is a wind instrument? @@ Flute ^^ Violin ^^ Drum ^^ Harp
+2 @@ Qual destes instrumentos de corda é tocado com arco? @@ Violoncelo ^^ Trompete ^^ Xilofone ^^ Clarinete @@ Which of these string instruments is played with a bow? @@ Cello ^^ Trumpet ^^ Xylophone ^^ Clarinet
+2 @@ Qual tambor grave marca o ritmo nas baterias de samba? @@ Surdo ^^ Violino ^^ Gaita de foles ^^ Oboé @@ Which deep drum keeps the beat in samba percussion groups? @@ Surdo ^^ Violin ^^ Bagpipes ^^ Oboe
+2 @@ Qual é o maior instrumento da família das cordas na orquestra? @@ Contrabaixo ^^ Viola ^^ Violino ^^ Violoncelo @@ What is the largest instrument of the string family in an orchestra? @@ Double bass ^^ Viola ^^ Violin ^^ Cello
+2 @@ Na clave de sol, qual nota fica na segunda linha da pauta? @@ Sol ^^ Mi ^^ Dó ^^ Lá @@ In the treble clef, which note sits on the second line of the staff? @@ G ^^ E ^^ C ^^ A
+2 @@ Em compasso 4/4, quantos tempos vale uma semibreve? @@ 4 ^^ 2 ^^ 1 ^^ 8 @@ In 4/4 time, how many beats is a whole note worth? @@ =
+2 @@ Em compasso 4/4, quantos tempos vale uma semínima? @@ 1 ^^ 2 ^^ 4 ^^ ½ @@ In 4/4 time, how many beats is a quarter note worth? @@ =
+2 @@ Qual símbolo da partitura indica silêncio? @@ Pausa ^^ Clave ^^ Fermata ^^ Ligadura @@ Which symbol in sheet music indicates silence? @@ Rest ^^ Clef ^^ Fermata ^^ Tie
+2 @@ Em música, "forte" (f) indica que se deve tocar... @@ Com intensidade alta ^^ Rápido ^^ Devagar ^^ Em silêncio @@ In music, "forte" (f) means to play... @@ Loudly ^^ Fast ^^ Slowly ^^ Silently
+2 @@ O termo "allegro" indica um andamento... @@ Rápido e alegre ^^ Muito lento ^^ Moderado ^^ Sem ritmo @@ The term "allegro" indicates a tempo that is... @@ Fast and lively ^^ Very slow ^^ Moderate ^^ Without rhythm
+2 @@ Um grupo de três músicos é chamado de... @@ Trio ^^ Quarteto ^^ Dueto ^^ Quinteto @@ A group of three musicians is called a... @@ Trio ^^ Quartet ^^ Duet ^^ Quintet
+2 @@ Quantas notas tem a escala cromática, sem repetir a oitava? @@ 12 ^^ 7 ^^ 8 ^^ 5 @@ How many notes are in the chromatic scale, without repeating the octave? @@ =
+3 @@ Quem compôs a "Tocata e Fuga em Ré menor"? @@ Johann Sebastian Bach ^^ Mozart ^^ Chopin ^^ Liszt @@ Who composed the "Toccata and Fugue in D minor"? @@ =
+2 @@ Qual compositor polonês é famoso por noturnos e estudos para piano? @@ Frédéric Chopin ^^ Franz Liszt ^^ Robert Schumann ^^ Claude Debussy @@ Which Polish composer is famous for piano nocturnes and études? @@ =
+3 @@ Quem compôs "Clair de Lune"? @@ Claude Debussy ^^ Maurice Ravel ^^ Erik Satie ^^ Frédéric Chopin @@ Who composed "Clair de Lune"? @@ =
+3 @@ Quem compôs o "Bolero"? @@ Maurice Ravel ^^ Claude Debussy ^^ Georges Bizet ^^ Igor Stravinsky @@ Who composed "Boléro"? @@ =
+2 @@ Qual ópera de Bizet tem a ária "Habanera"? @@ Carmen ^^ Aida ^^ Tosca ^^ Rigoletto @@ Which Bizet opera has the aria "Habanera"? @@ =
+2 @@ Quem compôs a ópera "Aida"? @@ Giuseppe Verdi ^^ Giacomo Puccini ^^ Gioachino Rossini ^^ Richard Wagner @@ Who composed the opera "Aida"? @@ =
+3 @@ Quem compôs "Ó Abre Alas", a primeira marchinha de carnaval? @@ Chiquinha Gonzaga ^^ Dolores Duran ^^ Elis Regina ^^ Dona Ivone Lara @@ Who composed "Ó Abre Alas", the first carnival marchinha? @@ =
+2 @@ Qual cantora ficou eternizada com "Como Nossos Pais"? @@ Elis Regina ^^ Gal Costa ^^ Maria Bethânia ^^ Rita Lee @@ Which singer is forever linked to "Como Nossos Pais"? @@ =
+2 @@ Qual cantora é chamada de "Rainha do Rock brasileiro"? @@ Rita Lee ^^ Pitty ^^ Cássia Eller ^^ Marina Lima @@ Which singer is called the "Queen of Brazilian Rock"? @@ =
+2 @@ Bob Marley é o maior ícone de qual gênero jamaicano? @@ Reggae ^^ Calipso ^^ Salsa ^^ Merengue @@ Bob Marley is the greatest icon of which Jamaican genre? @@ Reggae ^^ Calypso ^^ Salsa ^^ Merengue
+2 @@ Qual gênero nasceu em Nova Orleans, com raízes afro-americanas e improvisação? @@ Jazz ^^ Country ^^ Grunge ^^ Disco @@ Which genre was born in New Orleans, with African American roots and improvisation? @@ =
+2 @@ O tango é um gênero musical típico de qual país? @@ Argentina ^^ Espanha ^^ México ^^ Cuba @@ Tango is a musical genre typical of which country? @@ Argentina ^^ Spain ^^ Mexico ^^ Cuba
+2 @@ O fado é um gênero musical típico de qual país? @@ Portugal ^^ Espanha ^^ Brasil ^^ Itália @@ Fado is a musical genre typical of which country? @@ Portugal ^^ Spain ^^ Brazil ^^ Italy
+2 @@ Quantos músicos formam um quarteto de cordas? @@ 4 ^^ 3 ^^ 5 ^^ 6 @@ How many musicians make up a string quartet? @@ =
+2 @@ Como se chama quem rege uma orquestra? @@ Maestro ^^ Spalla ^^ Solista ^^ Arranjador @@ What is the person who leads an orchestra called? @@ Conductor ^^ Concertmaster ^^ Soloist ^^ Arranger
+2 @@ Trompete, trombone e tuba pertencem a qual família? @@ Metais ^^ Madeiras ^^ Cordas ^^ Percussão @@ Trumpet, trombone and tuba belong to which family? @@ Brass ^^ Woodwinds ^^ Strings ^^ Percussion
+3 @@ Qual instrumento de orquestra tem 47 cordas e pedais? @@ Harpa ^^ Violão ^^ Bandolim ^^ Cavaquinho @@ Which orchestral instrument has 47 strings and pedals? @@ Harp ^^ Guitar ^^ Mandolin ^^ Cavaquinho
+
+# base:literature
+1 @@ Quem escreveu "Romeu e Julieta"? @@ William Shakespeare ^^ Charles Dickens ^^ Jane Austen ^^ Oscar Wilde @@ Who wrote "Romeo and Juliet"? @@ =
+1 @@ Quem escreveu "O Pequeno Príncipe"? @@ Antoine de Saint-Exupéry ^^ Victor Hugo ^^ Júlio Verne ^^ Albert Camus @@ Who wrote "The Little Prince"? @@ Antoine de Saint-Exupéry ^^ Victor Hugo ^^ Jules Verne ^^ Albert Camus
+2 @@ Quem escreveu "Os Lusíadas"? @@ Luís de Camões ^^ Fernando Pessoa ^^ Eça de Queirós ^^ José Saramago @@ Who wrote "The Lusiads"? @@ =
+2 @@ Quem escreveu "O Cortiço"? @@ Aluísio Azevedo ^^ Machado de Assis ^^ José de Alencar ^^ Lima Barreto @@ Who wrote "O Cortiço" ("The Slum")? @@ =
+2 @@ Quem escreveu "Iracema"? @@ José de Alencar ^^ Gonçalves Dias ^^ Machado de Assis ^^ Graciliano Ramos @@ Who wrote "Iracema"? @@ =
+2 @@ Quem escreveu "Vidas Secas"? @@ Graciliano Ramos ^^ Rachel de Queiroz ^^ Jorge Amado ^^ José Lins do Rego @@ Who wrote "Vidas Secas" ("Barren Lives")? @@ =
+2 @@ Quem escreveu "Capitães da Areia"? @@ Jorge Amado ^^ Erico Verissimo ^^ Graciliano Ramos ^^ Monteiro Lobato @@ Who wrote "Capitães da Areia" ("Captains of the Sands")? @@ =
+2 @@ Quem escreveu "A Hora da Estrela"? @@ Clarice Lispector ^^ Cecília Meireles ^^ Rachel de Queiroz ^^ Lygia Fagundes Telles @@ Who wrote "A Hora da Estrela" ("The Hour of the Star")? @@ =
+2 @@ Quem escreveu "Memórias Póstumas de Brás Cubas"? @@ Machado de Assis ^^ José de Alencar ^^ Lima Barreto ^^ Raul Pompeia @@ Who wrote "The Posthumous Memoirs of Brás Cubas"? @@ =
+2 @@ Qual personagem narra "Dom Casmurro"? @@ Bentinho ^^ Capitu ^^ Escobar ^^ Brás Cubas @@ Which character narrates "Dom Casmurro"? @@ =
+2 @@ Quem criou o "Sítio do Picapau Amarelo"? @@ Monteiro Lobato ^^ Ziraldo ^^ Ruth Rocha ^^ Ana Maria Machado @@ Who created the "Sítio do Picapau Amarelo" stories? @@ =
+2 @@ Quem escreveu "Macunaíma"? @@ Mário de Andrade ^^ Oswald de Andrade ^^ Manuel Bandeira ^^ Raul Bopp @@ Who wrote "Macunaíma"? @@ =
+2 @@ Quem escreveu "Morte e Vida Severina"? @@ João Cabral de Melo Neto ^^ Carlos Drummond de Andrade ^^ Ferreira Gullar ^^ Vinicius de Moraes @@ Who wrote "Morte e Vida Severina"? @@ =
+2 @@ Quem escreveu o poema "No meio do caminho", que "tinha uma pedra"? @@ Carlos Drummond de Andrade ^^ Manuel Bandeira ^^ Mario Quintana ^^ Cecília Meireles @@ Who wrote the poem "No meio do caminho", where "there was a stone"? @@ =
+2 @@ Quem escreveu a "Canção do Exílio" ("Minha terra tem palmeiras")? @@ Gonçalves Dias ^^ Castro Alves ^^ Olavo Bilac ^^ Casimiro de Abreu @@ Who wrote the "Song of Exile" ("My land has palm trees")? @@ =
+2 @@ Quem escreveu "Os Sertões", sobre a Guerra de Canudos? @@ Euclides da Cunha ^^ Graciliano Ramos ^^ Lima Barreto ^^ Guimarães Rosa @@ Who wrote "Os Sertões" ("Rebellion in the Backlands"), about the War of Canudos? @@ =
+3 @@ Qual poeta português usava heterônimos como Alberto Caeiro e Álvaro de Campos? @@ Fernando Pessoa ^^ Luís de Camões ^^ Florbela Espanca ^^ Eça de Queirós @@ Which Portuguese poet wrote under heteronyms such as Alberto Caeiro and Álvaro de Campos? @@ =
+2 @@ Qual escritor português ganhou o Nobel de Literatura em 1998? @@ José Saramago ^^ Fernando Pessoa ^^ Eça de Queirós ^^ Miguel Torga @@ Which Portuguese writer won the Nobel Prize in Literature in 1998? @@ =
+2 @@ Quem escreveu "Cem Anos de Solidão"? @@ Gabriel García Márquez ^^ Mario Vargas Llosa ^^ Jorge Luis Borges ^^ Julio Cortázar @@ Who wrote "One Hundred Years of Solitude"? @@ =
+2 @@ Quem escreveu "1984"? @@ George Orwell ^^ Aldous Huxley ^^ Ray Bradbury ^^ H. G. Wells @@ Who wrote "1984"? @@ =
+2 @@ Quem escreveu "Admirável Mundo Novo"? @@ Aldous Huxley ^^ George Orwell ^^ Ray Bradbury ^^ Isaac Asimov @@ Who wrote "Brave New World"? @@ =
+2 @@ Quem escreveu "Orgulho e Preconceito"? @@ Jane Austen ^^ Charlotte Brontë ^^ Emily Brontë ^^ Virginia Woolf @@ Who wrote "Pride and Prejudice"? @@ =
+2 @@ Quem escreveu "Os Miseráveis"? @@ Victor Hugo ^^ Alexandre Dumas ^^ Émile Zola ^^ Gustave Flaubert @@ Who wrote "Les Misérables"? @@ =
+2 @@ Quem escreveu "Os Três Mosqueteiros"? @@ Alexandre Dumas ^^ Victor Hugo ^^ Júlio Verne ^^ Honoré de Balzac @@ Who wrote "The Three Musketeers"? @@ Alexandre Dumas ^^ Victor Hugo ^^ Jules Verne ^^ Honoré de Balzac
+2 @@ Quem escreveu "Vinte Mil Léguas Submarinas"? @@ Júlio Verne ^^ H. G. Wells ^^ Arthur Conan Doyle ^^ Robert Louis Stevenson @@ Who wrote "Twenty Thousand Leagues Under the Seas"? @@ Jules Verne ^^ H. G. Wells ^^ Arthur Conan Doyle ^^ Robert Louis Stevenson
+2 @@ Quem criou o detetive Sherlock Holmes? @@ Arthur Conan Doyle ^^ Agatha Christie ^^ Edgar Allan Poe ^^ Raymond Chandler @@ Who created the detective Sherlock Holmes? @@ =
+2 @@ Quem criou o detetive Hercule Poirot? @@ Agatha Christie ^^ Arthur Conan Doyle ^^ Georges Simenon ^^ Dorothy L. Sayers @@ Who created the detective Hercule Poirot? @@ =
+2 @@ Quem escreveu "Crime e Castigo"? @@ Fiódor Dostoiévski ^^ Liev Tolstói ^^ Anton Tchekhov ^^ Nikolai Gógol @@ Who wrote "Crime and Punishment"? @@ Fyodor Dostoevsky ^^ Leo Tolstoy ^^ Anton Chekhov ^^ Nikolai Gogol
+2 @@ Quem escreveu "Guerra e Paz"? @@ Liev Tolstói ^^ Fiódor Dostoiévski ^^ Ivan Turguêniev ^^ Aleksandr Púchkin @@ Who wrote "War and Peace"? @@ Leo Tolstoy ^^ Fyodor Dostoevsky ^^ Ivan Turgenev ^^ Alexander Pushkin
+2 @@ Quem escreveu "A Metamorfose"? @@ Franz Kafka ^^ Thomas Mann ^^ Hermann Hesse ^^ Albert Camus @@ Who wrote "The Metamorphosis"? @@ =
+2 @@ Quem escreveu "O Senhor dos Anéis"? @@ J. R. R. Tolkien ^^ C. S. Lewis ^^ George R. R. Martin ^^ J. K. Rowling @@ Who wrote "The Lord of the Rings"? @@ =
+2 @@ Quem escreveu a série "Harry Potter"? @@ J. K. Rowling ^^ J. R. R. Tolkien ^^ Rick Riordan ^^ Suzanne Collins @@ Who wrote the "Harry Potter" series? @@ =
+2 @@ Quem escreveu "A Divina Comédia"? @@ Dante Alighieri ^^ Petrarca ^^ Boccaccio ^^ Virgílio @@ Who wrote "The Divine Comedy"? @@ Dante Alighieri ^^ Petrarch ^^ Boccaccio ^^ Virgil
+2 @@ Quem escreveu "Hamlet"? @@ William Shakespeare ^^ Christopher Marlowe ^^ Ben Jonson ^^ Molière @@ Who wrote "Hamlet"? @@ =
+2 @@ Quem escreveu "Moby Dick"? @@ Herman Melville ^^ Mark Twain ^^ Nathaniel Hawthorne ^^ Jack London @@ Who wrote "Moby-Dick"? @@ =
+2 @@ Quem escreveu "As Aventuras de Tom Sawyer"? @@ Mark Twain ^^ Jack London ^^ Charles Dickens ^^ Herman Melville @@ Who wrote "The Adventures of Tom Sawyer"? @@ =
+2 @@ Quem escreveu "Oliver Twist"? @@ Charles Dickens ^^ Mark Twain ^^ Oscar Wilde ^^ Thomas Hardy @@ Who wrote "Oliver Twist"? @@ =
+2 @@ Quem escreveu "O Retrato de Dorian Gray"? @@ Oscar Wilde ^^ Bram Stoker ^^ Mary Shelley ^^ Lewis Carroll @@ Who wrote "The Picture of Dorian Gray"? @@ =
+2 @@ Quem escreveu "Frankenstein"? @@ Mary Shelley ^^ Bram Stoker ^^ Edgar Allan Poe ^^ H. P. Lovecraft @@ Who wrote "Frankenstein"? @@ =
+2 @@ Quem escreveu "Drácula"? @@ Bram Stoker ^^ Mary Shelley ^^ Oscar Wilde ^^ Edgar Allan Poe @@ Who wrote "Dracula"? @@ =
+2 @@ Quem escreveu "Alice no País das Maravilhas"? @@ Lewis Carroll ^^ J. M. Barrie ^^ L. Frank Baum ^^ Roald Dahl @@ Who wrote "Alice's Adventures in Wonderland"? @@ =
+3 @@ Quem escreveu "O Auto da Compadecida"? @@ Ariano Suassuna ^^ Dias Gomes ^^ Nelson Rodrigues ^^ Jorge Amado @@ Who wrote "O Auto da Compadecida" ("A Dog's Will")? @@ =
+3 @@ Quem escreveu "O Tempo e o Vento"? @@ Erico Verissimo ^^ Jorge Amado ^^ José Lins do Rego ^^ Rachel de Queiroz @@ Who wrote "O Tempo e o Vento" ("Time and the Wind")? @@ =
+2 @@ Quem escreveu "O Quinze"? @@ Rachel de Queiroz ^^ Graciliano Ramos ^^ Clarice Lispector ^^ Cora Coralina @@ Who wrote "O Quinze" ("The Year Fifteen")? @@ =
+3 @@ Quem escreveu "Triste Fim de Policarpo Quaresma"? @@ Lima Barreto ^^ Machado de Assis ^^ Aluísio Azevedo ^^ Euclides da Cunha @@ Who wrote "The Sad End of Policarpo Quaresma"? @@ =
+2 @@ Quem escreveu "Quarto de Despejo"? @@ Carolina Maria de Jesus ^^ Conceição Evaristo ^^ Clarice Lispector ^^ Cecília Meireles @@ Who wrote "Quarto de Despejo" ("Child of the Dark")? @@ =
+3 @@ "Memórias Póstumas de Brás Cubas" inaugurou qual movimento literário no Brasil? @@ Realismo ^^ Romantismo ^^ Modernismo ^^ Arcadismo @@ "The Posthumous Memoirs of Brás Cubas" began which literary movement in Brazil? @@ Realism ^^ Romanticism ^^ Modernism ^^ Arcadianism
+
+# base:architecture
+3 @@ Em qual cidade fica o Taj Mahal? @@ Agra ^^ Nova Délhi ^^ Mumbai ^^ Jaipur @@ In which city is the Taj Mahal? @@ Agra ^^ New Delhi ^^ Mumbai ^^ Jaipur
+1 @@ Em qual cidade fica o Coliseu? @@ Roma ^^ Atenas ^^ Istambul ^^ Paris @@ In which city is the Colosseum? @@ Rome ^^ Athens ^^ Istanbul ^^ Paris
+2 @@ Em qual cidade fica a basílica da Sagrada Família? @@ Barcelona ^^ Madri ^^ Sevilha ^^ Valência @@ In which city is the Sagrada Família basilica? @@ Barcelona ^^ Madrid ^^ Seville ^^ Valencia
+2 @@ Quem projetou a Sagrada Família? @@ Antoni Gaudí ^^ Le Corbusier ^^ Frank Gehry ^^ Santiago Calatrava @@ Who designed the Sagrada Família? @@ =
+2 @@ A famosa casa de ópera com "velas" brancas fica em qual país? @@ Austrália ^^ Nova Zelândia ^^ Canadá ^^ Reino Unido @@ The famous opera house with white "sails" is in which country? @@ Australia ^^ New Zealand ^^ Canada ^^ United Kingdom
+2 @@ O Cristo Redentor fica sobre qual morro? @@ Corcovado ^^ Pão de Açúcar ^^ Dois Irmãos ^^ Morro da Urca @@ Christ the Redeemer stands on which hill? @@ Corcovado ^^ Sugarloaf ^^ Dois Irmãos ^^ Morro da Urca
+2 @@ Qual estilo é marcado por arcos ogivais e grandes vitrais? @@ Gótico ^^ Românico ^^ Barroco ^^ Neoclássico @@ Which style is marked by pointed arches and large stained glass windows? @@ Gothic ^^ Romanesque ^^ Baroque ^^ Neoclassical
+2 @@ Qual estilo é marcado por paredes grossas e arcos redondos? @@ Românico ^^ Gótico ^^ Moderno ^^ Art déco @@ Which style is marked by thick walls and round arches? @@ Romanesque ^^ Gothic ^^ Modern ^^ Art Deco
+2 @@ As igrejas de Ouro Preto, com muita talha dourada, são de qual estilo? @@ Barroco ^^ Gótico ^^ Modernista ^^ Bizantino @@ The churches of Ouro Preto, full of gilded carving, are in which style? @@ Baroque ^^ Gothic ^^ Modernist ^^ Byzantine
+2 @@ Qual era o nome do artista conhecido como Aleijadinho? @@ Antônio Francisco Lisboa ^^ Mestre Valentim ^^ Manuel da Costa Ataíde ^^ Victor Brecheret @@ What was the real name of the artist known as Aleijadinho? @@ =
+3 @@ Quem fez o Plano Piloto, o projeto urbanístico de Brasília? @@ Lúcio Costa ^^ Oscar Niemeyer ^^ Burle Marx ^^ Affonso Reidy @@ Who created the Pilot Plan, the urban design of Brasília? @@ =
+2 @@ Qual paisagista projetou o calçadão de Copacabana? @@ Roberto Burle Marx ^^ Lúcio Costa ^^ Oscar Niemeyer ^^ Paulo Mendes da Rocha @@ Which landscape architect designed the Copacabana promenade? @@ =
+3 @@ Qual arquiteta projetou o MASP? @@ Lina Bo Bardi ^^ Zaha Hadid ^^ Tomie Ohtake ^^ Ruth Verde Zein @@ Which architect designed MASP? @@ =
+2 @@ Qual arquiteto formulou os "cinco pontos da nova arquitetura"? @@ Le Corbusier ^^ Mies van der Rohe ^^ Walter Gropius ^^ Alvar Aalto @@ Which architect formulated the "five points of a new architecture"? @@ =
+2 @@ Qual escola alemã de arte, design e arquitetura foi fundada por Walter Gropius? @@ Bauhaus ^^ Escola de Chicago ^^ Art nouveau ^^ De Stijl @@ Which German school of art, design and architecture was founded by Walter Gropius? @@ Bauhaus ^^ Chicago School ^^ Art Nouveau ^^ De Stijl
+3 @@ A frase "menos é mais" é associada a qual arquiteto? @@ Mies van der Rohe ^^ Frank Lloyd Wright ^^ Le Corbusier ^^ Antoni Gaudí @@ The phrase "less is more" is associated with which architect? @@ =
+2 @@ Quem projetou a casa "Fallingwater", construída sobre uma cachoeira? @@ Frank Lloyd Wright ^^ Le Corbusier ^^ Oscar Niemeyer ^^ Renzo Piano @@ Who designed "Fallingwater", the house built over a waterfall? @@ =
+2 @@ Quem projetou o Museu Guggenheim de Bilbao? @@ Frank Gehry ^^ Zaha Hadid ^^ Norman Foster ^^ Rem Koolhaas @@ Who designed the Guggenheim Museum Bilbao? @@ =
+2 @@ Qual era o edifício mais alto do mundo em 2024? @@ Burj Khalifa ^^ Shanghai Tower ^^ Empire State Building ^^ Torre Eiffel @@ What was the tallest building in the world in 2024? @@ Burj Khalifa ^^ Shanghai Tower ^^ Empire State Building ^^ Eiffel Tower
+2 @@ Em qual cidade fica o Burj Khalifa? @@ Dubai ^^ Abu Dhabi ^^ Doha ^^ Riad @@ In which city is the Burj Khalifa? @@ Dubai ^^ Abu Dhabi ^^ Doha ^^ Riyadh
+2 @@ Em qual cidade fica o Empire State Building? @@ Nova York ^^ Chicago ^^ Los Angeles ^^ Boston @@ In which city is the Empire State Building? @@ New York ^^ Chicago ^^ Los Angeles ^^ Boston
+1 @@ Em qual país fica a torre inclinada de Pisa? @@ Itália ^^ Espanha ^^ França ^^ Grécia @@ In which country is the Leaning Tower of Pisa? @@ Italy ^^ Spain ^^ France ^^ Greece
+2 @@ Em qual cidade fica a Hagia Sophia (Santa Sofia)? @@ Istambul ^^ Atenas ^^ Roma ^^ Cairo @@ In which city is Hagia Sophia? @@ Istanbul ^^ Athens ^^ Rome ^^ Cairo
+2 @@ Em qual edifício de Londres fica o sino Big Ben? @@ Palácio de Westminster ^^ Torre de Londres ^^ Palácio de Buckingham ^^ Catedral de São Paulo @@ In which London building is the Big Ben bell? @@ Palace of Westminster ^^ Tower of London ^^ Buckingham Palace ^^ St Paul's Cathedral
+2 @@ Qual ponte vermelha e suspensa é símbolo de São Francisco? @@ Golden Gate ^^ Brooklyn ^^ Tower Bridge ^^ Rialto @@ Which red suspension bridge is a symbol of San Francisco? @@ Golden Gate Bridge ^^ Brooklyn Bridge ^^ Tower Bridge ^^ Rialto Bridge
+2 @@ Em qual cidade fica o Partenon? @@ Atenas ^^ Roma ^^ Esparta ^^ Istambul @@ In which city is the Parthenon? @@ Athens ^^ Rome ^^ Sparta ^^ Istanbul
+2 @@ Qual coluna grega tem o capitel com volutas em espiral? @@ Jônica ^^ Dórica ^^ Toscana ^^ Salomônica @@ Which Greek column has a capital with spiral scrolls? @@ Ionic ^^ Doric ^^ Tuscan ^^ Solomonic
+3 @@ Qual ordem grega é a mais ornamentada, com folhas de acanto? @@ Coríntia ^^ Dórica ^^ Jônica ^^ Toscana @@ Which Greek order is the most ornate, with acanthus leaves? @@ Corinthian ^^ Doric ^^ Ionic ^^ Tuscan
+2 @@ Qual material os romanos popularizaram, permitindo cúpulas como a do Panteão? @@ Concreto ^^ Aço ^^ Vidro ^^ Bambu @@ Which material did the Romans popularize, allowing domes like the Pantheon's? @@ Concrete ^^ Steel ^^ Glass ^^ Bamboo
+2 @@ Quem projetou a cúpula da Catedral de Florença? @@ Filippo Brunelleschi ^^ Michelangelo ^^ Donato Bramante ^^ Leon Battista Alberti @@ Who designed the dome of Florence Cathedral? @@ =
+2 @@ Quem projetou a cúpula da Basílica de São Pedro, no Vaticano? @@ Michelangelo ^^ Brunelleschi ^^ Bernini ^^ Rafael @@ Who designed the dome of St. Peter's Basilica in the Vatican? @@ Michelangelo ^^ Brunelleschi ^^ Bernini ^^ Raphael
+2 @@ O Edifício Chrysler, com formas geométricas, é exemplo de qual estilo? @@ Art déco ^^ Barroco ^^ Gótico ^^ Rococó @@ The Chrysler Building, with geometric forms, is an example of which style? @@ Art Deco ^^ Baroque ^^ Gothic ^^ Rococo
+2 @@ Qual estilo do fim do século XIX usa formas orgânicas inspiradas na natureza? @@ Art nouveau ^^ Brutalismo ^^ Minimalismo ^^ Neoclássico @@ Which late-19th-century style uses organic forms inspired by nature? @@ Art Nouveau ^^ Brutalism ^^ Minimalism ^^ Neoclassical
+2 @@ Qual estilo usa concreto aparente e formas pesadas? @@ Brutalismo ^^ Rococó ^^ Gótico ^^ Art nouveau @@ Which style uses exposed concrete and heavy forms? @@ Brutalism ^^ Rococo ^^ Gothic ^^ Art Nouveau
+2 @@ Qual mausoléu indiano foi construído pelo imperador Shah Jahan para sua esposa? @@ Taj Mahal ^^ Forte Vermelho ^^ Qutub Minar ^^ Templo de Lótus @@ Which Indian mausoleum did Emperor Shah Jahan build for his wife? @@ Taj Mahal ^^ Red Fort ^^ Qutub Minar ^^ Lotus Temple
+2 @@ Em qual país fica Machu Picchu? @@ Peru ^^ Bolívia ^^ Chile ^^ Equador @@ In which country is Machu Picchu? @@ Peru ^^ Bolivia ^^ Chile ^^ Ecuador
+2 @@ Qual cidade da Jordânia foi esculpida na rocha rosada? @@ Petra ^^ Palmira ^^ Jerash ^^ Babilônia @@ Which city in Jordan was carved into pink rock? @@ Petra ^^ Palmyra ^^ Jerash ^^ Babylon
+2 @@ Em qual país fica Angkor Wat? @@ Camboja ^^ Tailândia ^^ Vietnã ^^ Laos @@ In which country is Angkor Wat? @@ Cambodia ^^ Thailand ^^ Vietnam ^^ Laos
+2 @@ Em qual cidade fica a Cidade Proibida? @@ Pequim ^^ Xangai ^^ Tóquio ^^ Hong Kong @@ In which city is the Forbidden City? @@ Beijing ^^ Shanghai ^^ Tokyo ^^ Hong Kong
+2 @@ Qual é o famoso palácio-fortaleza mouro de Granada? @@ Alhambra ^^ Alcázar de Sevilha ^^ Escorial ^^ Mesquita de Córdoba @@ What is the famous Moorish palace-fortress of Granada? @@ Alhambra ^^ Alcázar of Seville ^^ El Escorial ^^ Mosque of Córdoba
+2 @@ Qual palácio perto de Paris foi a residência de Luís XIV? @@ Versalhes ^^ Louvre ^^ Fontainebleau ^^ Chambord @@ Which palace near Paris was the residence of Louis XIV? @@ Versailles ^^ Louvre ^^ Fontainebleau ^^ Chambord
+2 @@ Quem projetou a Catedral de Brasília, com suas colunas curvas? @@ Oscar Niemeyer ^^ Lúcio Costa ^^ Lina Bo Bardi ^^ Paulo Mendes da Rocha @@ Who designed Brasília Cathedral, with its curved columns? @@ =
+2 @@ O conjunto da Pampulha, com a Igreja de São Francisco de Assis, fica em qual cidade? @@ Belo Horizonte ^^ Brasília ^^ São Paulo ^^ Ouro Preto @@ The Pampulha complex, with the Church of Saint Francis of Assisi, is in which city? @@ =
+3 @@ Como se chama o braço transversal de uma igreja com planta em cruz? @@ Transepto ^^ Nave ^^ Abside ^^ Nártex @@ What is the cross arm of a cross-shaped church called? @@ Transept ^^ Nave ^^ Apse ^^ Narthex
+2 @@ Os arranha-céus surgiram no fim do século XIX graças às estruturas de... @@ Aço ^^ Madeira ^^ Adobe ^^ Pedra @@ Skyscrapers appeared in the late 19th century thanks to frames made of... @@ Steel ^^ Wood ^^ Adobe ^^ Stone
+2 @@ Qual arquiteta foi a primeira mulher a ganhar o Prêmio Pritzker? @@ Zaha Hadid ^^ Lina Bo Bardi ^^ Kazuyo Sejima ^^ Denise Scott Brown @@ Which architect was the first woman to win the Pritzker Prize? @@ =
+3 @@ Qual arquiteto brasileiro ganhou o Prêmio Pritzker em 2006? @@ Paulo Mendes da Rocha ^^ Oscar Niemeyer ^^ Lúcio Costa ^^ Ruy Ohtake @@ Which Brazilian architect won the Pritzker Prize in 2006? @@ =

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b5dej8q1060fd"
+path="res://.godot/imported/sfx_sound_neutral5.wav-3cf5f8ce1d47adce11a591a3f1a4f78c.sample"
+
+[deps]
+
+source_file="res://content/base/audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Neutral Sounds/sfx_sound_neutral5.wav"
+dest_files=["res://.godot/imported/sfx_sound_neutral5.wav-3cf5f8ce1d47adce11a591a3f1a4f78c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

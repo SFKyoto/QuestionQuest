@@ -1,0 +1,146 @@
+# base:sql
+1 @@ Qual comando SQL consulta dados de uma tabela? @@ SELECT ^^ GET ^^ FETCH ^^ READ @@ Which SQL command queries data from a table? @@ =
+1 @@ Qual comando insere novas linhas em uma tabela? @@ INSERT ^^ ADD ^^ CREATE ^^ PUT @@ Which command inserts new rows into a table? @@ =
+1 @@ Qual comando altera valores de linhas existentes? @@ UPDATE ^^ ALTER ^^ MODIFY ^^ CHANGE @@ Which command changes values in existing rows? @@ =
+2 @@ Qual comando remove uma tabela inteira, inclusive sua estrutura? @@ DROP TABLE ^^ DELETE FROM ^^ TRUNCATE ROW ^^ REMOVE TABLE @@ Which command removes a whole table, including its structure? @@ =
+2 @@ Qual comando altera a estrutura de uma tabela, como adicionar uma coluna? @@ ALTER TABLE ^^ UPDATE TABLE ^^ MODIFY ROWS ^^ CHANGE SCHEMA @@ Which command changes a table's structure, such as adding a column? @@ =
+1 @@ Qual cláusula filtra as linhas de um SELECT? @@ WHERE ^^ IF ^^ WHEN ^^ FILTER @@ Which clause filters the rows of a SELECT? @@ =
+1 @@ Qual cláusula ordena o resultado de uma consulta? @@ ORDER BY ^^ SORT BY ^^ GROUP BY ^^ ARRANGE @@ Which clause sorts a query's result? @@ =
+2 @@ Qual palavra indica ordem decrescente? @@ DESC ^^ DOWN ^^ REVERSE ^^ ASC @@ Which keyword indicates descending order? @@ =
+2 @@ Qual cláusula agrupa linhas com valores iguais? @@ GROUP BY ^^ ORDER BY ^^ PARTITION ^^ CLUSTER @@ Which clause groups rows with equal values? @@ =
+2 @@ Qual função conta o número de linhas? @@ COUNT() ^^ SUM() ^^ TOTAL() ^^ NUM() @@ Which function counts the number of rows? @@ =
+2 @@ Qual função soma os valores de uma coluna? @@ SUM() ^^ ADD() ^^ COUNT() ^^ PLUS() @@ Which function adds up a column's values? @@ =
+2 @@ Qual função calcula a média? @@ AVG() ^^ MEAN() ^^ MEDIAN() ^^ SUM() @@ Which function calculates the average? @@ =
+2 @@ Qual palavra remove linhas repetidas do resultado? @@ DISTINCT ^^ ONLY ^^ NODUP ^^ SINGLE @@ Which keyword removes duplicate rows from the result? @@ =
+2 @@ Qual operador busca padrões de texto, como 'Ana%'? @@ LIKE ^^ MATCH ^^ SIMILAR ^^ FIND @@ Which operator searches for text patterns, such as 'Ana%'? @@ =
+2 @@ No LIKE, qual símbolo representa qualquer sequência de caracteres? @@ % ^^ _ ^^ * ^^ ? @@ In LIKE, which symbol stands for any sequence of characters? @@ =
+2 @@ No LIKE, qual símbolo representa exatamente um caractere? @@ _ ^^ % ^^ # ^^ & @@ In LIKE, which symbol stands for exactly one character? @@ =
+2 @@ Como testar se uma coluna está nula? @@ IS NULL ^^ = NULL ^^ == NULL ^^ EQUALS NULL @@ How do you test whether a column is null? @@ =
+2 @@ Qual operador verifica se um valor está em uma lista? @@ IN ^^ BETWEEN ^^ ANY OF ^^ CONTAINS @@ Which operator checks whether a value is in a list? @@ =
+2 @@ Qual operador verifica se um valor está dentro de um intervalo? @@ BETWEEN ^^ IN ^^ RANGE ^^ WITHIN @@ Which operator checks whether a value is within a range? @@ =
+2 @@ Qual JOIN retorna só as linhas com correspondência nas duas tabelas? @@ INNER JOIN ^^ LEFT JOIN ^^ FULL JOIN ^^ CROSS JOIN @@ Which JOIN returns only rows that match in both tables? @@ =
+2 @@ Qual JOIN retorna todas as linhas da tabela da esquerda, mesmo sem correspondência? @@ LEFT JOIN ^^ INNER JOIN ^^ RIGHT JOIN ^^ SELF JOIN @@ Which JOIN returns every row of the left table, even without a match? @@ =
+3 @@ Qual JOIN gera o produto cartesiano das tabelas? @@ CROSS JOIN ^^ INNER JOIN ^^ LEFT JOIN ^^ NATURAL JOIN @@ Which JOIN produces the Cartesian product of the tables? @@ =
+2 @@ Qual restrição identifica unicamente cada linha de uma tabela? @@ PRIMARY KEY ^^ FOREIGN KEY ^^ CHECK ^^ DEFAULT @@ Which constraint uniquely identifies each row in a table? @@ =
+2 @@ Qual restrição faz referência à chave de outra tabela? @@ FOREIGN KEY ^^ PRIMARY KEY ^^ UNIQUE ^^ INDEX @@ Which constraint references the key of another table? @@ =
+2 @@ Qual restrição impede valores nulos em uma coluna? @@ NOT NULL ^^ UNIQUE ^^ CHECK ^^ DEFAULT @@ Which constraint prevents null values in a column? @@ =
+2 @@ Qual restrição define um valor padrão para a coluna? @@ DEFAULT ^^ CHECK ^^ INITIAL ^^ AUTO @@ Which constraint sets a default value for a column? @@ =
+2 @@ Qual comando cria uma nova tabela? @@ CREATE TABLE ^^ NEW TABLE ^^ MAKE TABLE ^^ ADD TABLE @@ Which command creates a new table? @@ =
+2 @@ Qual comando apaga rapidamente todas as linhas, mantendo a estrutura da tabela? @@ TRUNCATE ^^ DROP ^^ DELETE TABLE ^^ CLEAR @@ Which command quickly deletes every row while keeping the table structure? @@ =
+2 @@ Qual operador junta os resultados de dois SELECTs, removendo duplicatas? @@ UNION ^^ UNION ALL ^^ JOIN ^^ MERGE @@ Which operator combines the results of two SELECTs, removing duplicates? @@ =
+3 @@ Qual é a diferença entre UNION ALL e UNION? @@ UNION ALL mantém as duplicatas ^^ UNION ALL remove as duplicatas ^^ UNION ALL ordena o resultado ^^ UNION ALL exige chave primária @@ What is the difference between UNION ALL and UNION? @@ UNION ALL keeps duplicates ^^ UNION ALL removes duplicates ^^ UNION ALL sorts the result ^^ UNION ALL requires a primary key
+2 @@ O que significa a sigla SQL? @@ Structured Query Language ^^ Simple Query Logic ^^ Standard Question List ^^ Sequential Query Language @@ What does SQL stand for? @@ =
+2 @@ Qual comando confirma uma transação? @@ COMMIT ^^ SAVE ^^ CONFIRM ^^ END @@ Which command confirms a transaction? @@ =
+2 @@ Qual comando desfaz uma transação? @@ ROLLBACK ^^ UNDO ^^ REVERT ^^ CANCEL @@ Which command undoes a transaction? @@ =
+3 @@ O que significa ACID, nas propriedades de uma transação? @@ Atomicidade, Consistência, Isolamento e Durabilidade ^^ Acesso, Controle, Integridade e Dados ^^ Automação, Cache, Índice e Disco ^^ Agregação, Consulta, Inserção e Deleção @@ What does ACID stand for in transaction properties? @@ Atomicity, Consistency, Isolation and Durability ^^ Access, Control, Integrity and Data ^^ Automation, Cache, Index and Disk ^^ Aggregation, Query, Insertion and Deletion
+2 @@ Para que serve um índice (INDEX) em uma tabela? @@ Acelerar consultas ^^ Criptografar dados ^^ Fazer backup ^^ Compactar a tabela @@ What is an index (INDEX) on a table for? @@ Speeding up queries ^^ Encrypting data ^^ Making backups ^^ Compressing the table
+2 @@ No MySQL e no PostgreSQL, qual cláusula limita a quantidade de linhas retornadas? @@ LIMIT ^^ MAXROWS ^^ ONLY ^^ CAP @@ In MySQL and PostgreSQL, which clause limits the number of rows returned? @@ =
+3 @@ O que acontece com os NULL em COUNT(coluna)? @@ Eles não são contados ^^ Contam como 1 ^^ Geram erro ^^ O resultado vira NULL @@ What happens to NULLs in COUNT(column)? @@ They are not counted ^^ They count as 1 ^^ They raise an error ^^ The result becomes NULL
+3 @@ Qual é a diferença entre WHERE e HAVING? @@ WHERE filtra linhas antes de agrupar; HAVING filtra grupos ^^ São iguais ^^ HAVING só funciona sem GROUP BY ^^ WHERE só filtra textos @@ What is the difference between WHERE and HAVING? @@ WHERE filters rows before grouping; HAVING filters groups ^^ They are the same ^^ HAVING only works without GROUP BY ^^ WHERE only filters text
+2 @@ O que é uma subconsulta? @@ Um SELECT dentro de outra consulta ^^ Uma tabela temporária física ^^ Um tipo de índice ^^ Uma chave estrangeira @@ What is a subquery? @@ A SELECT inside another query ^^ A physical temporary table ^^ A type of index ^^ A foreign key
+2 @@ Qual comando cria uma tabela virtual baseada em uma consulta? @@ CREATE VIEW ^^ CREATE INDEX ^^ CREATE TEMP ^^ CREATE MIRROR @@ Which command creates a virtual table based on a query? @@ =
+2 @@ Qual comando concede permissões a um usuário? @@ GRANT ^^ ALLOW ^^ PERMIT ^^ GIVE @@ Which command gives permissions to a user? @@ =
+2 @@ Qual comando retira permissões de um usuário? @@ REVOKE ^^ DISALLOW ^^ REMOVE ^^ DROP USER @@ Which command takes permissions away from a user? @@ =
+3 @@ Qual forma normal exige valores atômicos e nenhum grupo repetido? @@ 1FN ^^ 2FN ^^ 3FN ^^ FNBC @@ Which normal form requires atomic values and no repeating groups? @@ 1NF ^^ 2NF ^^ 3NF ^^ BCNF
+2 @@ Qual tipo de dado guarda texto de tamanho variável? @@ VARCHAR ^^ INT ^^ DATE ^^ BOOLEAN @@ Which data type stores variable-length text? @@ =
+2 @@ Qual tipo de dado é usado para números inteiros? @@ INT ^^ VARCHAR ^^ TEXT ^^ CHAR @@ Which data type is used for whole numbers? @@ =
+2 @@ Qual função retorna o maior valor de uma coluna? @@ MAX() ^^ TOP() ^^ HIGH() ^^ UPPER() @@ Which function returns the largest value in a column? @@ =
+2 @@ Qual função converte um texto para maiúsculas? @@ UPPER() ^^ MAX() ^^ CAPS() ^^ TOUPPER() @@ Which function converts text to uppercase? @@ =
+
+# base:java
+1 @@ Qual método é o ponto de entrada de um programa Java? @@ main ^^ start ^^ run ^^ init @@ Which method is the entry point of a Java program? @@ =
+2 @@ Qual é a assinatura correta do método principal? @@ public static void main(String[] args) ^^ public void main() ^^ static int main(String args) ^^ void start(String[] args) @@ What is the correct signature of the main method? @@ =
+1 @@ Qual palavra-chave cria um novo objeto? @@ new ^^ create ^^ make ^^ object @@ Which keyword creates a new object? @@ =
+2 @@ Qual palavra-chave indica que uma classe herda de outra? @@ extends ^^ implements ^^ inherits ^^ super @@ Which keyword indicates that a class inherits from another? @@ =
+2 @@ Qual palavra-chave indica que uma classe implementa uma interface? @@ implements ^^ extends ^^ uses ^^ interface @@ Which keyword indicates that a class implements an interface? @@ =
+2 @@ Diretamente, de quantas classes uma classe Java pode herdar? @@ 1 ^^ 2 ^^ Quantas quiser ^^ Nenhuma @@ How many classes can a Java class directly extend? @@ 1 ^^ 2 ^^ As many as it wants ^^ None
+2 @@ Qual modificador deixa um membro visível apenas dentro da própria classe? @@ private ^^ public ^^ protected ^^ static @@ Which modifier makes a member visible only inside its own class? @@ =
+2 @@ Qual modificador deixa um membro acessível de qualquer lugar? @@ public ^^ private ^^ protected ^^ internal @@ Which modifier makes a member accessible from anywhere? @@ =
+2 @@ Qual palavra-chave faz um método pertencer à classe, e não ao objeto? @@ static ^^ final ^^ abstract ^^ void @@ Which keyword makes a method belong to the class rather than the object? @@ =
+2 @@ Qual palavra-chave impede que uma variável seja reatribuída? @@ final ^^ static ^^ const ^^ immutable @@ Which keyword prevents a variable from being reassigned? @@ =
+2 @@ Qual palavra-chave se refere ao objeto atual? @@ this ^^ self ^^ me ^^ current @@ Which keyword refers to the current object? @@ =
+2 @@ Qual palavra-chave chama o construtor da superclasse? @@ super ^^ parent ^^ base ^^ this @@ Which keyword calls the superclass constructor? @@ =
+2 @@ Qual é o tamanho de um int em Java? @@ 32 bits ^^ 16 bits ^^ 64 bits ^^ 8 bits @@ What is the size of an int in Java? @@ =
+2 @@ Qual tipo primitivo guarda verdadeiro ou falso? @@ boolean ^^ bit ^^ Boolean ^^ bool @@ Which primitive type holds true or false? @@ =
+2 @@ Qual tipo primitivo guarda um único caractere? @@ char ^^ String ^^ Character ^^ byte @@ Which primitive type holds a single character? @@ =
+2 @@ Qual é o valor padrão de um campo int não inicializado? @@ 0 ^^ null ^^ -1 ^^ Indefinido @@ What is the default value of an uninitialized int field? @@ 0 ^^ null ^^ -1 ^^ Undefined
+2 @@ Qual é o valor padrão de um campo de tipo objeto não inicializado? @@ null ^^ 0 ^^ "" ^^ undefined @@ What is the default value of an uninitialized object field? @@ =
+2 @@ Qual classe é a superclasse de todas as classes em Java? @@ Object ^^ Class ^^ Base ^^ Main @@ Which class is the superclass of every class in Java? @@ =
+2 @@ Qual laço repete enquanto uma condição for verdadeira? @@ while ^^ if ^^ switch ^^ try @@ Which loop repeats while a condition is true? @@ =
+2 @@ Qual laço executa o corpo pelo menos uma vez? @@ do-while ^^ while ^^ for ^^ for-each @@ Which loop runs its body at least once? @@ =
+2 @@ Qual palavra-chave sai imediatamente de um laço? @@ break ^^ continue ^^ exit ^^ skip @@ Which keyword immediately leaves a loop? @@ =
+2 @@ Qual palavra-chave pula para a próxima iteração do laço? @@ continue ^^ break ^^ skip ^^ next @@ Which keyword jumps to the next loop iteration? @@ =
+2 @@ Qual estrutura trata exceções? @@ try-catch ^^ if-else ^^ switch-case ^^ do-while @@ Which structure handles exceptions? @@ =
+2 @@ Qual bloco sempre executa, havendo exceção ou não? @@ finally ^^ catch ^^ else ^^ default @@ Which block always runs, whether or not there is an exception? @@ =
+2 @@ Qual palavra-chave lança uma exceção? @@ throw ^^ throws ^^ raise ^^ error @@ Which keyword throws an exception? @@ =
+2 @@ Acessar uma posição inexistente de um array lança qual exceção? @@ ArrayIndexOutOfBoundsException ^^ NullPointerException ^^ ClassCastException ^^ ArithmeticException @@ Accessing a nonexistent array position throws which exception? @@ =
+2 @@ Chamar um método em uma referência null lança... @@ NullPointerException ^^ IllegalStateException ^^ IOException ^^ StackOverflowError @@ Calling a method on a null reference throws... @@ =
+2 @@ Qual exceção ocorre ao dividir um inteiro por zero? @@ ArithmeticException ^^ DivisionByZeroError ^^ NumberFormatException ^^ NullPointerException @@ Which exception occurs when dividing an integer by zero? @@ =
+2 @@ Qual é o índice do primeiro elemento de um array em Java? @@ 0 ^^ 1 ^^ -1 ^^ Depende do tamanho @@ What is the index of the first element of a Java array? @@ 0 ^^ 1 ^^ -1 ^^ It depends on the size
+2 @@ Como se obtém o tamanho de um array? @@ length ^^ size() ^^ count ^^ length() @@ How do you get the size of an array? @@ =
+2 @@ Qual método informa o tamanho de uma String? @@ length() ^^ size() ^^ length ^^ count() @@ Which method gives the length of a String? @@ =
+2 @@ Qual método compara o conteúdo de duas Strings? @@ equals() ^^ == ^^ compare() ^^ same() @@ Which method compares the content of two Strings? @@ =
+2 @@ Em Java, objetos String são... @@ Imutáveis ^^ Mutáveis ^^ Tipos primitivos ^^ Arrays de bytes editáveis @@ In Java, String objects are... @@ Immutable ^^ Mutable ^^ Primitive types ^^ Editable byte arrays
+2 @@ Qual classe é mais eficiente para concatenar muitas Strings em um laço? @@ StringBuilder ^^ String ^^ Scanner ^^ Character @@ Which class is most efficient for concatenating many Strings in a loop? @@ =
+2 @@ Qual coleção mantém a ordem de inserção e permite duplicatas? @@ ArrayList ^^ HashSet ^^ TreeSet ^^ HashMap @@ Which collection keeps insertion order and allows duplicates? @@ =
+2 @@ Qual coleção armazena pares chave-valor? @@ HashMap ^^ ArrayList ^^ LinkedList ^^ HashSet @@ Which collection stores key-value pairs? @@ =
+3 @@ Qual Set mantém os elementos ordenados? @@ TreeSet ^^ HashSet ^^ ArrayList ^^ HashMap @@ Which Set keeps its elements sorted? @@ =
+2 @@ Qual palavra-chave declara uma classe que não pode ser instanciada? @@ abstract ^^ final ^^ static ^^ private @@ Which keyword declares a class that cannot be instantiated? @@ =
+3 @@ Desde o Java 8, que palavra-chave permite métodos com implementação em interfaces? @@ default ^^ abstract ^^ final ^^ native @@ Since Java 8, which keyword allows methods with a body in interfaces? @@ =
+2 @@ O que a JVM executa? @@ Bytecode ^^ Código-fonte .java ^^ Código de máquina x86 ^^ HTML @@ What does the JVM execute? @@ Bytecode ^^ .java source code ^^ x86 machine code ^^ HTML
+2 @@ Qual ferramenta compila arquivos .java? @@ javac ^^ java ^^ jar ^^ javadoc @@ Which tool compiles .java files? @@ =
+2 @@ Qual é a extensão dos arquivos Java compilados? @@ .class ^^ .java ^^ .exe ^^ .jvm @@ What is the extension of compiled Java files? @@ =
+3 @@ O que é sobrecarga (overloading) de métodos? @@ Métodos com o mesmo nome e parâmetros diferentes ^^ Redefinir um método herdado ^^ Um método muito longo ^^ Chamar um método recursivamente @@ What is method overloading? @@ Methods with the same name and different parameters ^^ Redefining an inherited method ^^ A very long method ^^ Calling a method recursively
+3 @@ O que é sobrescrita (overriding) de métodos? @@ Redefinir na subclasse um método herdado ^^ Ter vários construtores ^^ Esconder um atributo ^^ Converter tipos @@ What is method overriding? @@ Redefining an inherited method in a subclass ^^ Having several constructors ^^ Hiding a field ^^ Converting types
+2 @@ Qual anotação indica que um método sobrescreve outro? @@ @Override ^^ @Overload ^^ @Super ^^ @Inherit @@ Which annotation indicates that a method overrides another? @@ =
+3 @@ O que libera automaticamente a memória de objetos sem referências? @@ Garbage collector ^^ Destrutor ^^ free() ^^ Memory flush @@ What automatically frees the memory of unreferenced objects? @@ Garbage collector ^^ Destructor ^^ free() ^^ Memory flush
+2 @@ Qual palavra-chave traz classes de outros pacotes para o arquivo? @@ import ^^ include ^^ using ^^ require @@ Which keyword brings classes from other packages into a file? @@ =
+
+# base:logic
+1 @@ Qual é o resultado de true && false? @@ false ^^ true ^^ null ^^ Erro @@ What is the result of true && false? @@ false ^^ true ^^ null ^^ Error
+1 @@ Qual é o resultado de true || false? @@ true ^^ false ^^ null ^^ Erro @@ What is the result of true || false? @@ true ^^ false ^^ null ^^ Error
+1 @@ Qual é o resultado de !true? @@ false ^^ true ^^ 0 ^^ Erro @@ What is the result of !true? @@ false ^^ true ^^ 0 ^^ Error
+2 @@ Qual é o resultado de 7 % 3? @@ 1 ^^ 2 ^^ 0 ^^ 3 @@ What is the result of 7 % 3? @@ =
+2 @@ Qual é o resultado de 10 / 4 em divisão inteira? @@ 2 ^^ 2,5 ^^ 3 ^^ 4 @@ What is the result of 10 / 4 using integer division? @@ 2 ^^ 2.5 ^^ 3 ^^ 4
+2 @@ Qual é o resultado de 2 + 3 * 4? @@ 14 ^^ 20 ^^ 24 ^^ 9 @@ What is the result of 2 + 3 * 4? @@ =
+2 @@ Qual é o resultado de (2 + 3) * 4? @@ 20 ^^ 14 ^^ 24 ^^ 9 @@ What is the result of (2 + 3) * 4? @@ =
+2 @@ Quantas vezes o laço for (i = 0; i < 5; i++) executa? @@ 5 ^^ 4 ^^ 6 ^^ Infinitas @@ How many times does the loop for (i = 0; i < 5; i++) run? @@ 5 ^^ 4 ^^ 6 ^^ Forever
+2 @@ Quantas vezes o laço for (i = 1; i <= 5; i++) executa? @@ 5 ^^ 4 ^^ 6 ^^ 1 @@ How many times does the loop for (i = 1; i <= 5; i++) run? @@ =
+2 @@ Quantas vezes o laço for (i = 10; i > 0; i -= 2) executa? @@ 5 ^^ 10 ^^ 4 ^^ 6 @@ How many times does the loop for (i = 10; i > 0; i -= 2) run? @@ =
+3 @@ Começando com x = 1, quanto vale x depois de repetir 3 vezes "x = x * 2"? @@ 8 ^^ 6 ^^ 4 ^^ 16 @@ Starting with x = 1, what is x after repeating "x = x * 2" three times? @@ =
+2 @@ Quanto vale x após: x = 5; x += 3; x -= 2? @@ 6 ^^ 8 ^^ 3 ^^ 10 @@ What is x after: x = 5; x += 3; x -= 2? @@ =
+1 @@ Quantos valores diferentes um bit pode representar? @@ 2 ^^ 1 ^^ 4 ^^ 8 @@ How many different values can one bit represent? @@ =
+1 @@ Quantos bits tem um byte? @@ 8 ^^ 4 ^^ 16 ^^ 10 @@ How many bits are in a byte? @@ =
+2 @@ Quantos valores diferentes cabem em 8 bits? @@ 256 ^^ 255 ^^ 128 ^^ 512 @@ How many different values fit in 8 bits? @@ =
+2 @@ Como se escreve o número 5 em binário? @@ 101 ^^ 110 ^^ 111 ^^ 100 @@ How is the number 5 written in binary? @@ =
+2 @@ Quanto vale o binário 1010 em decimal? @@ 10 ^^ 12 ^^ 8 ^^ 5 @@ What is binary 1010 in decimal? @@ =
+3 @@ Como se escreve o decimal 255 em hexadecimal? @@ FF ^^ EF ^^ F0 ^^ 100 @@ How is decimal 255 written in hexadecimal? @@ =
+2 @@ Qual estrutura escolhe entre caminhos com base em uma condição? @@ if/else ^^ for ^^ while ^^ Função recursiva @@ Which structure chooses between paths based on a condition? @@ if/else ^^ for ^^ while ^^ Recursive function
+2 @@ Uma função que chama a si mesma é chamada de... @@ Recursiva ^^ Iterativa ^^ Anônima ^^ Estática @@ A function that calls itself is called... @@ Recursive ^^ Iterative ^^ Anonymous ^^ Static
+2 @@ Qual estrutura de dados segue "o último a entrar é o primeiro a sair"? @@ Pilha ^^ Fila ^^ Lista ^^ Árvore @@ Which data structure follows "last in, first out"? @@ Stack ^^ Queue ^^ List ^^ Tree
+2 @@ Qual estrutura de dados segue "o primeiro a entrar é o primeiro a sair"? @@ Fila ^^ Pilha ^^ Árvore ^^ Grafo @@ Which data structure follows "first in, first out"? @@ Queue ^^ Stack ^^ Tree ^^ Graph
+3 @@ A busca binária só funciona em listas... @@ Ordenadas ^^ Com números pares ^^ Pequenas ^^ Encadeadas @@ Binary search only works on lists that are... @@ Sorted ^^ Made of even numbers ^^ Small ^^ Linked
+3 @@ Qual é a complexidade da busca binária? @@ O(log n) ^^ O(n) ^^ O(n²) ^^ O(1) @@ What is the complexity of binary search? @@ =
+3 @@ Qual é a complexidade de percorrer uma lista inteira uma vez? @@ O(n) ^^ O(1) ^^ O(log n) ^^ O(n²) @@ What is the complexity of going through a whole list once? @@ =
+1 @@ O que é um algoritmo? @@ Uma sequência finita de passos para resolver um problema ^^ Um tipo de computador ^^ Uma linguagem de programação ^^ Um erro no código @@ What is an algorithm? @@ A finite sequence of steps to solve a problem ^^ A type of computer ^^ A programming language ^^ A bug in the code
+2 @@ A AND B é verdadeiro quando... @@ A e B são verdadeiros ^^ Pelo menos um é verdadeiro ^^ Os dois são falsos ^^ A é falso @@ A AND B is true when... @@ Both A and B are true ^^ At least one is true ^^ Both are false ^^ A is false
+2 @@ A OR B é falso quando... @@ A e B são falsos ^^ A é verdadeiro ^^ B é verdadeiro ^^ Os dois são verdadeiros @@ A OR B is false when... @@ Both A and B are false ^^ A is true ^^ B is true ^^ Both are true
+3 @@ A XOR B é verdadeiro quando... @@ A e B são diferentes ^^ A e B são iguais ^^ Os dois são verdadeiros ^^ Os dois são falsos @@ A XOR B is true when... @@ A and B are different ^^ A and B are equal ^^ Both are true ^^ Both are false
+2 @@ Quantas linhas tem a tabela-verdade de uma expressão com 3 variáveis? @@ 8 ^^ 6 ^^ 9 ^^ 3 @@ How many rows does the truth table of an expression with 3 variables have? @@ =
+3 @@ Pela lei de De Morgan, !(A && B) é equivalente a: @@ !A || !B ^^ !A && !B ^^ A || B ^^ !A && B @@ By De Morgan's law, !(A && B) is equivalent to: @@ =
+2 @@ Qual é o resultado de 5 > 3 && 2 > 4? @@ false ^^ true ^^ Erro ^^ null @@ What is the result of 5 > 3 && 2 > 4? @@ false ^^ true ^^ Error ^^ null
+2 @@ Qual é o resultado de 5 > 3 || 2 > 4? @@ true ^^ false ^^ Erro ^^ null @@ What is the result of 5 > 3 || 2 > 4? @@ true ^^ false ^^ Error ^^ null
+2 @@ Em linguagens derivadas do C, qual operador testa igualdade? @@ == ^^ = ^^ := ^^ =< @@ In C-like languages, which operator tests equality? @@ =
+2 @@ Em C e Java, qual a diferença entre = e ==? @@ = atribui; == compara ^^ São iguais ^^ = compara; == atribui ^^ == só serve para textos @@ In C and Java, what is the difference between = and ==? @@ = assigns; == compares ^^ They are the same ^^ = compares; == assigns ^^ == only works with text
+2 @@ Com números: a = 3; b = a; depois a = 5. Quanto vale b? @@ 3 ^^ 5 ^^ 8 ^^ 0 @@ With numbers: a = 3; b = a; then a = 5. What is b? @@ =
+2 @@ Em muitas linguagens, qual destes valores é considerado falso ("falsy")? @@ 0 ^^ 1 ^^ "abc" ^^ 42 @@ In many languages, which of these values is considered false ("falsy")? @@ =
+2 @@ Um laço while (true) sem break executa... @@ Para sempre ^^ Uma vez ^^ Nenhuma vez ^^ Duas vezes @@ A while (true) loop with no break runs... @@ Forever ^^ Once ^^ Never ^^ Twice
+3 @@ No pior caso, quantas comparações a busca linear faz numa lista de 100 itens? @@ 100 ^^ 50 ^^ 7 ^^ 10 @@ In the worst case, how many comparisons does linear search make in a list of 100 items? @@ =
+3 @@ Quantas vezes é preciso dividir 1024 por 2 para chegar a 1? @@ 10 ^^ 11 ^^ 9 ^^ 512 @@ How many times must you divide 1024 by 2 to reach 1? @@ =
+1 @@ Qual é o próximo número da sequência 2, 4, 8, 16...? @@ 32 ^^ 24 ^^ 20 ^^ 18 @@ What is the next number in the sequence 2, 4, 8, 16...? @@ =
+2 @@ Qual é o próximo número da sequência 1, 1, 2, 3, 5, 8...? @@ 13 ^^ 11 ^^ 12 ^^ 15 @@ What is the next number in the sequence 1, 1, 2, 3, 5, 8...? @@ =
+2 @@ Como se chama a sequência 1, 1, 2, 3, 5, 8...? @@ Fibonacci ^^ Pascal ^^ Euler ^^ Primos @@ What is the sequence 1, 1, 2, 3, 5, 8... called? @@ Fibonacci ^^ Pascal ^^ Euler ^^ Primes
+1 @@ Quantos valores possíveis uma variável booleana pode guardar? @@ 2 ^^ 1 ^^ 3 ^^ Infinitos @@ How many possible values can a boolean variable hold? @@ 2 ^^ 1 ^^ 3 ^^ Infinitely many
+3 @@ Quanto vale 2 elevado a 10? @@ 1024 ^^ 1000 ^^ 512 ^^ 2048 @@ What is 2 to the power of 10? @@ =
+2 @@ Qual é o resultado de 15 % 5? @@ 0 ^^ 3 ^^ 5 ^^ 1 @@ What is the result of 15 % 5? @@ =
+2 @@ Em pseudocódigo: SE nota >= 7 ENTÃO "aprovado" SENÃO "reprovado". Com nota 7, o resultado é... @@ aprovado ^^ reprovado ^^ erro ^^ nada @@ In pseudocode: IF grade >= 7 THEN "pass" ELSE "fail". With grade 7, the result is... @@ pass ^^ fail ^^ error ^^ nothing

@@ -1,0 +1,120 @@
+[
+	{ "id": "base:ink_slime", "element": "water", "hp": 26, "opener": "spit",
+	  "moves": [
+		{ "id": "spit", "weak": 1, "attack": 6, "weight": 2, "max_repeat": 2 },
+		{ "id": "shell", "attack": 3, "block": 5, "weight": 1 }
+	  ] },
+	{ "id": "base:mischief_sprout", "element": "wood", "hp": 22,
+	  "moves": [
+		{ "id": "whip", "attack": 5, "weight": 2, "max_repeat": 2 },
+		{ "id": "grow", "block": 4, "heal": 3, "weight": 1 }
+	  ] },
+	{ "id": "base:chalk_golem", "tags": ["golem"], "element": "earth", "hp": 40, "opener": "fortify",
+	  "moves": [
+		{ "id": "smash", "attack": 9, "weight": 2 },
+		{ "id": "fortify", "block": 8, "weight": 1 }
+	  ] },
+	{ "id": "base:ember_spirit", "element": "fire", "hp": 32,
+	  "moves": [
+		{ "id": "burn", "attack": 7, "weight": 2, "max_repeat": 2 },
+		{ "id": "flare", "attack": 12, "weight": 1 }
+	  ] },
+	{ "id": "base:empty_armor", "element": "metal", "hp": 48,
+	  "moves": [
+		{ "id": "slash", "attack": 10, "weight": 2 },
+		{ "id": "guard", "block": 10, "weight": 1 }
+	  ] },
+	{ "id": "base:river_serpent", "element": "water", "hp": 44,
+	  "moves": [
+		{ "id": "bite", "attack": 8, "weight": 2, "max_repeat": 2 },
+		{ "id": "coil", "attack": 4, "block": 6, "weight": 1 }
+	  ] },
+	{ "id": "base:jade_dragon", "role": "elite", "element": "wood", "hp": 60, "opener": "roar",
+	  "moves": [
+		{ "id": "claw", "attack": 11, "weight": 2 },
+		{ "id": "roar", "block": 8, "heal": 6, "weight": 1 },
+		{ "id": "breath", "poison": 3, "attack": 16, "weight": 1 }
+	  ] },
+	{ "id": "base:shadow_principal", "role": "boss", "element": "metal", "hp": 95, "opener": "detention",
+	  "moves": [
+		{ "id": "strike", "attack": 12, "weight": 2, "max_repeat": 2 },
+		{ "id": "detention", "vulnerable": 2, "attack": 6, "block": 12, "weight": 1 },
+		{ "id": "expel", "attack": 20, "weight": 1 }
+	  ] },
+
+	{ "id": "base:pebble_imp", "element": "earth", "hp": 24,
+	  "moves": [
+		{ "id": "pelt", "attack": 5, "weight": 2, "max_repeat": 2 },
+		{ "id": "harden", "attack": 2, "block": 5, "weight": 1 }
+	  ] },
+	{ "id": "base:tin_soldier", "element": "metal", "hp": 26,
+	  "moves": [
+		{ "id": "thrust", "attack": 6, "weight": 2, "max_repeat": 2 },
+		{ "id": "shield", "block": 6, "weight": 1 }
+	  ] },
+	{ "id": "base:cinder_bat", "element": "fire", "hp": 20,
+	  "moves": [
+		{ "id": "nip", "burn": 1, "attack": 5, "weight": 2, "max_repeat": 2 },
+		{ "id": "flutter", "attack": 3, "block": 4, "weight": 1 }
+	  ] },
+	{ "id": "base:thorn_wolf", "element": "wood", "hp": 38,
+	  "moves": [
+		{ "id": "bite", "attack": 8, "weight": 2, "max_repeat": 2 },
+		{ "id": "howl", "strength": 2, "attack": 4, "block": 6, "weight": 1 }
+	  ] },
+
+	{ "id": "base:magma_titan", "role": "boss", "element": "fire", "hp": 90, "opener": "smolder",
+	  "moves": [
+		{ "id": "slam", "attack": 11, "weight": 2, "max_repeat": 2 },
+		{ "id": "eruption", "attack": 18, "weight": 1 },
+		{ "id": "smolder", "fury": 1, "strength": 3, "block": 10, "heal": 5, "weight": 1 }
+	  ] },
+	{ "id": "base:stone_colossus", "tags": ["golem"], "role": "boss", "element": "earth", "hp": 100, "opener": "rampart",
+	  "moves": [
+		{ "id": "crush", "attack": 10, "weight": 2, "max_repeat": 2 },
+		{ "id": "quake", "attack": 15, "weight": 1 },
+		{ "id": "rampart", "block": 14, "weight": 1 }
+	  ] },
+	{ "id": "base:tide_leviathan", "role": "boss", "element": "water", "hp": 90, "opener": "tide",
+	  "moves": [
+		{ "id": "bite", "attack": 10, "weight": 2, "max_repeat": 2 },
+		{ "id": "tsunami", "attack": 19, "weight": 1 },
+		{ "id": "tide", "block": 8, "heal": 8, "weight": 1 }
+	  ] },
+	{ "id": "base:ancient_treant", "role": "boss", "element": "wood", "hp": 95, "opener": "rootbind",
+	  "moves": [
+		{ "id": "lash", "attack": 11, "weight": 2, "max_repeat": 2 },
+		{ "id": "rootbind", "weak": 2, "attack": 6, "block": 10, "weight": 1 },
+		{ "id": "bloom", "block": 6, "heal": 12, "weight": 1 }
+	  ] },
+
+	{"id": "base:vine_creeper", "element": "wood", "hp": 30, "moves": [{"id": "strangle", "poison": 2, "attack": 6, "weight": 2, "max_repeat": 2}, {"id": "root", "block": 6, "heal": 2, "weight": 1}]},
+	{"id": "base:moss_titan", "role": "elite", "element": "wood", "hp": 70, "opener": "harden", "moves": [{"id": "slam", "attack": 12, "weight": 2}, {"id": "harden", "block": 12, "heal": 4, "weight": 1}]},
+	{"id": "base:flame_imp", "element": "fire", "hp": 26, "moves": [{"id": "scorch", "attack": 7, "weight": 2, "max_repeat": 2}, {"id": "cackle", "strength": 2, "attack": 3, "block": 3, "weight": 1}]},
+	{"id": "base:salamander", "element": "fire", "hp": 40, "moves": [{"id": "bite", "attack": 9, "weight": 2, "max_repeat": 2}, {"id": "flame_breath", "burn": 3, "attack": 14, "weight": 1}]},
+	{"id": "base:phoenix_lord", "role": "boss", "element": "fire", "hp": 100, "opener": "rebirth", "moves": [{"id": "talon", "attack": 12, "weight": 2, "max_repeat": 2}, {"id": "solar_flare", "attack": 20, "weight": 1}, {"id": "rebirth", "block": 10, "heal": 10, "weight": 1}]},
+	{"id": "base:mud_golem", "tags": ["golem"], "element": "earth", "hp": 36, "moves": [{"id": "smother", "weak": 1, "attack": 7, "weight": 2, "max_repeat": 2}, {"id": "reform", "block": 7, "heal": 3, "weight": 1}]},
+	{"id": "base:crystal_sentinel", "tags": ["golem"], "role": "elite", "element": "earth", "hp": 72, "opener": "prism", "moves": [{"id": "shard", "attack": 11, "weight": 2}, {"id": "prism", "strength": 2, "block": 14, "weight": 1}]},
+	{"id": "base:mountain_king", "role": "boss", "element": "earth", "hp": 110, "opener": "throne", "moves": [{"id": "avalanche", "attack": 18, "weight": 1}, {"id": "stomp", "attack": 11, "weight": 2, "max_repeat": 2}, {"id": "throne", "block": 16, "weight": 1}]},
+	{"id": "base:rust_hound", "element": "metal", "hp": 30, "moves": [{"id": "maul", "attack": 7, "weight": 2, "max_repeat": 2}, {"id": "growl", "vulnerable": 2, "attack": 4, "block": 4, "weight": 1}]},
+	{"id": "base:clockwork_knight", "element": "metal", "hp": 46, "moves": [{"id": "lance", "attack": 10, "weight": 2}, {"id": "gear_up", "fury": 1, "strength": 3, "block": 10, "weight": 1}]},
+	{"id": "base:frost_wisp", "element": "water", "hp": 24, "moves": [{"id": "chill", "weak": 1, "attack": 6, "weight": 2, "max_repeat": 2}, {"id": "veil", "block": 5, "weight": 1}]},
+	{"id": "base:kraken_spawn", "element": "water", "hp": 42, "moves": [{"id": "tentacle", "attack": 9, "weight": 2, "max_repeat": 2}, {"id": "ink_cloud", "weak": 2, "attack": 4, "block": 8, "weight": 1}]},
+	{"id": "base:abyss_queen", "role": "boss", "element": "water", "hp": 100, "opener": "deep_call", "moves": [{"id": "whirlpool", "attack": 12, "weight": 2, "max_repeat": 2}, {"id": "tsunami", "attack": 21, "weight": 1}, {"id": "deep_call", "fury": 1, "strength": 3, "block": 10, "heal": 8, "weight": 1}]},
+
+	{"id": "base:vine_creeper_vet", "variant_of": "base:vine_creeper", "rank": "base:veteran", "extra_moves": [{"id": "entangle", "attack": 4, "entangled": 2, "weight": 1}]},
+	{"id": "base:thorn_wolf_vet", "variant_of": "base:thorn_wolf", "rank": "base:veteran", "extra_moves": [{"id": "rend", "attack": 6, "poison": 3, "weight": 1}]},
+	{"id": "base:salamander_vet", "variant_of": "base:salamander", "rank": "base:veteran", "extra_moves": [{"id": "melt", "attack": 6, "melted": 2, "weight": 1}]},
+	{"id": "base:flame_imp_vet", "variant_of": "base:flame_imp", "rank": "base:veteran", "extra_moves": [{"id": "blaze", "attack": 4, "burn": 4, "weight": 1}]},
+	{"id": "base:mud_golem_vet", "variant_of": "base:mud_golem", "rank": "base:veteran", "extra_moves": [{"id": "bury", "attack": 5, "buried": 2, "crush": 1, "weight": 1}]},
+	{"id": "base:chalk_golem_vet", "variant_of": "base:chalk_golem", "rank": "base:veteran", "extra_moves": [{"id": "tremor", "attack": 8, "crush": 2, "weight": 1}]},
+	{"id": "base:rust_hound_vet", "variant_of": "base:rust_hound", "rank": "base:veteran", "extra_moves": [{"id": "gash", "attack": 5, "bleed": 3, "weight": 1}]},
+	{"id": "base:empty_armor_vet", "variant_of": "base:empty_armor", "rank": "base:veteran", "extra_moves": [{"id": "mark", "attack": 6, "marked": 1, "weight": 1}]},
+	{"id": "base:kraken_spawn_vet", "variant_of": "base:kraken_spawn", "rank": "base:veteran", "extra_moves": [{"id": "undertow", "attack": 5, "current": 3, "weight": 1}]},
+	{"id": "base:river_serpent_vet", "variant_of": "base:river_serpent", "rank": "base:veteran", "extra_moves": [{"id": "lash", "attack": 3, "hits": 3, "current": 2, "weight": 1}]},
+	{"id": "base:thorn_wolf_anc", "variant_of": "base:thorn_wolf", "rank": "base:ancestral", "extra_moves": [{"id": "wild_growth", "growth": 4, "block": 8, "weight": 1}]},
+	{"id": "base:ember_spirit_anc", "variant_of": "base:ember_spirit", "rank": "base:ancestral", "extra_moves": [{"id": "inferno", "attack": 6, "burn": 6, "weight": 1}]},
+	{"id": "base:chalk_golem_anc", "variant_of": "base:chalk_golem", "rank": "base:ancestral", "extra_moves": [{"id": "bastion", "block": 12, "fortified": 2, "crush": 1, "weight": 1}]},
+	{"id": "base:tin_soldier_anc", "variant_of": "base:tin_soldier", "rank": "base:ancestral", "extra_moves": [{"id": "command", "precision": 1, "strength": 2, "block": 6, "weight": 1}]},
+	{"id": "base:frost_wisp_anc", "variant_of": "base:frost_wisp", "rank": "base:ancestral", "extra_moves": [{"id": "flood", "attack": 4, "hits": 2, "current": 3, "weight": 1}]}
+]

@@ -1,0 +1,46 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Questions Quest"
+run/main_scene="res://ui/main_menu/main_menu.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="QuestionsQuest"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Registry="*uid://dbg433evhf1v0"
+Settings="*uid://2p13v41dkpc1"
+Game="*uid://cpxl6ydg8u4sm"
+Sound="*res://core/sound.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://localization/elements.en.translation", "res://localization/elements.pt_BR.translation", "res://localization/subthemes.en.translation", "res://localization/subthemes.pt_BR.translation", "res://localization/themes.en.translation", "res://localization/themes.pt_BR.translation", "res://localization/questions.en.translation", "res://localization/questions.pt_BR.translation", "res://localization/ui.en.translation", "res://localization/ui.pt_BR.translation", "res://localization/cards.en.translation", "res://localization/cards.pt_BR.translation", "res://localization/skills.en.translation", "res://localization/skills.pt_BR.translation", "res://localization/items.en.translation", "res://localization/items.pt_BR.translation", "res://localization/enemies.en.translation", "res://localization/enemies.pt_BR.translation", "res://localization/statuses.en.translation", "res://localization/statuses.pt_BR.translation")
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

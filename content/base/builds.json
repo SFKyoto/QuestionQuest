@@ -1,0 +1,16 @@
+[
+	{ "id": "base:wanderer", "color": "#cfd3dc",
+	  "items": ["base:branch", "base:torch", "base:rune_stone", "base:dagger", "base:canteen"] },
+	{ "id": "base:knight", "color": "#b0bec5", "relic": "base:knight_crest",
+	  "items": ["base:iron_sword", "base:bronze_shield", "base:stone_hammer", "base:dagger"],
+	  "unlock": {"all": [{"stat": "best_zone", "at_least": 3}, {"stat": "block_used", "at_least": 250}]} },
+	{ "id": "base:mage", "color": "#9575cd", "relic": "base:arcane_compass",
+	  "items": ["base:grimoire", "base:fire_tome", "base:oak_staff", "base:ember_charm", "base:rain_flask"],
+	  "unlock": {"all": [{"stat": "minibosses", "at_least": 1}, {"stat": "correct", "at_least": 40}]} },
+	{ "id": "base:hunter", "color": "#8d6e63", "relic": "base:hawk_eye",
+	  "items": ["base:dagger", "base:flame_daggers", "base:hunting_spear", "base:bamboo_spear", "base:buckler"],
+	  "unlock": {"all": [{"stat": "elites", "at_least": 2}, {"stat": "damage_dealt", "at_least": 800}]} },
+	{ "id": "base:druid", "color": "#7cb342", "relic": "base:seed_of_ages",
+	  "items": ["base:serpent_staff", "base:vine_mantle", "base:tide_shell", "base:oak_staff", "base:rune_stone"],
+	  "unlock": {"all": [{"stat": "kills:base:ancient_treant", "at_least": 1}, {"stat": "dot:wood", "at_least": 150}]} }
+]

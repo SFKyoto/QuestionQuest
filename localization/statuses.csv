@@ -1,0 +1,49 @@
+keys,pt_BR,en
+statuses.base:poison,Veneno,Poison
+statuses.base:poison.desc,"No começo do turno do alvo, ele perde vida igual ao veneno (ignora bloqueio) e o veneno cai 1. Metal corta; com Queimadura vira Brasa; com Correnteza vira Orvalho.","At the start of the target's turn, it loses HP equal to its poison (ignores block), then poison drops by 1. Metal cuts it; with Burn it becomes Ember; with Current it becomes Dew."
+statuses.base:weak,Fraco,Weak
+statuses.base:weak.desc,O alvo causa 25% menos dano. Cai 1 no fim de cada turno dele.,The target deals 25% less damage. Drops by 1 at the end of each of its turns.
+statuses.base:vulnerable,Vulnerável,Vulnerable
+statuses.base:vulnerable.desc,O alvo recebe 50% mais dano. Cai 1 no fim de cada turno dele.,The target takes 50% more damage. Drops by 1 at the end of each of its turns.
+statuses.base:strength,Força,Strength
+statuses.base:strength.desc,+1 de dano em todo ataque por ponto. Zera no fim do turno de quem tem.,+1 damage on every attack per point. Resets at the end of its owner's turn.
+statuses.base:fury,Fúria,Fury
+statuses.base:fury.desc,"Poder: a Força perde 1 no fim do turno, em vez de zerar.",Power: Strength drops by 1 at the end of the turn instead of resetting.
+statuses.base:fortified,Fortificado,Fortified
+statuses.base:fortified.desc,Poder: metade do bloqueio fica para o próximo turno. Cai 1 a cada virada de turno.,Power: half of your block carries over to the next turn. Drops by 1 each time it does.
+statuses.base:burn,Queimadura,Burn
+statuses.base:burn.desc,"No fim do turno do dono, causa dano igual aos stacks (o bloqueio absorve) e zera. Água apaga; com Veneno vira Brasa; com Esmagamento vira Magma.","At the end of its owner's turn, deals damage equal to its stacks (block absorbs it), then clears. Water puts it out; with Poison it becomes Ember; with Crush it becomes Magma."
+statuses.base:bleed,Sangramento,Bleed
+statuses.base:bleed.desc,"Cada vez que o dono age (joga uma carta ou faz a ação), perde vida igual aos stacks e fica com a metade. Fogo cauteriza; com Correnteza vira Hemorragia.","Each time its owner acts (plays a card or takes its action), it loses HP equal to its stacks and keeps half. Fire cauterizes it; with Current it becomes Hemorrhage."
+statuses.base:crush,Esmagamento,Crush
+statuses.base:crush.desc,"Vai para TODOS, inclusive quem usou. No fim do turno de cada um, causa dano igual aos stacks (o bloqueio absorve). Nunca some. Madeira quebra; com Queimadura vira Magma; com Sangramento vira Estilhaço.","Goes on EVERYONE, including the user. At the end of each one's turn, deals damage equal to its stacks (block absorbs it). Never wears off. Wood breaks it; with Burn it becomes Magma; with Bleed it becomes Shatter."
+statuses.base:current,Correnteza,Current
+statuses.base:current.desc,"No fim do turno do dono, causa dano igual aos stacks; metade escorre para um aliado dele. Terra represa; com Veneno vira Orvalho.","At the end of its owner's turn, deals damage equal to its stacks; half flows to one of its allies. Earth dams it; with Poison it becomes Dew."
+statuses.base:ember,Brasa,Ember
+statuses.base:ember.desc,"Fusão de Veneno e Queimadura. No fim do turno do dono, 2 de dano por stack (o bloqueio absorve) e perde 1. Curar apaga stacks iguais à cura.","Fusion of Poison and Burn. At the end of its owner's turn, 2 damage per stack (block absorbs it), then drops by 1. Healing removes stacks equal to the amount healed."
+statuses.base:magma,Magma,Magma
+statuses.base:magma.desc,"Fusão de Queimadura e Esmagamento. No fim do turno do dono, explode: dano igual aos stacks e metade vira Queimadura em TODOS os outros, inclusive você. Onde houver Esmagamento, vira Magma de novo.","Fusion of Burn and Crush. At the end of its owner's turn, it explodes: damage equal to its stacks, and half becomes Burn on EVERYONE else, including you. Where there is Crush, it becomes Magma again."
+statuses.base:shatter,Estilhaço,Shatter
+statuses.base:shatter.desc,"Fusão de Esmagamento e Sangramento. Quando o dono ganha bloqueio, cada stack anula 1 ponto e causa 1 de dano.","Fusion of Crush and Bleed. When its owner gains block, each stack cancels 1 point and deals 1 damage."
+statuses.base:hemorrhage,Hemorragia,Hemorrhage
+statuses.base:hemorrhage.desc,"Fusão de Sangramento e Correnteza. Cada vez que o dono age, perde vida igual aos stacks, os aliados dele levam metade, e perde 1.","Fusion of Bleed and Current. Each time its owner acts, it loses HP equal to its stacks, its allies take half, then it drops by 1."
+statuses.base:dew,Orvalho,Dew
+statuses.base:dew.desc,"Fusão de Correnteza e Veneno. A cada pergunta que você acerta, o dono perde vida igual aos stacks, você cura metade e ele perde 1. Errar tira metade.","Fusion of Current and Poison. Each question you answer right, its owner loses HP equal to its stacks, you heal half, and it drops by 1. A wrong answer halves it."
+statuses.base:momentum,Ímpeto,Impetus
+statuses.base:momentum.desc,"No começo do seu próximo turno, você tem 1 de energia a menos por stack; depois zera.","At the start of your next turn, you have 1 less energy per stack; then it clears."
+statuses.base:melted,Derretido,Melted
+statuses.base:melted.desc,O dono ganha metade do bloqueio. Cai 1 no fim de cada turno dele.,Its owner gains half as much block. Drops by 1 at the end of each of its turns.
+statuses.base:growth,Crescimento,Growth
+statuses.base:growth.desc,"No começo de cada turno do dono, ele ganha Força igual à metade dos stacks (para baixo). Nunca some; só cresce com cartas.","At the start of each of its owner's turns, it gains Strength equal to half its stacks (rounded down). Never wears off; only cards add to it."
+statuses.base:entangled,Enredado,Entangled
+statuses.base:entangled.desc,"Cada golpe do dono causa 1 a menos por stack, e cada golpe gasta 1 stack.","Each hit by its owner deals 1 less per stack, and each hit spends 1 stack."
+statuses.base:buried,Soterrado,Buried
+statuses.base:buried.desc,O Esmagamento do dono causa +1 de dano por stack. Cai 1 no fim de cada turno dele.,Its owner's Crush deals +1 damage per stack. Drops by 1 at the end of each of its turns.
+statuses.base:precision,Precisão,Precision
+statuses.base:precision.desc,A próxima carta de ataque causa o dobro de dano e gasta 1 stack.,Your next attack card deals double damage and spends 1 stack.
+statuses.base:marked,Marcado,Marked
+statuses.base:marked.desc,O próximo golpe que o dono levar causa +3 de dano por stack; a marca some.,The next hit its owner takes deals +3 damage per stack; then the mark clears.
+statuses.base:flow,Fluxo,Flow
+statuses.base:flow.desc,+5% de dano por stack. Cada acerto dá +1; errar tira metade.,+5% damage per stack. Each right answer adds 1; a wrong one halves it.
+statuses.base:erosion,Erosão,Erosion
+statuses.base:erosion.desc,"Cada golpe que o dono leva neste turno causa a mais: o 1º +1 por stack, o 2º +2, e assim por diante. Some no fim do turno dele.","Each hit its owner takes this turn deals extra: the 1st +1 per stack, the 2nd +2, and so on. Clears at the end of its turn."

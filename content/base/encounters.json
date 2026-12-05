@@ -1,0 +1,24 @@
+[
+	{ "id": "base:puddle_patch", "tier": 1, "enemies": ["base:ink_slime", "base:mischief_sprout"] },
+	{ "id": "base:steam", "tier": 2, "enemies": ["base:ember_spirit", "base:ink_slime"] },
+	{ "id": "base:forge", "tier": 2, "enemies": ["base:tin_soldier", "base:ember_spirit"] },
+	{ "id": "base:grove", "tier": 2, "enemies": ["base:mischief_sprout", "base:pebble_imp"] },
+	{ "id": "base:quarry", "tier": 2, "enemies": ["base:pebble_imp", "base:pebble_imp"] },
+	{ "id": "base:bat_swarm", "tier": 2, "enemies": ["base:cinder_bat", "base:cinder_bat", "base:cinder_bat"] },
+	{ "id": "base:pack_hunt", "tier": 3, "enemies": ["base:thorn_wolf", "base:thorn_wolf"] },
+	{ "id": "base:patrol", "tier": 3, "enemies": ["base:empty_armor", "base:mischief_sprout", "base:mischief_sprout"] },
+	{ "id": "base:river", "tier": 3, "enemies": ["base:river_serpent", "base:ember_spirit"] },
+	{ "id": "base:rockslide", "tier": 3, "enemies": ["base:chalk_golem", "base:pebble_imp"] },
+	{ "id": "base:garrison", "tier": 4, "enemies": ["base:tin_soldier", "base:tin_soldier", "base:empty_armor"] },
+	{ "id": "base:dragon_lair", "kind": "miniboss", "tier": 4, "enemies": ["base:jade_dragon"] },
+
+	{"id": "base:wildfire", "tier": 2, "enemies": ["base:flame_imp", "base:vine_creeper", "base:flame_imp"]},
+	{"id": "base:hot_spring", "tier": 2, "enemies": ["base:salamander", "base:frost_wisp"]},
+	{"id": "base:mudslide", "tier": 2, "enemies": ["base:mud_golem", "base:frost_wisp"]},
+	{"id": "base:scrapyard", "tier": 3, "enemies": ["base:rust_hound", "base:rust_hound", "base:clockwork_knight"]},
+	{"id": "base:deep_sea", "tier": 3, "enemies": ["base:kraken_spawn", "base:frost_wisp"]},
+	{"id": "base:overgrown_ruins", "tier": 3, "enemies": ["base:vine_creeper", "base:mud_golem", "base:vine_creeper"]},
+	{"id": "base:forge_guard", "tier": 4, "enemies": ["base:clockwork_knight", "base:salamander"]},
+	{"id": "base:crystal_cave", "kind": "miniboss", "tier": 3, "enemies": ["base:crystal_sentinel"]},
+	{"id": "base:ancient_grove", "kind": "miniboss", "tier": 3, "enemies": ["base:moss_titan"]}
+]

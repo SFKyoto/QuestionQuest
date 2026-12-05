@@ -1,0 +1,53 @@
+{
+	"_comment": "Símbolo de cada tema/subtema de zona (e o ícone dos mods prontos, \"<mod>:icon\"): [ícone do game-icons.net, cor, pasta de saída]. Gerado por tools/art/make_zone_icons.py. A zona Normal não tem símbolo (usa o círculo dos elementos).",
+	"base:poison": [
+		"poison-cloud",
+		"#7bc043",
+		"content/base/art/zones"
+	],
+	"base:bleeding": [
+		"bleeding-wound",
+		"#d84a4a",
+		"content/base/art/zones"
+	],
+	"base:chaos": [
+		"vortex",
+		"#b388ff",
+		"content/base/art/zones"
+	],
+	"base:fury": [
+		"enrage",
+		"#ff8a3d",
+		"content/base/art/zones"
+	],
+	"base:golems": [
+		"rock-golem",
+		"#b0a090",
+		"content/base/art/zones"
+	],
+	"blackout:ben10_zone": [
+		"alien-stare",
+		"#00e676",
+		"tools/mods/blackout/art/zones"
+	],
+	"blackout:icon": [
+		"tv",
+		"#ff5252",
+		"tools/mods/blackout/art"
+	],
+	"drake:icon": [
+		"dragon-head",
+		"#ffb74d",
+		"tools/mods/drake/art"
+	],
+	"blackout:ashina_castle": [
+		"pagoda",
+		"#b0bec5",
+		"tools/mods/blackout/art/zones"
+	],
+	"drake:kanto": [
+		"fireball",
+		"#e53935",
+		"tools/mods/drake/art/zones"
+	]
+}

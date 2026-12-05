@@ -1,0 +1,62 @@
+{
+	"audio": {
+		"license": "CC0",
+		"license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+		"authors": [
+			{
+				"name": "Juhani Junkala",
+				"works": [
+					"The Essential Retro Video Game Sound Effects Collection",
+					"Chiptune Adventures",
+					"5 Action Chiptunes"
+				]
+			},
+			{
+				"name": "RandomMind",
+				"works": [
+					"[Chiptune] Medieval: The Old Tower Inn"
+				]
+			}
+		]
+	},
+	"icons": {
+		"source": "game-icons.net",
+		"source_url": "https://game-icons.net",
+		"license": "CC BY 3.0",
+		"license_url": "https://creativecommons.org/licenses/by/3.0/",
+		"authors": [
+			{
+				"name": "Lorc",
+				"icons": 63
+			},
+			{
+				"name": "Delapouite",
+				"icons": 39
+			},
+			{
+				"name": "Skoll",
+				"icons": 5
+			},
+			{
+				"name": "willdabeast",
+				"icons": 3
+			},
+			{
+				"name": "lucasms",
+				"icons": 2
+			},
+			{
+				"name": "sbed",
+				"icons": 2
+			},
+			{
+				"name": "faithtoken",
+				"icons": 1
+			},
+			{
+				"name": "andymeneely",
+				"icons": 1
+			}
+		]
+	}
+}

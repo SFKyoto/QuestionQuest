@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://c2rasd6qykx4s"
+
+[deps]
+
+files=["res://localization/statuses.pt_BR.translation", "res://localization/statuses.en.translation"]
+
+source_file="res://localization/statuses.csv"
+dest_files=["res://localization/statuses.pt_BR.translation", "res://localization/statuses.en.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,145 @@
+# base:cinema
+1 @@ Qual filme de 1997 conta a história de um navio que afundou em 1912? @@ Titanic ^^ Poseidon ^^ Pearl Harbor ^^ Avatar @@ Which 1997 film tells the story of a ship that sank in 1912? @@ =
+2 @@ Quem dirigiu "Titanic" (1997)? @@ James Cameron ^^ Steven Spielberg ^^ Ridley Scott ^^ Christopher Nolan @@ Who directed "Titanic" (1997)? @@ =
+2 @@ Quem dirigiu "O Poderoso Chefão"? @@ Francis Ford Coppola ^^ Martin Scorsese ^^ Brian De Palma ^^ Sergio Leone @@ Who directed "The Godfather"? @@ =
+2 @@ Quem dirigiu "Pulp Fiction"? @@ Quentin Tarantino ^^ Guy Ritchie ^^ David Fincher ^^ Robert Rodriguez @@ Who directed "Pulp Fiction"? @@ =
+2 @@ Quem dirigiu "A Origem" (Inception)? @@ Christopher Nolan ^^ Denis Villeneuve ^^ Ridley Scott ^^ James Cameron @@ Who directed "Inception"? @@ =
+2 @@ Quem dirigiu "Psicose" (1960)? @@ Alfred Hitchcock ^^ Stanley Kubrick ^^ Orson Welles ^^ Billy Wilder @@ Who directed "Psycho" (1960)? @@ =
+2 @@ Quem dirigiu "2001: Uma Odisseia no Espaço"? @@ Stanley Kubrick ^^ George Lucas ^^ Ridley Scott ^^ Steven Spielberg @@ Who directed "2001: A Space Odyssey"? @@ =
+1 @@ Qual é o principal prêmio do cinema americano? @@ Oscar ^^ Emmy ^^ Grammy ^^ Tony @@ What is the main award of American cinema? @@ =
+1 @@ Qual estúdio criou o Mickey Mouse? @@ Disney ^^ Warner Bros. ^^ Pixar ^^ DreamWorks @@ Which studio created Mickey Mouse? @@ =
+2 @@ Qual foi o primeiro longa-metragem de animação da Disney (1937)? @@ Branca de Neve e os Sete Anões ^^ Pinóquio ^^ Cinderela ^^ Dumbo @@ What was Disney's first animated feature film (1937)? @@ Snow White and the Seven Dwarfs ^^ Pinocchio ^^ Cinderella ^^ Dumbo
+2 @@ Qual foi o primeiro longa-metragem feito inteiramente por computador (1995)? @@ Toy Story ^^ Shrek ^^ Procurando Nemo ^^ Vida de Inseto @@ What was the first feature film made entirely by computer (1995)? @@ Toy Story ^^ Shrek ^^ Finding Nemo ^^ A Bug's Life
+1 @@ Qual ogro verde é protagonista de uma série de filmes da DreamWorks? @@ Shrek ^^ Hulk ^^ Grinch ^^ Fiona @@ Which green ogre stars in a DreamWorks film series? @@ =
+2 @@ Em "O Rei Leão", qual é o nome do pai de Simba? @@ Mufasa ^^ Scar ^^ Timão ^^ Rafiki @@ In "The Lion King", what is Simba's father's name? @@ Mufasa ^^ Scar ^^ Timon ^^ Rafiki
+2 @@ Qual ator interpretou Jack Sparrow em "Piratas do Caribe"? @@ Johnny Depp ^^ Orlando Bloom ^^ Brad Pitt ^^ Leonardo DiCaprio @@ Which actor played Jack Sparrow in "Pirates of the Caribbean"? @@ =
+2 @@ Qual ator ganhou o Oscar por "O Regresso" (2015)? @@ Leonardo DiCaprio ^^ Matthew McConaughey ^^ Eddie Redmayne ^^ Tom Hardy @@ Which actor won the Oscar for "The Revenant" (2015)? @@ =
+2 @@ Em "Star Wars", quem é o pai de Luke Skywalker? @@ Darth Vader ^^ Obi-Wan Kenobi ^^ Yoda ^^ Han Solo @@ In "Star Wars", who is Luke Skywalker's father? @@ =
+2 @@ Qual é o nome da escola de magia de "Harry Potter"? @@ Hogwarts ^^ Durmstrang ^^ Beauxbatons ^^ Ilvermorny @@ What is the name of the wizarding school in "Harry Potter"? @@ =
+2 @@ Em qual saga aparece o personagem Frodo Bolseiro? @@ O Senhor dos Anéis ^^ Harry Potter ^^ As Crônicas de Nárnia ^^ Game of Thrones @@ In which saga does Frodo Baggins appear? @@ The Lord of the Rings ^^ Harry Potter ^^ The Chronicles of Narnia ^^ Game of Thrones
+2 @@ Quem dirigiu a trilogia "O Senhor dos Anéis" no cinema? @@ Peter Jackson ^^ Guillermo del Toro ^^ Sam Raimi ^^ Ridley Scott @@ Who directed "The Lord of the Rings" film trilogy? @@ =
+1 @@ Bruce Wayne é a identidade secreta de qual super-herói? @@ Batman ^^ Superman ^^ Homem-Aranha ^^ Homem de Ferro @@ Bruce Wayne is the secret identity of which superhero? @@ Batman ^^ Superman ^^ Spider-Man ^^ Iron Man
+1 @@ Peter Parker é a identidade secreta de qual super-herói? @@ Homem-Aranha ^^ Batman ^^ Flash ^^ Capitão América @@ Peter Parker is the secret identity of which superhero? @@ Spider-Man ^^ Batman ^^ The Flash ^^ Captain America
+2 @@ Qual ator interpretou Tony Stark nos filmes da Marvel? @@ Robert Downey Jr. ^^ Chris Evans ^^ Chris Hemsworth ^^ Mark Ruffalo @@ Which actor played Tony Stark in the Marvel films? @@ =
+2 @@ Qual vilão reúne as Joias do Infinito nos filmes dos Vingadores? @@ Thanos ^^ Loki ^^ Ultron ^^ Coringa @@ Which villain gathers the Infinity Stones in the Avengers films? @@ Thanos ^^ Loki ^^ Ultron ^^ The Joker
+2 @@ Qual filme brasileiro de 1998, com Fernanda Montenegro, foi indicado ao Oscar? @@ Central do Brasil ^^ Cidade de Deus ^^ Tropa de Elite ^^ O Auto da Compadecida @@ Which 1998 Brazilian film starring Fernanda Montenegro was Oscar-nominated? @@ Central Station ^^ City of God ^^ Elite Squad ^^ A Dog's Will
+2 @@ Qual filme brasileiro de 2007 tem o Capitão Nascimento, do BOPE? @@ Tropa de Elite ^^ Carandiru ^^ Cidade de Deus ^^ Bacurau @@ Which 2007 Brazilian film features Captain Nascimento of the BOPE? @@ Elite Squad ^^ Carandiru ^^ City of God ^^ Bacurau
+3 @@ Qual filme brasileiro ganhou o Oscar de Melhor Filme Internacional em 2025? @@ Ainda Estou Aqui ^^ Bacurau ^^ Central do Brasil ^^ O Pagador de Promessas @@ Which Brazilian film won the Oscar for Best International Feature in 2025? @@ I'm Still Here ^^ Bacurau ^^ Central Station ^^ Keeper of Promises
+3 @@ Qual filme brasileiro ganhou a Palma de Ouro em Cannes, em 1962? @@ O Pagador de Promessas ^^ Deus e o Diabo na Terra do Sol ^^ Vidas Secas ^^ Central do Brasil @@ Which Brazilian film won the Palme d'Or at Cannes in 1962? @@ Keeper of Promises ^^ Black God, White Devil ^^ Barren Lives ^^ Central Station
+2 @@ Qual diretor liderou o Cinema Novo e fez "Deus e o Diabo na Terra do Sol"? @@ Glauber Rocha ^^ Nelson Pereira dos Santos ^^ Cacá Diegues ^^ Walter Salles @@ Which director led Cinema Novo and made "Black God, White Devil"? @@ =
+2 @@ Em "O Mágico de Oz", qual é o nome da cachorrinha de Dorothy? @@ Totó ^^ Lassie ^^ Pluto ^^ Bidu @@ In "The Wizard of Oz", what is Dorothy's dog's name? @@ Toto ^^ Lassie ^^ Pluto ^^ Bidu
+2 @@ Qual astro do cinema mudo é famoso pelo personagem Carlitos? @@ Charlie Chaplin ^^ Buster Keaton ^^ Harold Lloyd ^^ Stan Laurel @@ Which silent film star is famous for the character "The Tramp"? @@ =
+3 @@ Qual longa-metragem de 1927 é considerado o primeiro filme falado? @@ O Cantor de Jazz ^^ Metrópolis ^^ Nosferatu ^^ Tempos Modernos @@ Which 1927 feature is considered the first talking picture? @@ The Jazz Singer ^^ Metropolis ^^ Nosferatu ^^ Modern Times
+2 @@ Qual filme de 1993 mostra dinossauros recriados em um parque? @@ Jurassic Park ^^ King Kong ^^ Godzilla ^^ Em Busca do Vale Encantado @@ Which 1993 film shows recreated dinosaurs in a park? @@ Jurassic Park ^^ King Kong ^^ Godzilla ^^ The Land Before Time
+2 @@ Em qual filme de 1999 Neo descobre que vive numa simulação? @@ Matrix ^^ Tron ^^ Blade Runner ^^ O Show de Truman @@ In which 1999 film does Neo discover he lives in a simulation? @@ The Matrix ^^ Tron ^^ Blade Runner ^^ The Truman Show
+2 @@ De qual franquia é a frase "Que a Força esteja com você"? @@ Star Wars ^^ Star Trek ^^ Duna ^^ Avatar @@ Which franchise is the line "May the Force be with you" from? @@ Star Wars ^^ Star Trek ^^ Dune ^^ Avatar
+2 @@ Qual filme de 2009 se passa no planeta Pandora? @@ Avatar ^^ Prometheus ^^ Interestelar ^^ Gravidade @@ Which 2009 film is set on the planet Pandora? @@ Avatar ^^ Prometheus ^^ Interstellar ^^ Gravity
+2 @@ Qual é a maior bilheteria da história do cinema, sem ajuste pela inflação? @@ Avatar ^^ Vingadores: Ultimato ^^ Titanic ^^ Star Wars: O Despertar da Força @@ What is the highest-grossing film of all time, not adjusted for inflation? @@ Avatar ^^ Avengers: Endgame ^^ Titanic ^^ Star Wars: The Force Awakens
+2 @@ Qual estúdio criou "Toy Story" e "Procurando Nemo"? @@ Pixar ^^ DreamWorks ^^ Illumination ^^ Blue Sky @@ Which studio created "Toy Story" and "Finding Nemo"? @@ =
+2 @@ Qual estúdio japonês criou "A Viagem de Chihiro"? @@ Studio Ghibli ^^ Toei Animation ^^ Madhouse ^^ Kyoto Animation @@ Which Japanese studio made "Spirited Away"? @@ =
+2 @@ Quem dirigiu "A Viagem de Chihiro"? @@ Hayao Miyazaki ^^ Akira Kurosawa ^^ Isao Takahata ^^ Makoto Shinkai @@ Who directed "Spirited Away"? @@ =
+3 @@ Quem dirigiu "Os Sete Samurais"? @@ Akira Kurosawa ^^ Hayao Miyazaki ^^ Yasujirō Ozu ^^ Takeshi Kitano @@ Who directed "Seven Samurai"? @@ =
+2 @@ Qual filme sul-coreano ganhou o Oscar de Melhor Filme em 2020? @@ Parasita ^^ Oldboy ^^ Invasão Zumbi ^^ Em Chamas @@ Which South Korean film won the Oscar for Best Picture in 2020? @@ Parasite ^^ Oldboy ^^ Train to Busan ^^ Burning
+2 @@ Qual festival de cinema entrega o Leão de Ouro? @@ Veneza ^^ Cannes ^^ Berlim ^^ Sundance @@ Which film festival awards the Golden Lion? @@ Venice ^^ Cannes ^^ Berlin ^^ Sundance
+2 @@ Qual festival de cinema entrega o Urso de Ouro? @@ Berlim ^^ Veneza ^^ Cannes ^^ Toronto @@ Which film festival awards the Golden Bear? @@ Berlin ^^ Venice ^^ Cannes ^^ Toronto
+2 @@ Como se chama quem escreve o roteiro de um filme? @@ Roteirista ^^ Diretor de fotografia ^^ Montador ^^ Produtor @@ What do you call the person who writes a film's script? @@ Screenwriter ^^ Cinematographer ^^ Editor ^^ Producer
+2 @@ Qual personagem diz "Ao infinito e além!"? @@ Buzz Lightyear ^^ Woody ^^ Wall-E ^^ Rex @@ Which character says "To infinity and beyond!"? @@ =
+2 @@ Em "Procurando Nemo", que tipo de peixe é o Nemo? @@ Peixe-palhaço ^^ Cirurgião-patela ^^ Baiacu ^^ Tubarão @@ In "Finding Nemo", what kind of fish is Nemo? @@ Clownfish ^^ Blue tang ^^ Pufferfish ^^ Shark
+2 @@ Qual detetive Robert Downey Jr. interpretou nos filmes de Guy Ritchie? @@ Sherlock Holmes ^^ Hercule Poirot ^^ Philip Marlowe ^^ Sam Spade @@ Which detective did Robert Downey Jr. play in Guy Ritchie's films? @@ =
+
+# base:games
+1 @@ Qual encanador é o mascote da Nintendo? @@ Mario ^^ Luigi ^^ Wario ^^ Link @@ Which plumber is Nintendo's mascot? @@ =
+1 @@ Qual é o nome do irmão de Mario? @@ Luigi ^^ Wario ^^ Toad ^^ Yoshi @@ What is the name of Mario's brother? @@ =
+2 @@ Qual princesa Mario costuma resgatar? @@ Peach ^^ Zelda ^^ Daisy ^^ Rosalina @@ Which princess does Mario usually rescue? @@ =
+2 @@ Qual é o nome do rei tartaruga, vilão dos jogos do Mario? @@ Bowser ^^ Ganon ^^ Dr. Eggman ^^ King K. Rool @@ What is the name of the turtle king who is the villain in the Mario games? @@ =
+2 @@ Qual é o principal vilão do Sonic? @@ Dr. Eggman (Robotnik) ^^ Bowser ^^ Ganondorf ^^ Dr. Wily @@ Who is Sonic's main villain? @@ =
+1 @@ Qual Pokémon elétrico é o mais famoso da franquia? @@ Pikachu ^^ Charmander ^^ Bulbasaur ^^ Squirtle @@ Which electric Pokémon is the most famous in the franchise? @@ =
+2 @@ Qual empresa criou o PlayStation? @@ Sony ^^ Nintendo ^^ Microsoft ^^ Sega @@ Which company created the PlayStation? @@ =
+2 @@ Qual empresa criou o Xbox? @@ Microsoft ^^ Sony ^^ Nintendo ^^ Atari @@ Which company created the Xbox? @@ =
+2 @@ Em que ano o primeiro PlayStation foi lançado no Japão? @@ 1994 ^^ 1990 ^^ 1998 ^^ 2000 @@ In what year was the first PlayStation released in Japan? @@ =
+2 @@ Em qual jogo de 1980 um personagem amarelo come pastilhas num labirinto? @@ Pac-Man ^^ Space Invaders ^^ Donkey Kong ^^ Frogger @@ In which 1980 game does a yellow character eat dots in a maze? @@ =
+2 @@ Em qual jogo Mario apareceu pela primeira vez, ainda como "Jumpman"? @@ Donkey Kong ^^ Super Mario Bros. ^^ Mario Kart ^^ Pac-Man @@ In which game did Mario first appear, still as "Jumpman"? @@ =
+2 @@ Qual jogo da Epic Games popularizou o battle royale com construção de estruturas? @@ Fortnite ^^ PUBG ^^ Apex Legends ^^ Free Fire @@ Which Epic Games title popularized battle royale with building structures? @@ =
+2 @@ Qual battle royale para celular, da Garena, é muito popular no Brasil? @@ Free Fire ^^ PUBG Mobile ^^ Fortnite ^^ Clash Royale @@ Which Garena mobile battle royale is very popular in Brazil? @@ =
+2 @@ Em Minecraft, qual criatura verde explode perto do jogador? @@ Creeper ^^ Zumbi ^^ Enderman ^^ Esqueleto @@ In Minecraft, which green creature explodes near the player? @@ Creeper ^^ Zombie ^^ Enderman ^^ Skeleton
+2 @@ Em Minecraft, qual destas ferramentas consegue minerar diamante? @@ Picareta de ferro ^^ Picareta de madeira ^^ Pá de ouro ^^ Machado de pedra @@ In Minecraft, which of these tools can mine diamond? @@ Iron pickaxe ^^ Wooden pickaxe ^^ Golden shovel ^^ Stone axe
+2 @@ Em qual jogo estão os personagens Steve e Alex? @@ Minecraft ^^ Terraria ^^ Roblox ^^ Fortnite @@ Which game features the characters Steve and Alex? @@ =
+2 @@ Qual jogo de futebol da EA se chamava FIFA até 2023? @@ EA Sports FC ^^ eFootball ^^ Football Manager ^^ Rocket League @@ Which EA football game was called FIFA until 2023? @@ =
+2 @@ Qual série de jogos tem o personagem Kratos? @@ God of War ^^ Devil May Cry ^^ Dark Souls ^^ Halo @@ Which game series features Kratos? @@ =
+2 @@ Qual série tem o Master Chief como protagonista? @@ Halo ^^ Gears of War ^^ Destiny ^^ Doom @@ Which series stars Master Chief? @@ =
+2 @@ Qual série de jogos se passa no reino de Hyrule? @@ The Legend of Zelda ^^ Final Fantasy ^^ Dragon Quest ^^ Kingdom Hearts @@ Which game series is set in the kingdom of Hyrule? @@ =
+2 @@ Qual estúdio criou "The Witcher 3"? @@ CD Projekt Red ^^ BioWare ^^ Bethesda ^^ Ubisoft @@ Which studio made "The Witcher 3"? @@ =
+2 @@ Qual empresa criou a série "Grand Theft Auto"? @@ Rockstar Games ^^ Ubisoft ^^ EA ^^ Activision @@ Which company created the "Grand Theft Auto" series? @@ =
+2 @@ Em qual plataforma se joga "Adopt Me!", criado por usuários? @@ Roblox ^^ Steam ^^ Minecraft ^^ Itch.io @@ On which platform is the user-made game "Adopt Me!" played? @@ =
+2 @@ Qual jogo da Riot Games tem partidas de 5 contra 5 com campeões? @@ League of Legends ^^ Dota 2 ^^ Overwatch ^^ Smite @@ Which Riot Games title has 5v5 matches with champions? @@ =
+2 @@ Qual jogo de tiro tático 5 contra 5 é da Riot Games? @@ Valorant ^^ Counter-Strike 2 ^^ Overwatch ^^ Rainbow Six Siege @@ Which 5v5 tactical shooter is made by Riot Games? @@ =
+2 @@ Qual jogo de tiro da Valve opõe terroristas e contraterroristas? @@ Counter-Strike ^^ Valorant ^^ Call of Duty ^^ Battlefield @@ Which Valve shooter pits terrorists against counter-terrorists? @@ =
+2 @@ Qual portátil da Nintendo foi lançado em 1989? @@ Game Boy ^^ Nintendo DS ^^ PSP ^^ Game Gear @@ Which Nintendo handheld was released in 1989? @@ =
+2 @@ Qual console da Nintendo, de 2017, funciona como portátil e de mesa? @@ Nintendo Switch ^^ Wii U ^^ Nintendo 3DS ^^ GameCube @@ Which 2017 Nintendo console works both handheld and docked? @@ =
+3 @@ Qual foi o primeiro console de videogame doméstico comercial (1972)? @@ Magnavox Odyssey ^^ Atari 2600 ^^ ColecoVision ^^ Intellivision @@ What was the first commercial home video game console (1972)? @@ =
+2 @@ Qual jogo da Atari, de 1972, simulava tênis de mesa? @@ Pong ^^ Breakout ^^ Asteroids ^^ Tennis for Two @@ Which 1972 Atari game simulated table tennis? @@ =
+2 @@ Qual empresa brasileira fabricou os consoles da Sega no Brasil? @@ Tectoy ^^ Gradiente ^^ Positivo ^^ Intelbras @@ Which Brazilian company made Sega consoles in Brazil? @@ =
+2 @@ Qual personagem da Capcom é um robô azul que copia os poderes dos chefes? @@ Mega Man ^^ Sonic ^^ Samus ^^ Kirby @@ Which Capcom character is a blue robot that copies bosses' powers? @@ =
+2 @@ Qual personagem rosa da Nintendo engole inimigos e copia seus poderes? @@ Kirby ^^ Jigglypuff ^^ Yoshi ^^ Peach @@ Which pink Nintendo character swallows enemies and copies their powers? @@ =
+2 @@ Em "Street Fighter", qual lutador é famoso pelo golpe "Hadouken"? @@ Ryu ^^ Chun-Li ^^ Blanka ^^ Guile @@ In "Street Fighter", which fighter is famous for the "Hadouken"? @@ =
+2 @@ Qual lutador verde de "Street Fighter II" é brasileiro? @@ Blanka ^^ Dhalsim ^^ Zangief ^^ E. Honda @@ Which green "Street Fighter II" fighter is Brazilian? @@ =
+2 @@ Qual série de terror da Capcom tem zumbis em Raccoon City? @@ Resident Evil ^^ Silent Hill ^^ Dead Space ^^ The Last of Us @@ Which Capcom horror series has zombies in Raccoon City? @@ =
+2 @@ Qual jogo de 2013 da Naughty Dog acompanha Joel e Ellie? @@ The Last of Us ^^ Uncharted ^^ Days Gone ^^ Death Stranding @@ Which 2013 Naughty Dog game follows Joel and Ellie? @@ =
+2 @@ O que significa a sigla RPG? @@ Role-Playing Game ^^ Real Player Game ^^ Rapid Play Game ^^ Random Puzzle Game @@ What does RPG stand for? @@ =
+2 @@ Qual sigla designa jogos online com milhares de jogadores ao mesmo tempo? @@ MMO ^^ FPS ^^ RTS ^^ NPC @@ Which acronym describes online games with thousands of simultaneous players? @@ =
+2 @@ Em jogos, o que é um NPC? @@ Um personagem não controlado pelo jogador ^^ Um tipo de chefe ^^ Um item raro ^^ Um modo multijogador @@ In games, what is an NPC? @@ A character not controlled by the player ^^ A type of boss ^^ A rare item ^^ A multiplayer mode
+2 @@ Como gênero de jogo, o que significa FPS? @@ Tiro em primeira pessoa ^^ Estratégia em tempo real ^^ Plataforma 2D ^^ Corrida @@ As a game genre, what does FPS mean? @@ First-person shooter ^^ Real-time strategy ^^ 2D platformer ^^ Racing
+2 @@ Qual jogo de dança da Ubisoft é famoso em festas? @@ Just Dance ^^ Guitar Hero ^^ Dance Dance Revolution ^^ Beat Saber @@ Which Ubisoft dance game is famous at parties? @@ =
+3 @@ Qual criador japonês é responsável por Mario e Zelda? @@ Shigeru Miyamoto ^^ Hideo Kojima ^^ Satoru Iwata ^^ Yuji Naka @@ Which Japanese creator is behind Mario and Zelda? @@ =
+3 @@ Quem criou a série "Metal Gear"? @@ Hideo Kojima ^^ Shigeru Miyamoto ^^ Hironobu Sakaguchi ^^ Tetsuya Nomura @@ Who created the "Metal Gear" series? @@ =
+2 @@ Em "Among Us", como são chamados os jogadores que sabotam a nave? @@ Impostores ^^ Tripulantes ^^ Fantasmas ^^ Traidores @@ In "Among Us", what are the players who sabotage the ship called? @@ Impostors ^^ Crewmates ^^ Ghosts ^^ Traitors
+2 @@ Qual jogo de fazenda de 2016 foi criado por uma única pessoa (ConcernedApe)? @@ Stardew Valley ^^ Harvest Moon ^^ FarmVille ^^ Animal Crossing @@ Which 2016 farming game was made by a single person (ConcernedApe)? @@ =
+
+# base:sports
+1 @@ Quantas Copas do Mundo de futebol masculino o Brasil já ganhou? @@ 5 ^^ 4 ^^ 3 ^^ 6 @@ How many men's football World Cups has Brazil won? @@ =
+2 @@ Em que ano o Brasil ganhou sua primeira Copa do Mundo? @@ 1958 ^^ 1950 ^^ 1962 ^^ 1970 @@ In what year did Brazil win its first World Cup? @@ =
+2 @@ Qual país sediou a Copa do Mundo de 2014? @@ Brasil ^^ Rússia ^^ Alemanha ^^ África do Sul @@ Which country hosted the 2014 World Cup? @@ Brazil ^^ Russia ^^ Germany ^^ South Africa
+2 @@ Qual seleção ganhou a Copa do Mundo de 2022? @@ Argentina ^^ França ^^ Brasil ^^ Croácia @@ Which team won the 2022 World Cup? @@ Argentina ^^ France ^^ Brazil ^^ Croatia
+1 @@ Qual jogador brasileiro é chamado de "Rei do Futebol"? @@ Pelé ^^ Garrincha ^^ Zico ^^ Ronaldo @@ Which Brazilian player is called the "King of Football"? @@ =
+2 @@ Quantos jogadores de cada time ficam em quadra no basquete? @@ 5 ^^ 6 ^^ 7 ^^ 4 @@ How many players per team are on the court in basketball? @@ =
+2 @@ Quantos jogadores de cada time ficam em quadra no vôlei? @@ 6 ^^ 5 ^^ 7 ^^ 4 @@ How many players per team are on the court in volleyball? @@ =
+2 @@ Quantos pontos vale uma cesta feita de fora da linha de três? @@ 3 ^^ 2 ^^ 1 ^^ 4 @@ How many points is a basket from beyond the three-point line worth? @@ =
+2 @@ Numa partida de vôlei em melhor de cinco, quantos sets é preciso vencer? @@ 3 ^^ 2 ^^ 4 ^^ 5 @@ In a best-of-five volleyball match, how many sets must you win? @@ =
+2 @@ Qual piloto brasileiro foi tricampeão da Fórmula 1 e morreu em 1994? @@ Ayrton Senna ^^ Nelson Piquet ^^ Emerson Fittipaldi ^^ Rubens Barrichello @@ Which Brazilian driver was a three-time Formula 1 champion and died in 1994? @@ =
+2 @@ Quantos títulos mundiais de Fórmula 1 Lewis Hamilton tem (até 2024)? @@ 7 ^^ 5 ^^ 6 ^^ 8 @@ How many Formula 1 world titles does Lewis Hamilton have (as of 2024)? @@ =
+2 @@ Qual atleta jamaicano tem o recorde mundial dos 100 metros rasos? @@ Usain Bolt ^^ Carl Lewis ^^ Tyson Gay ^^ Yohan Blake @@ Which Jamaican athlete holds the 100 m world record? @@ =
+2 @@ Qual nadador americano tem mais medalhas de ouro olímpicas? @@ Michael Phelps ^^ Mark Spitz ^^ Ryan Lochte ^^ Caeleb Dressel @@ Which American swimmer has the most Olympic gold medals? @@ =
+1 @@ Quantos anéis tem o símbolo olímpico? @@ 5 ^^ 4 ^^ 6 ^^ 7 @@ How many rings does the Olympic symbol have? @@ =
+2 @@ Em qual cidade foram os Jogos Olímpicos de 2016? @@ Rio de Janeiro ^^ Londres ^^ Tóquio ^^ Pequim @@ In which city were the 2016 Olympic Games held? @@ Rio de Janeiro ^^ London ^^ Tokyo ^^ Beijing
+2 @@ De quantos em quantos anos acontecem os Jogos Olímpicos de Verão? @@ 4 ^^ 2 ^^ 3 ^^ 5 @@ How often are the Summer Olympic Games held, in years? @@ =
+2 @@ Qual esporte é disputado no torneio de Wimbledon? @@ Tênis ^^ Golfe ^^ Críquete ^^ Rúgbi @@ Which sport is played at Wimbledon? @@ Tennis ^^ Golf ^^ Cricket ^^ Rugby
+2 @@ Qual tenista brasileiro foi número 1 do mundo e venceu Roland Garros três vezes? @@ Gustavo Kuerten (Guga) ^^ Fernando Meligeni ^^ Thomaz Bellucci ^^ João Fonseca @@ Which Brazilian tennis player was world No. 1 and won Roland Garros three times? @@ =
+2 @@ Em qual Grand Slam de tênis a quadra é de saibro? @@ Roland Garros ^^ Wimbledon ^^ US Open ^^ Australian Open @@ Which tennis Grand Slam is played on clay? @@ =
+2 @@ Quantos jogadores de cada time ficam em quadra no futsal? @@ 5 ^^ 6 ^^ 7 ^^ 4 @@ How many players per team are on the court in futsal? @@ =
+2 @@ Quanto dura uma partida de futebol profissional, sem acréscimos? @@ 90 minutos ^^ 80 minutos ^^ 100 minutos ^^ 60 minutos @@ How long does a professional football match last, without stoppage time? @@ 90 minutes ^^ 80 minutes ^^ 100 minutes ^^ 60 minutes
+2 @@ No futebol, quantos cartões amarelos no mesmo jogo resultam em expulsão? @@ 2 ^^ 3 ^^ 1 ^^ 4 @@ In football, how many yellow cards in the same match lead to a sending-off? @@ =
+2 @@ Qual é a distância de uma maratona? @@ 42,195 km ^^ 40 km ^^ 21,097 km ^^ 50 km @@ What is the distance of a marathon? @@ 42.195 km ^^ 40 km ^^ 21.097 km ^^ 50 km
+2 @@ Em qual destes esportes existe o "strike"? @@ Boliche ^^ Natação ^^ Golfe ^^ Esgrima @@ In which of these sports is there a "strike"? @@ Bowling ^^ Swimming ^^ Golf ^^ Fencing
+3 @@ No golfe, terminar um buraco com uma tacada abaixo do par é um... @@ Birdie ^^ Eagle ^^ Bogey ^^ Albatross @@ In golf, finishing a hole one stroke under par is a... @@ =
+2 @@ Qual arte marcial brasileira mistura luta, dança e música? @@ Capoeira ^^ Jiu-jítsu ^^ Judô ^^ Muay thai @@ Which Brazilian martial art mixes fighting, dance and music? @@ Capoeira ^^ Jiu-jitsu ^^ Judo ^^ Muay Thai
+2 @@ De qual país vem o judô? @@ Japão ^^ China ^^ Coreia do Sul ^^ Tailândia @@ Which country does judo come from? @@ Japan ^^ China ^^ South Korea ^^ Thailand
+2 @@ Qual país criou o taekwondo? @@ Coreia do Sul ^^ Japão ^^ China ^^ Vietnã @@ Which country created taekwondo? @@ South Korea ^^ Japan ^^ China ^^ Vietnam
+2 @@ O Super Bowl é a final de qual esporte? @@ Futebol americano ^^ Beisebol ^^ Basquete ^^ Hóquei no gelo @@ The Super Bowl is the final of which sport? @@ American football ^^ Baseball ^^ Basketball ^^ Ice hockey
+2 @@ Qual é a principal liga de basquete profissional dos Estados Unidos? @@ NBA ^^ NFL ^^ MLB ^^ NHL @@ What is the top professional basketball league in the United States? @@ =
+2 @@ Qual jogador da NBA é conhecido como "King James"? @@ LeBron James ^^ Michael Jordan ^^ Kobe Bryant ^^ Stephen Curry @@ Which NBA player is known as "King James"? @@ =
+2 @@ Qual jogador argentino ganhou oito Bolas de Ouro? @@ Lionel Messi ^^ Diego Maradona ^^ Gabriel Batistuta ^^ Ángel Di María @@ Which Argentine player has won eight Ballon d'Or awards? @@ =
+2 @@ Qual jogador português é o maior artilheiro da história das seleções? @@ Cristiano Ronaldo ^^ Eusébio ^^ Luís Figo ^^ Bruno Fernandes @@ Which Portuguese player is the all-time top scorer in international football? @@ =
+2 @@ Qual brasileira foi eleita seis vezes a melhor jogadora do mundo pela FIFA? @@ Marta ^^ Formiga ^^ Cristiane ^^ Debinha @@ Which Brazilian was named FIFA World Player of the Year six times? @@ =
+2 @@ Qual ginasta brasileira ganhou ouro olímpico no salto em Tóquio 2020? @@ Rebeca Andrade ^^ Daiane dos Santos ^^ Flávia Saraiva ^^ Jade Barbosa @@ Which Brazilian gymnast won Olympic gold on vault at Tokyo 2020? @@ =
+2 @@ Qual skatista brasileira ganhou prata em Tóquio 2020, com 13 anos? @@ Rayssa Leal ^^ Pâmela Rosa ^^ Letícia Bufoni ^^ Dora Varella @@ Which Brazilian skateboarder won silver at Tokyo 2020, aged 13? @@ =
+3 @@ Qual surfista foi o primeiro brasileiro campeão mundial, em 2014? @@ Gabriel Medina ^^ Ítalo Ferreira ^^ Filipe Toledo ^^ Adriano de Souza @@ Which surfer became Brazil's first world champion, in 2014? @@ =
+2 @@ Quantos pontos vale um touchdown no futebol americano? @@ 6 ^^ 7 ^^ 3 ^^ 2 @@ How many points is a touchdown worth in American football? @@ =
+2 @@ Quantos jogadores de cada time ficam em quadra no vôlei de praia? @@ 2 ^^ 3 ^^ 4 ^^ 6 @@ How many players per team are on court in beach volleyball? @@ =
+1 @@ Em qual esporte existem "escanteio" e "impedimento"? @@ Futebol ^^ Basquete ^^ Vôlei ^^ Tênis @@ In which sport are there "corner kicks" and "offside"? @@ Football (soccer) ^^ Basketball ^^ Volleyball ^^ Tennis
+2 @@ Qual é a mais famosa corrida de ciclismo, disputada na França? @@ Tour de France ^^ Giro d'Italia ^^ Vuelta a España ^^ Paris-Roubaix @@ What is the most famous cycling race, held in France? @@ =
+3 @@ Qual seleção ganhou a primeira Copa do Mundo, em 1930? @@ Uruguai ^^ Argentina ^^ Brasil ^^ Itália @@ Which team won the first World Cup, in 1930? @@ Uruguay ^^ Argentina ^^ Brazil ^^ Italy
+2 @@ Como ficou conhecida a derrota do Brasil para o Uruguai na final da Copa de 1950? @@ Maracanaço ^^ Mineiraço ^^ Tragédia do Sarriá ^^ Batalha de Berna @@ What is Brazil's 1950 World Cup final loss to Uruguay known as? @@ Maracanazo ^^ Mineirazo ^^ Sarriá Tragedy ^^ Battle of Bern
+2 @@ Qual foi o placar de Brasil x Alemanha na semifinal da Copa de 2014? @@ 1 a 7 ^^ 0 a 3 ^^ 2 a 5 ^^ 1 a 4 @@ What was the score of Brazil vs Germany in the 2014 World Cup semifinal? @@ 1–7 ^^ 0–3 ^^ 2–5 ^^ 1–4
+2 @@ No xadrez, qual peça se move em "L"? @@ Cavalo ^^ Bispo ^^ Torre ^^ Dama @@ In chess, which piece moves in an "L"? @@ Knight ^^ Bishop ^^ Rook ^^ Queen
+2 @@ No xadrez, como se chama o lance que ataca o rei sem que ele tenha como escapar? @@ Xeque-mate ^^ Roque ^^ En passant ^^ Promoção @@ In chess, what is the move that attacks the king with no way to escape called? @@ Checkmate ^^ Castling ^^ En passant ^^ Promotion
+3 @@ Qual clube é o maior campeão da Copa Libertadores? @@ Independiente ^^ Boca Juniors ^^ River Plate ^^ Peñarol @@ Which club has won the Copa Libertadores the most times? @@ =

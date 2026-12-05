@@ -1,0 +1,351 @@
+[
+	{
+		"id": "base:poison",
+		"kind": "dot",
+		"element": "wood",
+		"color": "#8bd450",
+		"tick": "turn_start",
+		"damage_per_stack": 1,
+		"blockable": false,
+		"decay": {
+			"when": "turn_start",
+			"mode": "one"
+		}
+	},
+	{
+		"id": "base:weak",
+		"kind": "debuff",
+		"color": "#b0a0ff",
+		"decay": {
+			"when": "turn_end",
+			"mode": "one"
+		},
+		"modifiers": {
+			"damage_dealt_mult": 0.75
+		}
+	},
+	{
+		"id": "base:vulnerable",
+		"kind": "debuff",
+		"color": "#ff8a5c",
+		"decay": {
+			"when": "turn_end",
+			"mode": "one"
+		},
+		"modifiers": {
+			"damage_taken_mult": 1.5
+		}
+	},
+	{
+		"id": "base:strength",
+		"kind": "buff",
+		"color": "#ffd166",
+		"decay": {
+			"when": "turn_end",
+			"mode": "all"
+		},
+		"modifiers": {
+			"damage_dealt_per_stack": 1
+		}
+	},
+	{
+		"id": "base:fury",
+		"kind": "buff",
+		"color": "#ff5252",
+		"overrides": {
+			"base:strength": {
+				"decay": {
+					"when": "turn_end",
+					"mode": "one"
+				}
+			}
+		}
+	},
+	{
+		"id": "base:fortified",
+		"kind": "buff",
+		"element": "earth",
+		"color": "#c2a35a",
+		"decay": {
+			"when": "turn_start",
+			"mode": "one"
+		},
+		"overrides": {
+			"block": {
+				"keep": 0.5
+			}
+		}
+	},
+	{
+		"id": "base:burn",
+		"kind": "dot",
+		"element": "fire",
+		"color": "#ff7043",
+		"tick": "turn_end",
+		"damage_per_stack": 1,
+		"blockable": true,
+		"decay": {
+			"when": "turn_end",
+			"mode": "all"
+		}
+	},
+	{
+		"id": "base:bleed",
+		"kind": "dot",
+		"element": "metal",
+		"color": "#e53935",
+		"tick": "on_act",
+		"damage_per_stack": 1,
+		"blockable": false,
+		"decay": {
+			"when": "on_act",
+			"mode": "half"
+		}
+	},
+	{
+		"id": "base:crush",
+		"kind": "dot",
+		"element": "earth",
+		"color": "#a1887f",
+		"applies_to": "everyone",
+		"tick": "turn_end",
+		"damage_per_stack": 1,
+		"blockable": true
+	},
+	{
+		"id": "base:current",
+		"kind": "dot",
+		"element": "water",
+		"color": "#4fc3f7",
+		"tick": "turn_end",
+		"damage_per_stack": 1,
+		"blockable": false,
+		"spread": {
+			"fraction": 0.5,
+			"to": "one_other"
+		},
+		"decay": {
+			"when": "turn_end",
+			"mode": "half"
+		}
+	},
+	{
+		"id": "base:ember",
+		"kind": "dot",
+		"color": "#ffab40",
+		"fusion": {
+			"of": [
+				"base:poison",
+				"base:burn"
+			]
+		},
+		"tick": "turn_end",
+		"damage_per_stack": 2,
+		"blockable": true,
+		"heal_removes": true,
+		"decay": {
+			"when": "turn_end",
+			"mode": "one"
+		}
+	},
+	{
+		"id": "base:magma",
+		"kind": "dot",
+		"color": "#ff3d00",
+		"fusion": {
+			"of": [
+				"base:burn",
+				"base:crush"
+			]
+		},
+		"tick": "turn_end",
+		"damage_per_stack": 1,
+		"blockable": true,
+		"spread": {
+			"status": "base:burn",
+			"fraction": 0.5,
+			"to": "all_others"
+		},
+		"decay": {
+			"when": "turn_end",
+			"mode": "all"
+		}
+	},
+	{
+		"id": "base:shatter",
+		"kind": "dot",
+		"color": "#bcaaa4",
+		"fusion": {
+			"of": [
+				"base:crush",
+				"base:bleed"
+			]
+		},
+		"block_breaker": true,
+		"damage_per_stack": 1
+	},
+	{
+		"id": "base:hemorrhage",
+		"kind": "dot",
+		"color": "#b71c1c",
+		"fusion": {
+			"of": [
+				"base:bleed",
+				"base:current"
+			]
+		},
+		"tick": "on_act",
+		"damage_per_stack": 1,
+		"blockable": false,
+		"splash": 0.5,
+		"decay": {
+			"when": "on_act",
+			"mode": "one"
+		}
+	},
+	{
+		"id": "base:dew",
+		"kind": "dot",
+		"color": "#80cbc4",
+		"fusion": {
+			"of": [
+				"base:current",
+				"base:poison"
+			]
+		},
+		"tick": "on_correct",
+		"damage_per_stack": 1,
+		"blockable": false,
+		"lifesteal": 0.5,
+		"decay": [
+			{
+				"when": "on_correct",
+				"mode": "one"
+			},
+			{
+				"when": "on_wrong",
+				"mode": "half"
+			}
+		]
+	},
+	{
+		"id": "base:momentum",
+		"kind": "buff",
+		"element": "fire",
+		"color": "#ffb74d",
+		"modifiers": {
+			"energy_per_stack": -1
+		},
+		"decay": {
+			"when": "turn_start",
+			"mode": "all"
+		}
+	},
+	{
+		"id": "base:melted",
+		"kind": "debuff",
+		"element": "fire",
+		"color": "#ff8a65",
+		"modifiers": {
+			"block_gain_mult": 0.5
+		},
+		"decay": {
+			"when": "turn_end",
+			"mode": "one"
+		}
+	},
+	{
+		"id": "base:growth",
+		"kind": "buff",
+		"element": "wood",
+		"color": "#9ccc65",
+		"grants": {
+			"status": "base:strength",
+			"per_stack": 0.5,
+			"when": "turn_start"
+		}
+	},
+	{
+		"id": "base:entangled",
+		"kind": "debuff",
+		"element": "wood",
+		"color": "#689f38",
+		"modifiers": {
+			"damage_dealt_per_stack": -1
+		},
+		"decay": {
+			"when": "on_hit_dealt",
+			"mode": "one"
+		}
+	},
+	{
+		"id": "base:buried",
+		"kind": "debuff",
+		"element": "earth",
+		"color": "#8d6e63",
+		"tick_bonus": {
+			"status": "base:crush",
+			"per_stack": 1
+		},
+		"decay": {
+			"when": "turn_end",
+			"mode": "one"
+		}
+	},
+	{
+		"id": "base:precision",
+		"kind": "buff",
+		"element": "metal",
+		"color": "#cfd8dc",
+		"modifiers": {
+			"damage_dealt_mult": 2.0
+		},
+		"decay": {
+			"when": "on_attack",
+			"mode": "one"
+		}
+	},
+	{
+		"id": "base:marked",
+		"kind": "debuff",
+		"element": "metal",
+		"color": "#eceff1",
+		"modifiers": {
+			"damage_taken_per_stack": 3
+		},
+		"decay": {
+			"when": "on_hit_taken",
+			"mode": "all"
+		}
+	},
+	{
+		"id": "base:flow",
+		"kind": "buff",
+		"element": "water",
+		"color": "#81d4fa",
+		"modifiers": {
+			"damage_dealt_pct_per_stack": 0.05
+		},
+		"grows": {
+			"amount": 1,
+			"when": "on_correct"
+		},
+		"decay": {
+			"when": "on_wrong",
+			"mode": "half"
+		}
+	},
+	{
+		"id": "base:erosion",
+		"kind": "debuff",
+		"element": "water",
+		"color": "#4dd0e1",
+		"modifiers": {
+			"erosion_per_stack": 1
+		},
+		"decay": {
+			"when": "turn_end",
+			"mode": "all"
+		}
+	}
+]

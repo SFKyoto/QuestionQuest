@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bj8beqb04f2bs"
+path="res://.godot/imported/sfx_exp_shortest_hard10.wav-e5c68bba67c533e274dd7cf8d68ec618.sample"
+
+[deps]
+
+source_file="res://content/base/audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Explosions/Shortest/sfx_exp_shortest_hard10.wav"
+dest_files=["res://.godot/imported/sfx_exp_shortest_hard10.wav-e5c68bba67c533e274dd7cf8d68ec618.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

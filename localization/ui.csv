@@ -1,0 +1,290 @@
+keys,pt_BR,en
+ui.topics.subtitle,"Escolha o que cada elemento pergunta: um tema inteiro, um subtema ou um tema personalizado.","Choose what each element asks: a whole theme, a subtheme or a custom theme."
+ui.topics.elements,Elementos,Elements
+ui.topics.custom_title,Criar tema personalizado,Create custom theme
+ui.topics.custom_placeholder,Nome do tema (ex.: Banco de Dados),Theme name (e.g. Databases)
+ui.topics.create,Criar tema com os subtemas marcados,Create theme from checked subthemes
+ui.topics.custom,Personalizados,Custom
+ui.topics.questions,%d perguntas,%d questions
+ui.topics.need_name,Dê um nome ao tema e marque pelo menos um subtema.,Name the theme and check at least one subtheme.
+ui.topics.info,%d perguntas carregadas · %d avisos (aba Saída),%d questions loaded · %d warnings (Output tab)
+ui.common.delete,Excluir,Delete
+ui.item.gem,Gema,Gem
+ui.item.disabled,Desativado: %s,Disabled: %s
+ui.item.reason.loose_gem,gema fora de um socket (○),gem outside a socket (○)
+ui.item.cards,Cartas:,Cards:
+ui.item.sockets,Sockets %d/%d,Sockets %d/%d
+stat.power,Poder,Power
+stat.max_hp,Vida máx.,Max HP
+stat.armor,Armadura,Armor
+stat.max_combo,Combo máx.,Max combo
+ui.backpack.header,Vida %d/%d · Armadura %d · Combo máx. %d · Ouro %d · Zona %d de %d · Andar %d de %d,HP %d/%d · Armor %d · Max combo %d · Gold %d · Zone %d of %d · Floor %d of %d
+ui.backpack.hint,"Arraste ou clique para pegar/soltar · R: girar · Botão direito: mochila ↔ chão · Na mochila, soltar sobre um item troca de lugar · Gema: solte num socket (○) ou guarde · B: fechar","Drag, or click to pick up/drop · R: rotate · Right click: backpack ↔ floor · In the backpack, dropping on an item swaps them · Gem: drop on a socket (○) or store it · B: close"
+ui.backpack.deck,Deck (%d cartas): %s,Deck (%d cards): %s
+ui.card.damage,Dano,Damage
+ui.card.block,Bloqueio,Block
+ui.card.heal,Cura,Heal
+ui.card.cost,custo %d,cost %d
+stat.energy,Energia,Energy
+battle.log.enemy,%s: %d de dano (%d bloqueado),%s: %d damage (%d blocked)
+battle.log.hit,"%s acertou: %d dano, %d bloqueio, %d cura","%s hit: %d damage, %d block, %d heal"
+battle.log.miss,"%s errou: %d dano, %d bloqueio, %d cura","%s missed: %d damage, %d block, %d heal"
+battle.log.calc,"  Conta de %s: %s = %d × %s = %d","  %s math: %s = %d × %s = %d"
+battle.calc.power,poder,power
+battle.calc.combo,combo,combo
+battle.calc.cycle,ciclo,cycle
+battle.calc.question,pergunta ★%d,question ★%d
+ui.battle.top,Turno %d · Energia %d/%d · Combo %d/%d · Compra %d · Descarte %d,Turn %d · Energy %d/%d · Combo %d/%d · Draw %d · Discard %d
+ui.battle.cycle,Ciclo: jogue %s para +25%%,Cycle: play %s for +25%%
+ui.battle.end_turn,Encerrar turno,End turn
+ui.battle.you,Você,You
+ui.battle.hp,Vida %d/%d,HP %d/%d
+ui.battle.block,Bloqueio %d,Block %d
+ui.battle.intent,Intenção: %s,Intent: %s
+ui.intent.attack,Ataque %d,Attack %d
+ui.intent.block,Bloqueio %d,Block %d
+ui.intent.heal,Cura %d,Heal %d
+ui.card.target_enemy,Alvo: inimigo,Target: enemy
+ui.card.target_self,Alvo: você,Target: you
+ui.question.continue,Continuar,Continue
+ui.question.correct,Acertou!,Correct!
+ui.question.wrong,Errou! Resposta: %s,Wrong! Answer: %s
+ui.question.new,Pergunta nova,New question
+ui.question.history,Acertou %d de %d,Right %d of %d
+ui.battle.won,Vitória! +%d de vida. %d moedas caíram no chão.,Victory! +%d HP. %d coins dropped on the floor.
+ui.battle.won_run,Vitória! Run completa.,Victory! Run complete.
+ui.battle.lost,"Derrota na zona %d de %d, andar %d de %d.","Defeated in zone %d of %d, floor %d of %d."
+ui.battle.to_start,Voltar ao menu,Back to menu
+ui.battle.no_question,Nenhuma pergunta disponível (veja a aba Saída).,No question available (see Output tab).
+ui.topics.open_mods,Abrir pasta de mods,Open mods folder
+ui.menu.start,Começar jogo,Start Game
+ui.menu.themes,Mudar temas,Change Themes
+ui.menu.options,Opções,Options
+ui.menu.quit,Sair,Quit
+ui.options.language,Idioma,Language
+ui.common.back,Voltar,Back
+ui.enemy.miniboss,★ Semiboss,★ Mini-boss
+ui.enemy.elite,◆ Elite,◆ Elite
+ui.enemy.boss,☠ Chefe,☠ Boss
+ui.map.world_title,Mapa global,World map
+ui.map.zone_title,Mapa da zona,Zone map
+ui.map.status,Vida %d/%d · Ouro %d · Zonas concluídas: %d de %d · Escolha a próxima zona,HP %d/%d · Gold %d · Zones cleared: %d of %d · Choose the next zone
+ui.map.zone_info,Zona %d de %d · %s · Vida %d/%d · Ouro %d · Escolha o próximo nó,Zone %d of %d · %s · HP %d/%d · Gold %d · Choose the next node
+ui.map.zone,Zona %d,Zone %d
+ui.map.end_miniboss,Semiboss + tesouro,Mini-boss + treasure
+ui.map.end_boss,Chefe,Boss
+ui.map.miniboss,★ Semiboss,★ Mini-boss
+ui.map.elite,◆ Elite (opcional),◆ Elite (optional)
+ui.map.boss,☠ Chefe,☠ Boss
+ui.map.rest,☾ Descanso,☾ Rest
+ui.map.shop,$ Loja,$ Shop
+ui.rest.title,Descanso,Rest
+ui.rest.info,Vida %d/%d · Escolha uma opção,HP %d/%d · Choose one option
+ui.rest.heal,Descansar: recuperar %d de vida,Rest: recover %d HP
+ui.rest.train,Treinar: +%d de vida máxima,Train: +%d max HP
+ui.shop.title,Loja,Shop
+ui.shop.info,Ouro %d · Vida %d/%d · Itens comprados vão para o chão,Gold %d · HP %d/%d · Bought items go to the floor
+ui.shop.stock,À venda,For sale
+ui.shop.sell_title,Vender (itens no chão),Sell (items on the floor)
+ui.shop.buy,%s — %d de ouro,%s — %d gold
+ui.shop.sold,%s — vendido,%s — sold
+ui.shop.sell,%s — vender por %d,%s — sell for %d
+ui.shop.heal,Curativo: +%d de vida por %d de ouro,Bandage: +%d HP for %d gold
+ui.shop.leave,Sair da loja,Leave shop
+ui.shop.nothing_to_sell,Nada no chão para vender.,Nothing on the floor to sell.
+ui.shop.expand,Aumentar mochila para %d×%d — %d de ouro,Expand backpack to %d×%d — %d gold
+ui.shop.expand_max,Mochila no tamanho máximo (%d×%d),Backpack at maximum size (%d×%d)
+ui.shop.remove_gem,Tirar %s de %s — %d de ouro (a gema é destruída),Remove %s from %s — %d gold (the gem is destroyed)
+ui.rest.remove_gem,Tirar %s de %s (a gema é destruída e você não cura),Remove %s from %s (the gem is destroyed and you don't heal)
+ui.backpack.open,Mochila (B),Backpack (B)
+ui.backpack.bag,Mochila,Backpack
+ui.backpack.floor,Chão (some quando você anda),Floor (vanishes when you move on)
+ui.backpack.close,Fechar,Close
+ui.backpack.read_only,Durante a batalha a mochila é só para consulta.,During battle the backpack is view-only.
+ui.map.need_deck,Monte um deck com pelo menos %d cartas na mochila antes de lutar.,Build a deck with at least %d cards in your backpack before fighting.
+ui.battle.to_reward,Escolher recompensa,Choose reward
+ui.reward.title,Escolha,Choice
+ui.reward.pick,"Escolha até %d de %d: arraste para a mochila (%d de %d pegas). Solto fora, volta para o lugar.","Pick up to %d of %d: drag into the backpack (%d of %d taken). Dropped elsewhere, it flies back."
+ui.reward.done,Escolha confirmada.,Choice confirmed.
+ui.reward.continue,Continuar,Continue
+ui.item.from_neighbors,+%d dos vizinhos,+%d from neighbors
+ui.item.wuxing_feeds,Wu Xing %+d: %s alimenta %s,Wu Xing %+d: %s feeds %s
+ui.item.wuxing_overcomes,Wu Xing %+d: %s controla %s,Wu Xing %+d: %s overcomes %s
+ui.item.reaches,agora: %d vizinho(s),now: %d neighbor(s)
+ui.backpack.preview,Se colocar aqui:,If placed here:
+ui.map.level,Nível %d,Level %d
+ui.map.level_info,Nível %d · inimigos com +%d%% de vida e +%d%% de dano,Level %d · enemies with +%d%% HP and +%d%% damage
+ui.map.floor,Andar %d,Floor %d
+ui.map.floor_end,Fim,End
+ui.float.block,+%d escudo,+%d shield
+ui.card.poison,Veneno,Poison
+ui.card.weak,Fraco,Weak
+ui.card.vulnerable,Vulnerável,Vulnerable
+ui.card.strength,Força,Strength
+ui.card.draw,Compra,Draw
+ui.card.energy,Energia,Energy
+ui.card.all_enemies,Área,All enemies
+ui.card.pierce,Perfura,Pierce
+ui.card.splash,Splash %d%%,Splash %d%%
+ui.card.splash_name,Splash,Splash
+ui.card.hits_name,Golpes,Hits
+keyword.all_enemies.desc,Acerta todos os inimigos.,Hits every enemy.
+keyword.pierce.desc,O dano ignora o bloqueio do alvo.,The damage ignores the target's block.
+keyword.splash.desc,Os outros inimigos levam essa parte do dano do golpe.,The other enemies take that share of the hit's damage.
+keyword.hits.desc,O dano acontece várias vezes (cada golpe passa pelo bloqueio).,The damage happens several times (each hit goes through block).
+ui.intent.status,%s %d,%s %d
+ui.intent.buff,%s +%d,%s +%d
+battle.log.status,%s sofre %d de %s,%s takes %d %s damage
+ui.card.self,Em você: %s,On you: %s
+ui.item.relic,Relíquia · %s,Relic · %s
+ui.map.shop_mixed,$ Loja,$ Shop
+ui.map.shop_equipment,$ Loja de equipamentos,$ Equipment shop
+ui.map.shop_gems,$ Loja de gemas,$ Gem shop
+ui.map.shop_relics,$ Loja de relíquias,$ Relic shop
+ui.shop.title_mixed,Loja,Shop
+ui.shop.title_equipment,Loja de equipamentos,Equipment shop
+ui.shop.title_gems,Loja de gemas,Gem shop
+ui.shop.title_relics,Loja de relíquias,Relic shop
+ui.builds.title,Escolha sua build,Choose your build
+ui.builds.start,Começar,Start
+ui.builds.back,Voltar,Back
+ui.builds.items,Itens:,Items:
+ui.builds.relic,Relíquia: %s,Relic: %s
+ui.builds.locked,Bloqueada,Locked
+ui.unlock.best_zone,Chegue à zona %d,Reach zone %d
+ui.unlock.minibosses,Derrote %d semiboss,Defeat %d mini-boss
+ui.unlock.elites,Derrote %d elites,Defeat %d elites
+ui.unlock.bosses,Derrote %d chefe,Defeat %d boss
+ui.unlock.wins,Vença %d run,Win %d run
+ui.unlock.runs,Jogue %d runs,Play %d runs
+ui.unlock.fights,Vença %d lutas,Win %d fights
+ui.shop.price,Preço: %d de ouro,Price: %d gold
+ui.shop.no_gold,Ouro insuficiente,Not enough gold
+ui.shop.sell_hint,Soltar aqui vende por %d de ouro,Drop here to sell for %d gold
+ui.shop.how,"Arraste da loja para a mochila para comprar (ou botão direito) · solte um item seu na loja para vender","Drag from the shop into the backpack to buy (or right-click) · drop one of your items on the shop to sell"
+ui.reward.confirm,Confirmar escolha (%d/%d),Confirm choice (%d/%d)
+ui.reward.full,Não dá para pegar mais itens,Can't take more items
+ui.reward.no_room,Não cabe na mochila,Doesn't fit in the backpack
+ui.reward.option,Opção: arraste para a mochila,Option: drag into the backpack
+ui.offer.goes_back,Solto fora da mochila: volta para o lugar,Dropped outside the backpack: flies back
+ui.backpack.deck_title,Deck (%d cartas),Deck (%d cards)
+ui.options.pixel_art,Arte pixelada,Pixel art
+ui.options.pixel_size,Tamanho do pixel,Pixel size
+ui.options.pixel_palette,Paleta,Palette
+ui.options.palette_none,Sem paleta,No palette
+ui.options.palette_dungeon,Masmorra,Dungeon
+ui.options.palette_forest,Floresta,Forest
+ui.options.pixel_dither,Dithering (trama nos degradês),Dithering (pattern on gradients)
+ui.pause.button,Menu,Menu
+ui.pause.title,Pausado,Paused
+ui.pause.resume,Continuar,Resume
+ui.pause.save_quit,Salvar e sair para o menu,Save and quit to menu
+ui.pause.quit_menu,Sair para o menu,Quit to menu
+ui.pause.quit_game,Sair do jogo,Quit game
+ui.pause.saved_note,"A run fica salva: use Continuar na tela inicial.","Your run is saved: use Continue on the title screen."
+ui.pause.battle_note,"A luta não é salva: ao continuar a run, ela recomeça do início.","Battles are not saved: when you continue the run, this fight starts over."
+ui.menu.continue,Continuar run,Continue Run
+ui.menu.new_run_confirm,"Começar uma nova run apaga a run salva. Começar mesmo assim?","Starting a new run deletes your saved run. Start anyway?"
+ui.menu.load_failed,"Não deu para carregar a run salva (versão antiga ou arquivo com problema).","Could not load the saved run (old version or broken file)."
+ui.pause.options,Opções,Options
+ui.options.language_next_screen,"O idioma muda por completo na próxima tela.","The language fully changes on the next screen."
+ui.menu.stats,Estatísticas,Statistics
+ui.pause.stats,Estatísticas,Statistics
+ui.stats.title,Estatísticas,Statistics
+ui.stats.back,Voltar,Back
+ui.stats.tab_run,Esta run,This run
+ui.stats.tab_player,Jogador,Player
+ui.stats.build,Build,Build
+ui.stats.reached,Onde está,Where
+ui.stats.where,"Zona %d de %d, andar %d de %d","Zone %d of %d, floor %d of %d"
+ui.stats.fights,Lutas vencidas,Fights won
+ui.stats.runs_started,Runs começadas,Runs started
+ui.stats.runs_finished,Runs terminadas,Runs finished
+ui.stats.wins,Vitórias,Wins
+ui.stats.best_zone,Melhor zona,Best zone
+ui.stats.elites,Elites vencidas,Elites defeated
+ui.stats.minibosses,Semibosses vencidos,Minibosses defeated
+ui.stats.bosses,Chefes vencidos,Bosses defeated
+ui.stats.questions,Perguntas respondidas,Questions answered
+ui.stats.answers,"%d (%d certas, %s)","%d (%d correct, %s)"
+ui.stats.cards,Cartas jogadas,Cards played
+ui.stats.damage_dealt,Dano causado,Damage dealt
+ui.stats.with_dot,"%d (%d por turno)","%d (%d over time)"
+ui.stats.damage_taken,Dano tomado,Damage taken
+ui.stats.block,Bloqueio,Block
+ui.stats.block_value,"%d ganho, %d usado","%d gained, %d used"
+ui.stats.col_element,Elemento,Element
+ui.stats.col_cards,Cartas,Cards
+ui.stats.col_questions,Perguntas,Questions
+ui.stats.col_correct,Acertos,Correct
+ui.stats.col_damage,Dano (cartas),Damage (cards)
+ui.stats.col_dot,Por turno,Over time
+ui.stats.fusions,Fusões,Fusions
+ui.unlock.any,(basta um),(any one)
+ui.unlock.runs_started,Comece %d runs,Start %d runs
+ui.unlock.kills,Derrote %s %d vez(es),Defeat %s %d time(s)
+ui.unlock.cards,Jogue %d cartas,Play %d cards
+ui.unlock.questions,Responda %d perguntas,Answer %d questions
+ui.unlock.correct,Acerte %d perguntas,Answer %d questions correctly
+ui.unlock.damage_dealt,Cause %d de dano,Deal %d damage
+ui.unlock.damage_taken,Tome %d de dano,Take %d damage
+ui.unlock.block_gained,Ganhe %d de bloqueio,Gain %d block
+ui.unlock.block_used,Bloqueie %d de dano,Block %d damage
+ui.unlock.dot,Cause %d de dano por turno,Deal %d damage over time
+ui.unlock.cards_el,Jogue %d cartas de %s,Play %d %s cards
+ui.unlock.questions_el,Responda %d perguntas de %s,Answer %d %s questions
+ui.unlock.correct_el,Acerte %d perguntas de %s,Answer %d %s questions correctly
+ui.unlock.damage_dealt_el,Cause %d de dano com cartas de %s,Deal %d damage with %s cards
+ui.unlock.dot_el,Cause %d de dano por turno de %s,Deal %d %s damage over time
+ui.map.all_elements,Todos os elementos,All elements
+ui.map.end_boss_short,Chefe,Boss
+ui.map.end_miniboss_short,Semiboss,Mini-boss
+ui.map.zone_on_attack,ataques inimigos aplicam %s,enemy attacks apply %s
+ui.map.zone_difficulty,Inimigos +%d%% mais fortes,Enemies +%d%% stronger
+ui.menu.credits,Créditos,Credits
+ui.credits.title,Créditos,Credits
+ui.credits.game,Jogo,Game
+ui.credits.icons,Ícones de itens e zonas,Item and zone icons
+ui.credits.icons_from,"De %s, licença %s. Autores:","From %s, licensed %s. Authors:"
+ui.credits.author_icons,%s (%d ícones),%s (%d icons)
+ui.credits.icons_changed,"Os ícones foram recoloridos, girados e recortados para o jogo.","The icons were recolored, rotated and cropped for the game."
+ui.credits.mods,Mods carregados,Loaded mods
+ui.credits.engine,Motor,Engine
+ui.credits.engine_text,"Feito com o Godot Engine (%s), licença MIT.","Made with Godot Engine (%s), MIT license."
+ui.credits.engine_parts,"Componentes do Godot e suas licenças:","Godot components and their licenses:"
+ui.credits.show_licenses,Ver licenças,Show licenses
+ui.credits.hide_licenses,Esconder licenças,Hide licenses
+ui.credits.licenses,Licenças,Licenses
+ui.options.music_volume,Música,Music
+ui.options.sfx_volume,Efeitos sonoros,Sound effects
+ui.options.sound_test,Testar efeito,Test effect
+ui.credits.audio,Música e sons,Music and sounds
+ui.credits.license,Licença %s,License %s
+ui.menu.mods,Mods,Mods
+ui.mods.title,Mods,Mods
+ui.mods.none,"Nenhum mod instalado. Coloque a pasta do mod em mods e reinicie.","No mods installed. Put the mod folder in mods and restart."
+ui.mods.open_folder,Abrir pasta de mods,Open mods folder
+ui.mods.enabled,Ativado,Enabled
+ui.mods.by,"versão %s · por %s","version %s · by %s"
+ui.mods.adds,Adiciona:,Adds:
+ui.mods.off_by_mod,"Desativado pelo próprio mod (\"enabled\": false no mod.json).","Disabled by the mod itself (\"enabled\": false in mod.json)."
+ui.mods.restart_note,"As mudanças valem depois de reiniciar o jogo.","Changes take effect after restarting the game."
+ui.mods.restart,Reiniciar agora,Restart now
+ui.mods.status_on,carregado,loaded
+ui.mods.status_off,desativado,disabled
+ui.mods.status_next_on,ativa ao reiniciar,enabled after restart
+ui.mods.status_next_off,desativa ao reiniciar,disabled after restart
+ui.mods.kind_themes,temas de perguntas,question themes
+ui.mods.kind_subthemes,subtemas,subthemes
+ui.mods.kind_questions,perguntas,questions
+ui.mods.kind_rarities,raridades,rarities
+ui.mods.kind_ranks,ranks de inimigo,enemy ranks
+ui.mods.kind_statuses,status,statuses
+ui.mods.kind_skills,skills,skills
+ui.mods.kind_cards,cartas,cards
+ui.mods.kind_affixes,afixos,affixes
+ui.mods.kind_items,itens,items
+ui.mods.kind_enemies,inimigos,enemies
+ui.mods.kind_encounters,encontros,encounters
+ui.mods.kind_builds,classes,classes
+ui.mods.kind_zone_themes,temas de zona,zone themes

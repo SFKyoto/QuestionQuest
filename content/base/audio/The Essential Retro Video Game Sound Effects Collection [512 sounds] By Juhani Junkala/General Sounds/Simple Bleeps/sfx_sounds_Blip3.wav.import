@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dpkusy16vuoxc"
+path="res://.godot/imported/sfx_sounds_Blip3.wav-4128e7255e41ebe8bc1585e08ffa7b91.sample"
+
+[deps]
+
+source_file="res://content/base/audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Simple Bleeps/sfx_sounds_Blip3.wav"
+dest_files=["res://.godot/imported/sfx_sounds_Blip3.wav-4128e7255e41ebe8bc1585e08ffa7b91.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

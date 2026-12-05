@@ -1,0 +1,152 @@
+# base:capitals
+1 @@ Qual é a capital do Japão? @@ Tóquio ^^ Osaka ^^ Quioto ^^ Yokohama @@ What is the capital of Japan? @@ Tokyo ^^ Osaka ^^ Kyoto ^^ Yokohama
+1 @@ Qual é a capital da França? @@ Paris ^^ Lyon ^^ Marselha ^^ Nice @@ What is the capital of France? @@ Paris ^^ Lyon ^^ Marseille ^^ Nice
+1 @@ Qual é a capital da Itália? @@ Roma ^^ Milão ^^ Nápoles ^^ Veneza @@ What is the capital of Italy? @@ Rome ^^ Milan ^^ Naples ^^ Venice
+1 @@ Qual é a capital da Argentina? @@ Buenos Aires ^^ Córdoba ^^ Rosário ^^ Mendoza @@ What is the capital of Argentina? @@ Buenos Aires ^^ Córdoba ^^ Rosario ^^ Mendoza
+1 @@ Qual é a capital da Espanha? @@ Madri ^^ Barcelona ^^ Sevilha ^^ Valência @@ What is the capital of Spain? @@ Madrid ^^ Barcelona ^^ Seville ^^ Valencia
+1 @@ Qual é a capital da Alemanha? @@ Berlim ^^ Munique ^^ Frankfurt ^^ Hamburgo @@ What is the capital of Germany? @@ Berlin ^^ Munich ^^ Frankfurt ^^ Hamburg
+1 @@ Qual é a capital de Portugal? @@ Lisboa ^^ Porto ^^ Coimbra ^^ Braga @@ What is the capital of Portugal? @@ Lisbon ^^ Porto ^^ Coimbra ^^ Braga
+1 @@ Qual é a capital do Reino Unido? @@ Londres ^^ Manchester ^^ Liverpool ^^ Edimburgo @@ What is the capital of the United Kingdom? @@ London ^^ Manchester ^^ Liverpool ^^ Edinburgh
+1 @@ Qual é a capital da Rússia? @@ Moscou ^^ São Petersburgo ^^ Kazan ^^ Novosibirsk @@ What is the capital of Russia? @@ Moscow ^^ Saint Petersburg ^^ Kazan ^^ Novosibirsk
+1 @@ Qual é a capital da China? @@ Pequim ^^ Xangai ^^ Hong Kong ^^ Cantão @@ What is the capital of China? @@ Beijing ^^ Shanghai ^^ Hong Kong ^^ Guangzhou
+1 @@ Qual é a capital do Egito? @@ Cairo ^^ Alexandria ^^ Gizé ^^ Luxor @@ What is the capital of Egypt? @@ Cairo ^^ Alexandria ^^ Giza ^^ Luxor
+1 @@ Qual é a capital do México? @@ Cidade do México ^^ Guadalajara ^^ Monterrey ^^ Cancún @@ What is the capital of Mexico? @@ Mexico City ^^ Guadalajara ^^ Monterrey ^^ Cancún
+1 @@ Qual é a capital dos Estados Unidos? @@ Washington, D.C. ^^ Nova York ^^ Los Angeles ^^ Chicago @@ What is the capital of the United States? @@ Washington, D.C. ^^ New York ^^ Los Angeles ^^ Chicago
+2 @@ Qual é a capital da Índia? @@ Nova Délhi ^^ Mumbai ^^ Calcutá ^^ Bangalore @@ What is the capital of India? @@ New Delhi ^^ Mumbai ^^ Kolkata ^^ Bangalore
+2 @@ Qual é a capital do Chile? @@ Santiago ^^ Valparaíso ^^ Concepción ^^ Antofagasta @@ What is the capital of Chile? @@ =
+2 @@ Qual é a capital do Peru? @@ Lima ^^ Cusco ^^ Arequipa ^^ Trujillo @@ What is the capital of Peru? @@ =
+2 @@ Qual é a capital da Colômbia? @@ Bogotá ^^ Medellín ^^ Cali ^^ Cartagena @@ What is the capital of Colombia? @@ =
+2 @@ Qual é a capital do Uruguai? @@ Montevidéu ^^ Punta del Este ^^ Salto ^^ Colonia @@ What is the capital of Uruguay? @@ Montevideo ^^ Punta del Este ^^ Salto ^^ Colonia
+2 @@ Qual é a capital do Paraguai? @@ Assunção ^^ Ciudad del Este ^^ Encarnación ^^ Luque @@ What is the capital of Paraguay? @@ Asunción ^^ Ciudad del Este ^^ Encarnación ^^ Luque
+3 @@ Qual cidade é a capital constitucional da Bolívia? @@ Sucre ^^ La Paz ^^ Santa Cruz ^^ Cochabamba @@ Which city is the constitutional capital of Bolivia? @@ =
+2 @@ Qual é a capital da Venezuela? @@ Caracas ^^ Maracaibo ^^ Valência ^^ Mérida @@ What is the capital of Venezuela? @@ Caracas ^^ Maracaibo ^^ Valencia ^^ Mérida
+2 @@ Qual é a capital da Suíça? @@ Berna ^^ Zurique ^^ Genebra ^^ Basileia @@ What is the capital of Switzerland? @@ Bern ^^ Zurich ^^ Geneva ^^ Basel
+2 @@ Qual é a capital dos Países Baixos (Holanda)? @@ Amsterdã ^^ Roterdã ^^ Haia ^^ Utrecht @@ What is the capital of the Netherlands? @@ Amsterdam ^^ Rotterdam ^^ The Hague ^^ Utrecht
+2 @@ Qual é a capital da Bélgica? @@ Bruxelas ^^ Antuérpia ^^ Gante ^^ Bruges @@ What is the capital of Belgium? @@ Brussels ^^ Antwerp ^^ Ghent ^^ Bruges
+2 @@ Qual é a capital da Grécia? @@ Atenas ^^ Tessalônica ^^ Esparta ^^ Patras @@ What is the capital of Greece? @@ Athens ^^ Thessaloniki ^^ Sparta ^^ Patras
+2 @@ Qual é a capital da Irlanda? @@ Dublin ^^ Cork ^^ Galway ^^ Belfast @@ What is the capital of Ireland? @@ =
+2 @@ Qual é a capital da Noruega? @@ Oslo ^^ Bergen ^^ Trondheim ^^ Stavanger @@ What is the capital of Norway? @@ =
+2 @@ Qual é a capital da Suécia? @@ Estocolmo ^^ Gotemburgo ^^ Malmö ^^ Uppsala @@ What is the capital of Sweden? @@ Stockholm ^^ Gothenburg ^^ Malmö ^^ Uppsala
+2 @@ Qual é a capital da Coreia do Sul? @@ Seul ^^ Busan ^^ Incheon ^^ Daegu @@ What is the capital of South Korea? @@ Seoul ^^ Busan ^^ Incheon ^^ Daegu
+3 @@ Qual cidade é a capital executiva da África do Sul? @@ Pretória ^^ Joanesburgo ^^ Durban ^^ Soweto @@ Which city is the executive capital of South Africa? @@ Pretoria ^^ Johannesburg ^^ Durban ^^ Soweto
+2 @@ Qual é a capital do Marrocos? @@ Rabat ^^ Casablanca ^^ Marrakech ^^ Fez @@ What is the capital of Morocco? @@ =
+3 @@ Qual é a capital da Nigéria? @@ Abuja ^^ Lagos ^^ Kano ^^ Ibadan @@ What is the capital of Nigeria? @@ =
+2 @@ Qual é a capital do Quênia? @@ Nairóbi ^^ Mombaça ^^ Kisumu ^^ Nakuru @@ What is the capital of Kenya? @@ Nairobi ^^ Mombasa ^^ Kisumu ^^ Nakuru
+2 @@ Qual é a capital da Arábia Saudita? @@ Riad ^^ Meca ^^ Jidá ^^ Medina @@ What is the capital of Saudi Arabia? @@ Riyadh ^^ Mecca ^^ Jeddah ^^ Medina
+2 @@ Qual é a capital do Vietnã? @@ Hanói ^^ Ho Chi Minh ^^ Da Nang ^^ Hue @@ What is the capital of Vietnam? @@ Hanoi ^^ Ho Chi Minh City ^^ Da Nang ^^ Hue
+2 @@ Qual é a capital da Tailândia? @@ Bangcoc ^^ Chiang Mai ^^ Phuket ^^ Pattaya @@ What is the capital of Thailand? @@ Bangkok ^^ Chiang Mai ^^ Phuket ^^ Pattaya
+3 @@ Qual é a capital de Mianmar? @@ Naypyidaw ^^ Yangon ^^ Mandalay ^^ Bagan @@ What is the capital of Myanmar? @@ =
+3 @@ Qual é a capital do Cazaquistão? @@ Astana ^^ Almaty ^^ Shymkent ^^ Karaganda @@ What is the capital of Kazakhstan? @@ =
+3 @@ Qual é a capital do Paquistão? @@ Islamabad ^^ Karachi ^^ Lahore ^^ Peshawar @@ What is the capital of Pakistan? @@ =
+3 @@ Qual é a capital oficial da Tanzânia? @@ Dodoma ^^ Dar es Salaam ^^ Zanzibar ^^ Arusha @@ What is the official capital of Tanzania? @@ =
+3 @@ Qual é a capital oficial da Costa do Marfim? @@ Yamoussoukro ^^ Abidjan ^^ Bouaké ^^ Daloa @@ What is the official capital of Côte d'Ivoire? @@ =
+3 @@ Qual é a capital oficial (legislativa) do Sri Lanka? @@ Sri Jayawardenepura Kotte ^^ Colombo ^^ Kandy ^^ Galle @@ What is the official (legislative) capital of Sri Lanka? @@ =
+2 @@ Qual é a capital de Cuba? @@ Havana ^^ Santiago de Cuba ^^ Varadero ^^ Camagüey @@ What is the capital of Cuba? @@ =
+2 @@ Qual é a capital do Equador? @@ Quito ^^ Guayaquil ^^ Cuenca ^^ Manta @@ What is the capital of Ecuador? @@ =
+2 @@ Qual é a capital da Polônia? @@ Varsóvia ^^ Cracóvia ^^ Gdansk ^^ Wroclaw @@ What is the capital of Poland? @@ Warsaw ^^ Kraków ^^ Gdańsk ^^ Wrocław
+2 @@ Qual é a capital da Áustria? @@ Viena ^^ Salzburgo ^^ Innsbruck ^^ Graz @@ What is the capital of Austria? @@ Vienna ^^ Salzburg ^^ Innsbruck ^^ Graz
+2 @@ Qual é a capital da Hungria? @@ Budapeste ^^ Debrecen ^^ Szeged ^^ Pécs @@ What is the capital of Hungary? @@ Budapest ^^ Debrecen ^^ Szeged ^^ Pécs
+2 @@ Qual é a capital da Islândia? @@ Reykjavík ^^ Akureyri ^^ Kópavogur ^^ Hafnarfjörður @@ What is the capital of Iceland? @@ =
+3 @@ Qual é a capital da Mongólia? @@ Ulan Bator ^^ Erdenet ^^ Darkhan ^^ Choibalsan @@ What is the capital of Mongolia? @@ Ulaanbaatar ^^ Erdenet ^^ Darkhan ^^ Choibalsan
+2 @@ Qual é a capital das Filipinas? @@ Manila ^^ Cebu ^^ Davao ^^ Iloilo @@ What is the capital of the Philippines? @@ =
+
+# base:brazil_geo
+1 @@ Qual é a capital do Brasil? @@ Brasília ^^ Rio de Janeiro ^^ São Paulo ^^ Salvador @@ What is the capital of Brazil? @@ =
+1 @@ Qual é a capital da Bahia? @@ Salvador ^^ Feira de Santana ^^ Ilhéus ^^ Porto Seguro @@ What is the capital of Bahia? @@ =
+1 @@ Qual é a capital de Minas Gerais? @@ Belo Horizonte ^^ Uberlândia ^^ Juiz de Fora ^^ Ouro Preto @@ What is the capital of Minas Gerais? @@ =
+1 @@ Qual é a capital do Rio Grande do Sul? @@ Porto Alegre ^^ Caxias do Sul ^^ Pelotas ^^ Gramado @@ What is the capital of Rio Grande do Sul? @@ =
+1 @@ Qual é a capital do Paraná? @@ Curitiba ^^ Londrina ^^ Maringá ^^ Foz do Iguaçu @@ What is the capital of Paraná? @@ =
+1 @@ Qual é a capital de Santa Catarina? @@ Florianópolis ^^ Joinville ^^ Blumenau ^^ Chapecó @@ What is the capital of Santa Catarina? @@ =
+1 @@ Qual é a capital de Pernambuco? @@ Recife ^^ Olinda ^^ Caruaru ^^ Petrolina @@ What is the capital of Pernambuco? @@ =
+1 @@ Qual é a capital do Ceará? @@ Fortaleza ^^ Juazeiro do Norte ^^ Sobral ^^ Crato @@ What is the capital of Ceará? @@ =
+1 @@ Qual é a capital do Amazonas? @@ Manaus ^^ Parintins ^^ Tefé ^^ Itacoatiara @@ What is the capital of Amazonas? @@ =
+1 @@ Qual é a capital do Pará? @@ Belém ^^ Santarém ^^ Marabá ^^ Altamira @@ What is the capital of Pará? @@ =
+2 @@ Qual é a capital do Maranhão? @@ São Luís ^^ Imperatriz ^^ Caxias ^^ Timon @@ What is the capital of Maranhão? @@ =
+2 @@ Qual é a capital do Piauí? @@ Teresina ^^ Parnaíba ^^ Picos ^^ Floriano @@ What is the capital of Piauí? @@ =
+2 @@ Qual é a capital do Rio Grande do Norte? @@ Natal ^^ Mossoró ^^ Parnamirim ^^ Caicó @@ What is the capital of Rio Grande do Norte? @@ =
+2 @@ Qual é a capital da Paraíba? @@ João Pessoa ^^ Campina Grande ^^ Patos ^^ Santa Rita @@ What is the capital of Paraíba? @@ =
+2 @@ Qual é a capital de Alagoas? @@ Maceió ^^ Arapiraca ^^ Penedo ^^ Palmeira dos Índios @@ What is the capital of Alagoas? @@ =
+2 @@ Qual é a capital de Sergipe? @@ Aracaju ^^ Itabaiana ^^ Lagarto ^^ Estância @@ What is the capital of Sergipe? @@ =
+2 @@ Qual é a capital de Mato Grosso? @@ Cuiabá ^^ Rondonópolis ^^ Sinop ^^ Várzea Grande @@ What is the capital of Mato Grosso? @@ =
+2 @@ Qual é a capital de Mato Grosso do Sul? @@ Campo Grande ^^ Dourados ^^ Corumbá ^^ Três Lagoas @@ What is the capital of Mato Grosso do Sul? @@ =
+2 @@ Qual é a capital de Goiás? @@ Goiânia ^^ Anápolis ^^ Aparecida de Goiânia ^^ Rio Verde @@ What is the capital of Goiás? @@ =
+2 @@ Qual é a capital do Espírito Santo? @@ Vitória ^^ Vila Velha ^^ Serra ^^ Cariacica @@ What is the capital of Espírito Santo? @@ =
+2 @@ Qual é a capital de Rondônia? @@ Porto Velho ^^ Ji-Paraná ^^ Ariquemes ^^ Vilhena @@ What is the capital of Rondônia? @@ =
+2 @@ Qual é a capital do Acre? @@ Rio Branco ^^ Cruzeiro do Sul ^^ Sena Madureira ^^ Tarauacá @@ What is the capital of Acre? @@ =
+2 @@ Qual é a capital de Roraima? @@ Boa Vista ^^ Rorainópolis ^^ Caracaraí ^^ Pacaraima @@ What is the capital of Roraima? @@ =
+2 @@ Qual é a capital do Amapá? @@ Macapá ^^ Santana ^^ Oiapoque ^^ Laranjal do Jari @@ What is the capital of Amapá? @@ =
+1 @@ Em qual região do Brasil fica o estado da Bahia? @@ Nordeste ^^ Sudeste ^^ Norte ^^ Centro-Oeste @@ Which region of Brazil is the state of Bahia in? @@ Northeast ^^ Southeast ^^ North ^^ Central-West
+1 @@ Quantas regiões oficiais o Brasil tem? @@ 5 ^^ 4 ^^ 6 ^^ 7 @@ How many official regions does Brazil have? @@ =
+2 @@ Qual é o menor estado brasileiro em área? @@ Sergipe ^^ Alagoas ^^ Espírito Santo ^^ Rio de Janeiro @@ What is the smallest Brazilian state by area? @@ =
+1 @@ Qual é o estado mais populoso do Brasil? @@ São Paulo ^^ Minas Gerais ^^ Rio de Janeiro ^^ Bahia @@ What is the most populous state in Brazil? @@ =
+2 @@ Qual rio brasileiro tem o maior volume de água? @@ Amazonas ^^ São Francisco ^^ Paraná ^^ Tocantins @@ Which Brazilian river carries the most water? @@ Amazon ^^ São Francisco ^^ Paraná ^^ Tocantins
+2 @@ Qual rio é conhecido como "Velho Chico"? @@ São Francisco ^^ Tietê ^^ Paraná ^^ Araguaia @@ Which river is nicknamed "Velho Chico"? @@ =
+2 @@ As Cataratas do Iguaçu ficam na divisa do Brasil com qual país? @@ Argentina ^^ Paraguai ^^ Uruguai ^^ Bolívia @@ Iguaçu Falls lie on Brazil's border with which country? @@ Argentina ^^ Paraguay ^^ Uruguay ^^ Bolivia
+1 @@ Qual bioma ocupa a maior área do Brasil? @@ Amazônia ^^ Cerrado ^^ Mata Atlântica ^^ Caatinga @@ Which biome covers the largest area of Brazil? @@ Amazon ^^ Cerrado ^^ Atlantic Forest ^^ Caatinga
+2 @@ Qual bioma é típico do sertão nordestino? @@ Caatinga ^^ Pampa ^^ Pantanal ^^ Mata Atlântica @@ Which biome is typical of the northeastern sertão? @@ Caatinga ^^ Pampa ^^ Pantanal ^^ Atlantic Forest
+2 @@ O Pantanal fica principalmente em quais estados? @@ Mato Grosso e Mato Grosso do Sul ^^ Goiás e Tocantins ^^ Pará e Amazonas ^^ Paraná e São Paulo @@ The Pantanal lies mainly in which states? @@ Mato Grosso and Mato Grosso do Sul ^^ Goiás and Tocantins ^^ Pará and Amazonas ^^ Paraná and São Paulo
+2 @@ O Pampa é o bioma típico de qual estado? @@ Rio Grande do Sul ^^ Santa Catarina ^^ Paraná ^^ Mato Grosso do Sul @@ The Pampa is the typical biome of which state? @@ =
+1 @@ Qual é a cidade mais populosa do Brasil? @@ São Paulo ^^ Rio de Janeiro ^^ Brasília ^^ Salvador @@ What is the most populous city in Brazil? @@ =
+2 @@ Com quantos países o Brasil faz fronteira? @@ 10 ^^ 8 ^^ 12 ^^ 9 @@ How many countries does Brazil border? @@ =
+3 @@ Qual destes países sul-americanos NÃO faz fronteira com o Brasil? @@ Chile ^^ Peru ^^ Bolívia ^^ Colômbia @@ Which of these South American countries does NOT border Brazil? @@ Chile ^^ Peru ^^ Bolivia ^^ Colombia
+3 @@ Qual é o ponto mais ao norte do Brasil? @@ Monte Caburaí ^^ Oiapoque ^^ Pico da Neblina ^^ Monte Roraima @@ What is the northernmost point of Brazil? @@ Mount Caburaí ^^ Oiapoque ^^ Pico da Neblina ^^ Mount Roraima
+2 @@ Em qual estado fica o arquipélago de Fernando de Noronha? @@ Pernambuco ^^ Rio Grande do Norte ^^ Paraíba ^^ Ceará @@ Which state does the Fernando de Noronha archipelago belong to? @@ =
+2 @@ Em qual estado ficam os Lençóis Maranhenses? @@ Maranhão ^^ Piauí ^^ Ceará ^^ Pará @@ Which state is home to the Lençóis Maranhenses? @@ =
+2 @@ Em qual estado fica a Chapada Diamantina? @@ Bahia ^^ Minas Gerais ^^ Goiás ^^ Mato Grosso @@ Which state is home to the Chapada Diamantina? @@ =
+2 @@ Em qual estado fica a Chapada dos Veadeiros? @@ Goiás ^^ Mato Grosso ^^ Bahia ^^ Tocantins @@ Which state is home to the Chapada dos Veadeiros? @@ =
+1 @@ Em que ano Brasília foi inaugurada? @@ 1960 ^^ 1955 ^^ 1964 ^^ 1950 @@ In what year was Brasília inaugurated? @@ =
+3 @@ Qual estado foi criado em 1988 a partir do norte de Goiás? @@ Tocantins ^^ Mato Grosso do Sul ^^ Rondônia ^^ Amapá @@ Which state was created in 1988 from northern Goiás? @@ =
+2 @@ Qual clima predomina na região Sul do Brasil? @@ Subtropical ^^ Equatorial ^^ Semiárido ^^ Tropical de altitude @@ Which climate predominates in Southern Brazil? @@ Subtropical ^^ Equatorial ^^ Semi-arid ^^ Highland tropical
+2 @@ Qual clima predomina no sertão nordestino? @@ Semiárido ^^ Equatorial ^^ Subtropical ^^ Temperado @@ Which climate predominates in the northeastern sertão? @@ Semi-arid ^^ Equatorial ^^ Subtropical ^^ Temperate
+2 @@ A Usina de Itaipu fica em qual rio? @@ Paraná ^^ São Francisco ^^ Tocantins ^^ Uruguai @@ The Itaipu Dam is on which river? @@ Paraná ^^ São Francisco ^^ Tocantins ^^ Uruguay
+3 @@ Qual estado brasileiro tem o maior número de municípios? @@ Minas Gerais ^^ São Paulo ^^ Bahia ^^ Rio Grande do Sul @@ Which Brazilian state has the most municipalities? @@ =
+
+# base:physical_geo
+1 @@ Qual é o maior continente em área? @@ Ásia ^^ África ^^ América ^^ Europa @@ What is the largest continent by area? @@ Asia ^^ Africa ^^ America ^^ Europe
+1 @@ Qual é o menor continente? @@ Oceania ^^ Europa ^^ Antártida ^^ América do Sul @@ What is the smallest continent? @@ Oceania ^^ Europe ^^ Antarctica ^^ South America
+1 @@ Qual é a montanha mais alta do mundo? @@ Everest ^^ K2 ^^ Aconcágua ^^ Kilimanjaro @@ What is the highest mountain in the world? @@ Everest ^^ K2 ^^ Aconcagua ^^ Kilimanjaro
+2 @@ Em qual cordilheira fica o Monte Everest? @@ Himalaia ^^ Andes ^^ Alpes ^^ Montanhas Rochosas @@ Which mountain range is Mount Everest in? @@ Himalayas ^^ Andes ^^ Alps ^^ Rocky Mountains
+1 @@ Qual cordilheira percorre todo o oeste da América do Sul? @@ Andes ^^ Alpes ^^ Himalaia ^^ Apalaches @@ Which mountain range runs along western South America? @@ Andes ^^ Alps ^^ Himalayas ^^ Appalachians
+2 @@ Qual é o pico mais alto das Américas? @@ Aconcágua ^^ Denali ^^ Chimborazo ^^ Monte Roraima @@ What is the highest peak in the Americas? @@ Aconcagua ^^ Denali ^^ Chimborazo ^^ Mount Roraima
+2 @@ Qual lago fica na fronteira entre Peru e Bolívia? @@ Titicaca ^^ Vitória ^^ Baikal ^^ Tanganica @@ Which lake lies on the Peru–Bolivia border? @@ Titicaca ^^ Victoria ^^ Baikal ^^ Tanganyika
+2 @@ Qual é o lago mais profundo do mundo? @@ Baikal ^^ Tanganica ^^ Superior ^^ Titicaca @@ What is the deepest lake in the world? @@ Baikal ^^ Tanganyika ^^ Superior ^^ Titicaca
+2 @@ Qual é o maior lago da África? @@ Vitória ^^ Tanganica ^^ Malawi ^^ Chade @@ What is the largest lake in Africa? @@ Victoria ^^ Tanganyika ^^ Malawi ^^ Chad
+2 @@ Qual é o rio mais longo da Europa? @@ Volga ^^ Danúbio ^^ Reno ^^ Sena @@ What is the longest river in Europe? @@ Volga ^^ Danube ^^ Rhine ^^ Seine
+1 @@ Qual rio atravessa Londres? @@ Tâmisa ^^ Sena ^^ Danúbio ^^ Reno @@ Which river flows through London? @@ Thames ^^ Seine ^^ Danube ^^ Rhine
+1 @@ Qual rio atravessa Paris? @@ Sena ^^ Tâmisa ^^ Loire ^^ Ródano @@ Which river flows through Paris? @@ Seine ^^ Thames ^^ Loire ^^ Rhône
+3 @@ Qual é o rio mais longo dos Estados Unidos? @@ Missouri ^^ Mississippi ^^ Colorado ^^ Hudson @@ What is the longest river in the United States? @@ =
+1 @@ Qual é o maior país do mundo em área? @@ Rússia ^^ Canadá ^^ China ^^ Estados Unidos @@ What is the largest country in the world by area? @@ Russia ^^ Canada ^^ China ^^ United States
+2 @@ Qual é o segundo maior país do mundo em área? @@ Canadá ^^ China ^^ Estados Unidos ^^ Brasil @@ What is the second largest country by area? @@ Canada ^^ China ^^ United States ^^ Brazil
+2 @@ Em área, o Brasil é o ___ maior país do mundo. @@ 5º ^^ 3º ^^ 4º ^^ 6º @@ By area, Brazil is the ___ largest country in the world. @@ 5th ^^ 3rd ^^ 4th ^^ 6th
+1 @@ Qual linha imaginária divide a Terra em hemisférios Norte e Sul? @@ Equador ^^ Meridiano de Greenwich ^^ Trópico de Câncer ^^ Círculo Polar Ártico @@ Which imaginary line divides Earth into the Northern and Southern hemispheres? @@ Equator ^^ Prime Meridian ^^ Tropic of Cancer ^^ Arctic Circle
+2 @@ Qual meridiano define a longitude 0°? @@ Greenwich ^^ Tordesilhas ^^ Equador ^^ Linha Internacional de Data @@ Which meridian defines 0° longitude? @@ Greenwich ^^ Tordesillas ^^ Equator ^^ International Date Line
+2 @@ Qual trópico passa pelo estado de São Paulo? @@ Capricórnio ^^ Câncer ^^ Equador ^^ Círculo Polar Antártico @@ Which tropic passes through the state of São Paulo? @@ Capricorn ^^ Cancer ^^ Equator ^^ Antarctic Circle
+2 @@ Contando desertos frios, qual é o maior deserto do mundo? @@ Antártida ^^ Saara ^^ Gobi ^^ Ártico @@ Counting cold deserts, what is the largest desert in the world? @@ Antarctica ^^ Sahara ^^ Gobi ^^ Arctic
+2 @@ Qual é o deserto não polar mais seco do mundo? @@ Atacama ^^ Saara ^^ Kalahari ^^ Mojave @@ What is the driest non-polar desert in the world? @@ =
+1 @@ Em qual continente fica o deserto do Saara? @@ África ^^ Ásia ^^ América ^^ Oceania @@ On which continent is the Sahara Desert? @@ Africa ^^ Asia ^^ America ^^ Oceania
+2 @@ Qual é o segundo maior oceano do mundo? @@ Atlântico ^^ Índico ^^ Ártico ^^ Antártico @@ What is the second largest ocean? @@ Atlantic ^^ Indian ^^ Arctic ^^ Southern
+1 @@ Qual é o menor oceano do mundo? @@ Ártico ^^ Índico ^^ Antártico ^^ Atlântico @@ What is the smallest ocean? @@ Arctic ^^ Indian ^^ Southern ^^ Atlantic
+2 @@ Qual é o ponto mais profundo dos oceanos? @@ Fossa das Marianas ^^ Fossa de Porto Rico ^^ Fossa de Java ^^ Dorsal Mesoatlântica @@ What is the deepest point in the oceans? @@ Mariana Trench ^^ Puerto Rico Trench ^^ Java Trench ^^ Mid-Atlantic Ridge
+2 @@ Qual é a maior ilha do mundo (sem contar continentes)? @@ Groenlândia ^^ Nova Guiné ^^ Bornéu ^^ Madagascar @@ What is the largest island in the world (not counting continents)? @@ Greenland ^^ New Guinea ^^ Borneo ^^ Madagascar
+2 @@ A Groenlândia pertence politicamente a qual país? @@ Dinamarca ^^ Canadá ^^ Noruega ^^ Islândia @@ Greenland politically belongs to which country? @@ Denmark ^^ Canada ^^ Norway ^^ Iceland
+2 @@ Qual estreito separa a Europa da África? @@ Gibraltar ^^ Bósforo ^^ Magalhães ^^ Bering @@ Which strait separates Europe from Africa? @@ Gibraltar ^^ Bosphorus ^^ Magellan ^^ Bering
+2 @@ Qual estreito separa a Ásia da América? @@ Bering ^^ Gibraltar ^^ Ormuz ^^ Malaca @@ Which strait separates Asia from America? @@ Bering ^^ Gibraltar ^^ Hormuz ^^ Malacca
+2 @@ Qual canal liga o Mar Mediterrâneo ao Mar Vermelho? @@ Suez ^^ Panamá ^^ Kiel ^^ Corinto @@ Which canal links the Mediterranean Sea to the Red Sea? @@ Suez ^^ Panama ^^ Kiel ^^ Corinth
+1 @@ Qual canal liga os oceanos Atlântico e Pacífico na América Central? @@ Panamá ^^ Suez ^^ Kiel ^^ Canal da Mancha @@ Which canal links the Atlantic and Pacific oceans in Central America? @@ Panama ^^ Suez ^^ Kiel ^^ English Channel
+2 @@ Que tipo de rocha se forma pelo resfriamento do magma? @@ Ígnea ^^ Sedimentar ^^ Metamórfica ^^ Calcária @@ Which type of rock forms when magma cools? @@ Igneous ^^ Sedimentary ^^ Metamorphic ^^ Limestone
+2 @@ Qual camada da Terra fica logo abaixo da crosta? @@ Manto ^^ Núcleo externo ^^ Núcleo interno ^^ Atmosfera @@ Which layer of the Earth lies just below the crust? @@ Mantle ^^ Outer core ^^ Inner core ^^ Atmosphere
+2 @@ Como se chama o limite entre placas tectônicas que se afastam? @@ Divergente ^^ Convergente ^^ Transformante ^^ De subducção @@ What is a boundary between tectonic plates moving apart called? @@ Divergent ^^ Convergent ^^ Transform ^^ Subduction
+2 @@ Qual escala mede a magnitude dos terremotos? @@ Richter ^^ Beaufort ^^ Mohs ^^ Celsius @@ Which scale measures earthquake magnitude? @@ =
+3 @@ Qual escala mede a dureza dos minerais? @@ Mohs ^^ Richter ^^ Beaufort ^^ Kelvin @@ Which scale measures mineral hardness? @@ =
+2 @@ Como se chama a área de intensa atividade vulcânica ao redor do Pacífico? @@ Círculo de Fogo ^^ Dorsal Atlântica ^^ Cinturão de Kuiper ^^ Linha de Wallace @@ What is the area of intense volcanic activity around the Pacific called? @@ Ring of Fire ^^ Mid-Atlantic Ridge ^^ Kuiper Belt ^^ Wallace Line
+2 @@ Qual é a maior floresta tropical do mundo? @@ Floresta Amazônica ^^ Floresta do Congo ^^ Floresta de Bornéu ^^ Mata Atlântica @@ What is the largest tropical rainforest in the world? @@ Amazon Rainforest ^^ Congo Rainforest ^^ Borneo Rainforest ^^ Atlantic Forest
+2 @@ A foz de um rio dividida em vários braços é chamada de... @@ Delta ^^ Estuário ^^ Meandro ^^ Afluente @@ A river mouth split into several branches is called a... @@ Delta ^^ Estuary ^^ Meander ^^ Tributary
+2 @@ Um rio que deságua em outro rio é chamado de... @@ Afluente ^^ Delta ^^ Nascente ^^ Foz @@ A river that flows into another river is called a... @@ Tributary ^^ Delta ^^ Source ^^ Mouth
+3 @@ Qual é o rio mais longo da Ásia? @@ Yangtzé ^^ Ganges ^^ Mekong ^^ Indo @@ What is the longest river in Asia? @@ Yangtze ^^ Ganges ^^ Mekong ^^ Indus
+2 @@ Em qual continente fica a cordilheira do Atlas? @@ África ^^ Europa ^^ Ásia ^^ América @@ On which continent are the Atlas Mountains? @@ Africa ^^ Europe ^^ Asia ^^ America
+3 @@ Qual é a montanha mais alta da África? @@ Kilimanjaro ^^ Monte Quênia ^^ Ruwenzori ^^ Toubkal @@ What is the highest mountain in Africa? @@ Kilimanjaro ^^ Mount Kenya ^^ Rwenzori ^^ Toubkal
+2 @@ Em qual país fica o Monte Fuji? @@ Japão ^^ China ^^ Coreia do Sul ^^ Nepal @@ In which country is Mount Fuji? @@ Japan ^^ China ^^ South Korea ^^ Nepal
+2 @@ Qual vulcão destruiu Pompeia no ano 79? @@ Vesúvio ^^ Etna ^^ Stromboli ^^ Krakatoa @@ Which volcano destroyed Pompeii in AD 79? @@ Vesuvius ^^ Etna ^^ Stromboli ^^ Krakatoa
+2 @@ As Cataratas do Niágara ficam na fronteira entre quais países? @@ EUA e Canadá ^^ EUA e México ^^ Brasil e Argentina ^^ Zâmbia e Zimbábue @@ Niagara Falls lie on the border between which countries? @@ USA and Canada ^^ USA and Mexico ^^ Brazil and Argentina ^^ Zambia and Zimbabwe
+3 @@ Qual é a queda-d'água mais alta do mundo? @@ Salto Ángel ^^ Cataratas Vitória ^^ Niágara ^^ Iguaçu @@ What is the tallest waterfall in the world? @@ Angel Falls ^^ Victoria Falls ^^ Niagara Falls ^^ Iguaçu Falls
+2 @@ Qual destes mares é o mais salgado? @@ Mar Morto ^^ Mar Báltico ^^ Mar Negro ^^ Mar do Norte @@ Which of these seas is the saltiest? @@ Dead Sea ^^ Baltic Sea ^^ Black Sea ^^ North Sea

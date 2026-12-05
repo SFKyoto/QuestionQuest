@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b2mcle2u4yj2c"
+path="res://.godot/imported/sfx_wpn_laser11.wav-0c533d8aae38b138c4e74a7e0eeac117.sample"
+
+[deps]
+
+source_file="res://content/base/audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Weapons/Lasers/sfx_wpn_laser11.wav"
+dest_files=["res://.godot/imported/sfx_wpn_laser11.wav-0c533d8aae38b138c4e74a7e0eeac117.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

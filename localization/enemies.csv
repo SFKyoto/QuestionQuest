@@ -1,0 +1,54 @@
+keys,pt_BR,en
+enemies.base:ink_slime,Slime de Tinta,Ink Slime
+enemies.base:mischief_sprout,Broto Traquinas,Mischief Sprout
+enemies.base:chalk_golem,Golem de Giz,Chalk Golem
+enemies.base:ember_spirit,Espírito de Brasa,Ember Spirit
+enemies.base:empty_armor,Armadura Vazia,Empty Armor
+enemies.base:river_serpent,Serpente do Rio,River Serpent
+enemies.base:jade_dragon,Dragão de Jade,Jade Dragon
+enemies.base:shadow_principal,Diretor Sombrio,Shadow Principal
+enemies.base:pebble_imp,Diabrete de Cascalho,Pebble Imp
+enemies.base:tin_soldier,Soldado de Lata,Tin Soldier
+enemies.base:magma_titan,Titã de Magma,Magma Titan
+enemies.base:stone_colossus,Colosso de Pedra,Stone Colossus
+enemies.base:tide_leviathan,Leviatã das Marés,Tide Leviathan
+enemies.base:ancient_treant,Ent Ancestral,Ancient Treant
+enemies.base:cinder_bat,Morcego de Cinzas,Cinder Bat
+enemies.base:thorn_wolf,Lobo de Espinhos,Thorn Wolf
+enemies.base:vine_creeper,Trepadeira,Vine Creeper
+enemies.base:moss_titan,Titã de Musgo,Moss Titan
+enemies.base:flame_imp,Diabrete de Fogo,Flame Imp
+enemies.base:salamander,Salamandra,Salamander
+enemies.base:phoenix_lord,Senhor Fênix,Phoenix Lord
+enemies.base:mud_golem,Golem de Lama,Mud Golem
+enemies.base:crystal_sentinel,Sentinela de Cristal,Crystal Sentinel
+enemies.base:mountain_king,Rei da Montanha,Mountain King
+enemies.base:rust_hound,Cão de Ferrugem,Rust Hound
+enemies.base:clockwork_knight,Cavaleiro de Corda,Clockwork Knight
+enemies.base:frost_wisp,Fogo-fátuo Gelado,Frost Wisp
+enemies.base:kraken_spawn,Cria de Kraken,Kraken Spawn
+enemies.base:abyss_queen,Rainha do Abismo,Abyss Queen
+ranks.base:common_rank,Comum,Common
+ranks.base:veteran,Veterano,Veteran
+ranks.base:ancestral,Ancestral,Ancestral
+enemies.base:vine_creeper_vet,Trepadeira Veterana,Veteran Vine Creeper
+enemies.base:thorn_wolf_vet,Lobo Espinhoso Alfa,Alpha Thorn Wolf
+enemies.base:salamander_vet,Salamandra Veterana,Veteran Salamander
+enemies.base:flame_imp_vet,Diabrete Incandescente,Searing Imp
+enemies.base:mud_golem_vet,Golem de Lama Veterano,Veteran Mud Golem
+enemies.base:chalk_golem_vet,Golem de Giz Veterano,Veteran Chalk Golem
+enemies.base:rust_hound_vet,Cão Enferrujado Veterano,Veteran Rust Hound
+enemies.base:empty_armor_vet,Armadura Assombrada,Haunted Armor
+enemies.base:kraken_spawn_vet,Cria de Kraken Adulta,Grown Kraken Spawn
+enemies.base:river_serpent_vet,Serpente do Rio Veterana,Veteran River Serpent
+enemies.base:thorn_wolf_anc,Lobo Ancestral,Ancestral Wolf
+enemies.base:ember_spirit_anc,Espírito Ancestral das Brasas,Ancestral Ember Spirit
+enemies.base:chalk_golem_anc,Colosso de Giz,Chalk Colossus
+enemies.base:tin_soldier_anc,General de Lata,Tin General
+enemies.base:frost_wisp_anc,Espectro Glacial,Glacial Wraith
+zone_themes.base:normal,Normal,Normal
+zone_themes.base:poison,Pântano Venenoso,Poison Swamp
+zone_themes.base:bleeding,Campo de Lâminas,Field of Blades
+zone_themes.base:chaos,Caos,Chaos
+zone_themes.base:fury,Fúria Elemental,Elemental Fury
+zone_themes.base:golems,Pedreira dos Golens,Golem Quarry

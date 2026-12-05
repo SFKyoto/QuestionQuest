@@ -1,0 +1,77 @@
+keys,pt_BR,en
+skills.base:sharp,Afiado,Sharp
+skills.base:sharp.desc,+{value} de dano nas cartas deste item,+{value} damage on this item's cards
+skills.base:amplify,Amplificar,Amplify
+skills.base:amplify.desc,+{value_pct}% de dano nas cartas deste item,+{value_pct}% damage on this item's cards
+skills.base:elemental_fury,Fúria Elemental,Elemental Fury
+skills.base:elemental_fury.desc,+{value} de dano em cartas de {element},+{value} damage on {element} cards
+skills.base:momentum,Embalo,Momentum
+skills.base:momentum.desc,+{value} de dano com combo {min_combo} ou mais,+{value} damage at combo {min_combo} or higher
+skills.base:whetstone,Amolador,Whetstone
+skills.base:whetstone.desc,cartas de itens vizinhos ganham +{value} de poder,cards from adjacent items gain +{value} power
+skills.base:resonance,Ressonância,Resonance
+skills.base:resonance.desc,+{value} de poder nas cartas deste item por vizinho,+{value} power on this item's cards per neighbor
+skills.base:echo,Eco,Echo
+skills.base:echo.desc,adiciona {count}× {card_name} ao deck,adds {count}× {card_name} to the deck
+skills.base:heal,Cura,Heal
+skills.base:heal.desc,"ao acertar, cura {value} de vida","on a correct answer, heal {value}"
+skills.base:vigor,Vigor,Vigor
+skills.base:vigor.desc,"no início da luta, cura {value} de vida","at battle start, heal {value}"
+skills.base:parry,Aparar,Parry
+skills.base:focus,Foco,Focus
+skills.base:focus.desc,"ao errar, {chance_pct}% de chance de manter o combo","on a wrong answer, {chance_pct}% chance to keep the combo"
+skills.base:discipline,Disciplina,Discipline
+skills.base:discipline.desc,+{value} de combo máximo,+{value} max combo
+skills.base:flow,Fluidez,Fluidity
+skills.base:flow.desc,+{value} de combo máximo,+{value} max combo
+skills.base:sturdy,Robustez,Sturdy
+skills.base:sturdy.desc,+{value} de vida máxima,+{value} max health
+skills.base:parry.desc,"ao errar, ganha {value} de bloqueio","on a wrong answer, gain {value} block"
+skills.base:guard,Guarda,Guard
+skills.base:guard.desc,"no início do turno, ganha {value} de bloqueio","at turn start, gain {value} block"
+skills.base:energized,Energizado,Energized
+skills.base:energized.desc,+{value} de energia por turno,+{value} energy per turn
+skills.base:thick_skin,Pele Grossa,Thick Skin
+skills.base:thick_skin.desc,ataques inimigos causam {value} de dano a menos,enemy attacks deal {value} less damage
+skills.base:inferno,Inferno,Inferno
+skills.base:inferno.desc,+{value_pct}% de dano em cartas de {element},+{value_pct}% damage on {element} cards
+skills.base:tidal_grace,Graça da Maré,Tidal Grace
+skills.base:tidal_grace.desc,"ao acertar uma carta de {element}, cura {value}","on a correct {element} card, heal {value}"
+skills.base:bark_skin,Casca,Bark Skin
+skills.base:bark_skin.desc,"no início do turno, {value} de bloqueio por vizinho","at turn start, {value} block per neighbor"
+skills.base:iron_will,Vontade de Ferro,Iron Will
+skills.base:iron_will.desc,+{value} de armadura,+{value} armor
+skills.base:inspiration,Inspiração,Inspiration
+skills.base:inspiration.desc,"no início do turno, {chance_pct}% de chance de +{value} de energia","at turn start, {chance_pct}% chance of +{value} energy"
+skills.base:second_wind,Fôlego,Second Wind
+skills.base:second_wind.desc,"ao errar, cura {value}","on a wrong answer, heal {value}"
+skills.base:stone_heart,Coração de Pedra,Stone Heart
+skills.base:stone_heart.desc,+{value} de vida máxima,+{value} max health
+skills.base:evasion,Esquiva,Evasion
+skills.base:evasion.desc,{chance_pct}% de chance de reduzir um ataque em {value},{chance_pct}% chance to reduce an attack by {value}
+skills.base:frenzy,Frenesi,Frenzy
+skills.base:frenzy.desc,+{value} de dano com combo {min_combo} ou mais,+{value} damage at combo {min_combo} or higher
+skills.base:fortress,Fortaleza,Fortress
+skills.base:fortress.desc,"no início do turno, ganha {value} de bloqueio","at turn start, gain {value} block"
+skills.base:bloodthirst,Sede de Sangue,Bloodthirst
+skills.base:bloodthirst.desc,"ao acertar com combo {min_combo}+, cura {value}","on a correct answer at combo {min_combo}+, heal {value}"
+skills.base:legend,Lenda,Legend
+skills.base:legend.desc,+{value_pct}% de dano em todas as cartas,+{value_pct}% damage on all cards
+skills.base:phoenix,Fênix,Phoenix
+skills.base:phoenix.desc,errar nunca zera o combo,wrong answers never reset the combo
+skills.base:colossus,Colosso,Colossus
+skills.base:colossus.desc,+{value} de vida máxima,+{value} max health
+skills.base:avarice,Avareza,Avarice
+skills.base:avarice.desc,+{value} de poder nas cartas deste item por pilha de moedas vizinha,+{value} power on this item's cards per adjacent coin stack
+skills.base:golden_guard,Guarda Dourada,Golden Guard
+skills.base:golden_guard.desc,"no início do turno, {value} de bloqueio a cada {per_amount} moedas na mochila","at turn start, {value} block per {per_amount} coins in the backpack"
+skills.base:relic_start_status,Preparo,Preparation
+skills.base:relic_start_status.desc,"no início da luta, você ganha {value} de {status_name}","at battle start, you gain {value} {status_name}"
+skills.base:relic_start_enemy_status,Maldição Inicial,Opening Curse
+skills.base:relic_start_enemy_status.desc,"no início da luta, todos os inimigos ganham {value} de {status_name}","at battle start, every enemy gains {value} {status_name}"
+skills.base:relic_turn_status,Ritual,Ritual
+skills.base:relic_turn_status.desc,"no início do turno, você ganha {value} de {status_name}","at turn start, you gain {value} {status_name}"
+skills.base:relic_turn_enemy_status,Aura,Aura
+skills.base:relic_turn_enemy_status.desc,"no início do turno, todos os inimigos ganham {value} de {status_name}","at turn start, every enemy gains {value} {status_name}"
+skills.base:relic_wrong_pain,Preço do Erro,Price of Failure
+skills.base:relic_wrong_pain.desc,"ao errar uma pergunta, sua vida muda em {value}","on a wrong answer, your HP changes by {value}"

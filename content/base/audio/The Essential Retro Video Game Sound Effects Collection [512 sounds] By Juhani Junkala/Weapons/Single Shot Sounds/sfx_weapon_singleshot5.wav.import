@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bhii62rbtmu2i"
+path="res://.godot/imported/sfx_weapon_singleshot5.wav-7b47fddd8658340687b09e7f70e8c7cc.sample"
+
+[deps]
+
+source_file="res://content/base/audio/The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Weapons/Single Shot Sounds/sfx_weapon_singleshot5.wav"
+dest_files=["res://.godot/imported/sfx_weapon_singleshot5.wav-7b47fddd8658340687b09e7f70e8c7cc.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

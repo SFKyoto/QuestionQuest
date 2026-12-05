@@ -1,0 +1,82 @@
+[
+	{
+		"id": "base:capitals",
+		"theme": "base:geography"
+	},
+	{
+		"id": "base:brazil_geo",
+		"theme": "base:geography"
+	},
+	{
+		"id": "base:physical_geo",
+		"theme": "base:geography"
+	},
+	{
+		"id": "base:biology",
+		"theme": "base:science"
+	},
+	{
+		"id": "base:chemistry",
+		"theme": "base:science"
+	},
+	{
+		"id": "base:physics",
+		"theme": "base:science"
+	},
+	{
+		"id": "base:astronomy",
+		"theme": "base:science"
+	},
+	{
+		"id": "base:empire",
+		"theme": "base:history"
+	},
+	{
+		"id": "base:world_wars",
+		"theme": "base:history"
+	},
+	{
+		"id": "base:ancient",
+		"theme": "base:history"
+	},
+	{
+		"id": "base:painting",
+		"theme": "base:art"
+	},
+	{
+		"id": "base:music",
+		"theme": "base:art"
+	},
+	{
+		"id": "base:literature",
+		"theme": "base:art"
+	},
+	{
+		"id": "base:architecture",
+		"theme": "base:art"
+	},
+	{
+		"id": "base:cinema",
+		"theme": "base:entertainment"
+	},
+	{
+		"id": "base:games",
+		"theme": "base:entertainment"
+	},
+	{
+		"id": "base:sports",
+		"theme": "base:entertainment"
+	},
+	{
+		"id": "base:sql",
+		"theme": "base:programming"
+	},
+	{
+		"id": "base:java",
+		"theme": "base:programming"
+	},
+	{
+		"id": "base:logic",
+		"theme": "base:programming"
+	}
+]

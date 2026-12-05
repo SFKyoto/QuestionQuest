@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://c47xp16n1glsj"]
+
+[ext_resource type="Script" uid="uid://b8nf7h3nf05y8" path="res://ui/battle/battle_screen.gd" id="1_2rnqm"]
+
+[node name="BattleScreen" type="Control" unique_id=998375803]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2rnqm")
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=1686564248]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 20
+
+[node name="VBox" type="VBoxContainer" parent="Margin" unique_id=598247249]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TopBar" type="Label" parent="Margin/VBox" unique_id=1485301097]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+
+[node name="Arena" type="HBoxContainer" parent="Margin/VBox" unique_id=775572255]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PlayerSlot" type="CenterContainer" parent="Margin/VBox/Arena" unique_id=1365501805]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Spacer" type="Control" parent="Margin/VBox/Arena" unique_id=2024672985]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Enemies" type="HBoxContainer" parent="Margin/VBox/Arena" unique_id=596160551]
+unique_name_in_owner = true
+layout_mode = 2
+alignment = 1
+
+[node name="Log" type="Label" parent="Margin/VBox" unique_id=983284605]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(10, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 2
+
+[node name="Bottom" type="HBoxContainer" parent="Margin/VBox" unique_id=255670546]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Hand" type="HBoxContainer" parent="Margin/VBox/Bottom" unique_id=1891915104]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="EndTurnButton" type="Button" parent="Margin/VBox/Bottom" unique_id=475021314]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 60)
+layout_mode = 2
+text = "ui.battle.end_turn"
+
+[node name="ResultOverlay" type="Control" parent="." unique_id=1475673217]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="ResultOverlay" unique_id=519680897]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Center" type="CenterContainer" parent="ResultOverlay" unique_id=1219624409]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="ResultOverlay/Center" unique_id=1444363423]
+custom_minimum_size = Vector2(520, 0)
+layout_mode = 2
+
+[node name="Box" type="VBoxContainer" parent="ResultOverlay/Center/Panel" unique_id=924517485]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ResultLabel" type="Label" parent="ResultOverlay/Center/Panel/Box" unique_id=1083331554]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+autowrap_mode = 2
+
+[node name="ResultButton" type="Button" parent="ResultOverlay/Center/Panel/Box" unique_id=512528986]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
