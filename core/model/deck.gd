@@ -42,8 +42,9 @@ const FLAG_KEYWORDS := ["all_enemies", "pierce", "splash", "hits"]
 ## "Dano 9×2/2 · Veneno 3/1 · Área · Perfura" (acerto/erro). power_bonus soma ao dano do acerto.
 ## shown_damage >= 0 troca o dano do acerto pela conta da luta (prévia, Battle.damage_calc);
 ## damage_color pinta esse número (BBCode: só para RichTextLabel).
+## Nas multielementais, shown_damage2 / damage2_color fazem o mesmo para o segundo elemento.
 static func effect_text(card: Dictionary, power_bonus: float = 0.0, shown_damage := -1,
-		damage_color := "") -> String:
+		damage_color := "", shown_damage2 := -1, damage2_color := "") -> String:
 	var parts := []
 	var hit_status := Status.in_effect(card.hit)
 	var miss_status := Status.in_effect(card.miss)
@@ -62,8 +63,15 @@ static func effect_text(card: Dictionary, power_bonus: float = 0.0, shown_damage
 		if key == "damage" and Elements.of_card(card).size() > 1:   # "Dano Metal 3/1 + Fogo 3/1"
 			var second: String = card.element2
 			var dmg := TranslationServer.translate("ui.card.damage")
-			var first_txt := "%s %d/%d" % [Elements.display(card.element), on_hit, on_miss]
-			var second_txt := "%s %d/%d" % [Elements.display(second), int(card.hit.get("damage2", 0)), int(card.miss.get("damage2", 0))]
+			var hit1_txt := str(shown_damage if shown_damage >= 0 else on_hit)
+			if shown_damage >= 0 and damage_color != "":
+				hit1_txt = "[color=%s]%s[/color]" % [damage_color, hit1_txt]
+			var raw2 := int(card.hit.get("damage2", 0))
+			var hit2_txt := str(shown_damage2 if shown_damage2 >= 0 else raw2)
+			if shown_damage2 >= 0 and damage2_color != "":
+				hit2_txt = "[color=%s]%s[/color]" % [damage2_color, hit2_txt]
+			var first_txt := "%s %s/%d" % [Elements.display(card.element), hit1_txt, on_miss]
+			var second_txt := "%s %s/%d" % [Elements.display(second), hit2_txt, int(card.miss.get("damage2", 0))]
 			parts.append("%s %s + %s%s" % [dmg, first_txt, second_txt, _hits_suffix(card)])
 			continue
 		if on_hit <= 0 and on_miss <= 0:

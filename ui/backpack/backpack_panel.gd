@@ -365,6 +365,10 @@ func _drop(view: Control, point: Vector2) -> bool:
 			return true
 	elif view == offer_view:
 		return _drop_on_offers()
+	if held.is_locked() and view != bag_view:
+		Sound.play("error")
+		_show_tooltip(held, tr("ui.item.locked_note"))
+		return false
 	var offered: Item = held if _is_offer(held) else null
 	var target := _item_at(view, point)
 	if held.is_gem() and target and not target.is_gem() and target.free_sockets() > 0:
@@ -424,6 +428,10 @@ func _fly_home(item: Item) -> void:
 
 ## Soltar um item SEU nas ofertas: na loja, vende; na escolha, não faz nada.
 func _drop_on_offers() -> bool:
+	if held.is_locked():
+		Sound.play("error")
+		_show_tooltip(held, tr("ui.item.locked_note"))
+		return false
 	if offer_mode != "shop" or not Game.sell_item(held):
 		return false                              # continua na mão
 	Sound.play("sell")
@@ -460,6 +468,10 @@ func _send_to_other(view: Control, point: Vector2) -> void:
 		return
 	var item := held if held else _item_at(view, point)
 	if item == null:
+		return
+	if item.is_locked():
+		Sound.play("error")
+		_show_tooltip(item, tr("ui.item.locked_note"))
 		return
 	if view == offer_view and held == null:
 		_take_offer_directly(item)

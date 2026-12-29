@@ -9,11 +9,18 @@ signal answered(correct: bool)
 var _pt_opened := 0                            # PLAYTEST
 
 var _header: Label
+var _timer_box: HBoxContainer
+var _timer_bar: ProgressBar
+var _timer_label: Label
 var _question: Label
 var _options: VBoxContainer
 var _feedback: Label
 var _continue: Button
 var _correct := false
+var _answered := false
+var _current_question := {}
+var _time_limit := 0.0
+var _time_left := 0.0
 
 
 func _ready() -> void:
@@ -40,6 +47,24 @@ func _ready() -> void:
 	panel.add_child(box)
 
 	_header = _label(box, 14)
+
+	_timer_box = HBoxContainer.new()
+	_timer_box.add_theme_constant_override("separation", 10)
+	_timer_box.visible = false
+	box.add_child(_timer_box)
+
+	_timer_bar = ProgressBar.new()
+	_timer_bar.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	_timer_bar.custom_minimum_size = Vector2(0, 14)
+	_timer_bar.show_percentage = false
+	_timer_box.add_child(_timer_bar)
+
+	_timer_label = Label.new()
+	_timer_label.custom_minimum_size = Vector2(52, 0)
+	_timer_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	_timer_label.add_theme_font_size_override("font_size", 14)
+	_timer_box.add_child(_timer_label)
+
 	_question = _label(box, 22)
 	_options = VBoxContainer.new()
 	box.add_child(_options)
@@ -65,13 +90,22 @@ func open(card: Dictionary, question: Dictionary, element := "") -> void:
 		Elements.display(element),
 		QuestionBank.topic_name(Settings.allocation.get(element, "")),
 		"★".repeat(QuestionBank.tier(question))]
-	var shift := QuestionBank.shift(card, question)      # fora do tier da carta: bônus ou penalidade
+	var shift := QuestionBank.shift(card, question, Pact.question_tier_bonus(Game.pact))      # fora do tier da carta: bônus ou penalidade
 	if shift != 0:
 		_header.text += " " + tr("ui.question.shift") % roundi(Battle.TIER_SHIFT_BONUS * shift * 100)
 	var seen := QuestionStats.seen(question)
 	_header.text += " · " + (tr("ui.question.new") if seen == 0 else
 		tr("ui.question.history") % [QuestionStats.correct(question), seen])
 	_header.add_theme_color_override("font_color", Elements.color(element))
+	_current_question = question
+	_answered = false
+	_time_limit = Pact.question_time_limit(Game.pact)
+	_time_left = _time_limit
+	_timer_box.visible = _time_limit > 0.0
+	if _timer_box.visible:
+		_timer_bar.max_value = _time_limit
+		_timer_bar.value = _time_left
+		_update_timer_visual()
 	_question.text = Registry.text("questions", question.id, "", question.question)
 	_feedback.text = ""
 	_continue.visible = false
@@ -90,12 +124,53 @@ func open(card: Dictionary, question: Dictionary, element := "") -> void:
 	visible = true
 
 
+func _process(delta: float) -> void:
+	if not visible or _answered or _time_limit <= 0.0:
+		return
+	_time_left = maxf(0.0, _time_left - delta)
+	_timer_bar.value = _time_left
+	_update_timer_visual()
+	if _time_left <= 0.0:
+		_on_timeout()
+
+
+func _update_timer_visual() -> void:
+	_timer_label.text = tr("ui.question.timer") % ceili(_time_left)
+	var col := Color("7fe08a")
+	if _time_left < 3.0:
+		col = Color("ff5a5a")
+	elif _time_left < 6.0:
+		col = Color("ffbe4f")
+	_timer_label.add_theme_color_override("font_color", col)
+	_timer_bar.modulate = col
+
+
 func _input(event: InputEvent) -> void:
 	if visible and event is InputEventKey and event.pressed and event.keycode == KEY_B:
 		get_viewport().set_input_as_handled()
 
 
+func _on_timeout() -> void:
+	if _answered:
+		return
+	_answered = true
+	Playtest.note_answer(Time.get_ticks_msec() - _pt_opened)   # PLAYTEST
+	_correct = false
+	for button in _options.get_children():
+		button.disabled = true
+	var right := int(_current_question.get("answer", 0))
+	var opts: Array = _current_question.get("options", [])
+	var right_text := Registry.text("questions", str(_current_question.get("id", "")), ".opt%d" % right,
+		str(opts[right]) if right >= 0 and right < opts.size() else "")
+	_feedback.text = tr("ui.question.timeout") % right_text
+	_continue.visible = true
+	_continue.grab_focus()
+
+
 func _on_option(index: int, question: Dictionary, chosen: Button) -> void:
+	if _answered:
+		return
+	_answered = true
 	Playtest.note_answer(Time.get_ticks_msec() - _pt_opened)   # PLAYTEST: tempo até clicar
 	var right := int(question.answer)
 	_correct = index == right

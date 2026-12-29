@@ -24,7 +24,15 @@ A versão fica em Project Settings → Application → Config → Version e apar
 
 As versões até 0.5.1 foram reconstruídas em 2026-12-05 a partir das notas de desenvolvimento; antes disso o projeto não tinha versão.
 
-## Não lançado
+## 0.7.0 — 2026-12-29
+
+- added: New Game+ com **Pacto de Punição** (caveiras estilo Hades) na escolha de build — 8 modificadores com ranks (até ☠ 25): Trabalho Árduo (+dano inimigo), Calistenia (+vida inimiga), Consequências Duradouras (−cura, mín. 25%), Taxa de Conveniência (+preço na loja), Prova Difícil (+★ exigido sem bônus de +15%), Prazo de Prova (20s/12s no popup), Correção Severa (−3/−6 HP ao errar) e Menos Escolha (−1 opção de recompensa, mín. 2); salvo na run, exibido no mapa/combate/estatísticas e com recorde `best_heat` no perfil
+- added: visual de combate redesenhado — cenário atmosférico dinâmico por tema/elementos da zona com partículas suaves e piso em perspectiva, barra de HUD superior com orbe de energia, badges visuais de intenção no topo dos inimigos, avatares procedurais (jogador com mochila e 9 arquétipos de inimigo, incl. Mercador) com idle bob, hit-shake/flash e investida ao atacar
+- added: placas contínuas e contornos externos nos itens (sem linhas internas cortando itens multi-casa ou em L) com sombra suave atrás dos ícones
+- added: arte própria (`tools/art/make_custom_item_icons.py`) para os 5 itens em L (`first_mountain_hammer`, `stone_hammer`, `quarry_maul`, `tide_jar`, `grimoire`) e para o `wanted_poster`, respeitando 100% de transparência nas casas vazias
+- added: atacar o vendedor na loja para roubar o estoque não vendido e o ouro do caixa — luta difícil contra o Mercador (e Guarda da Guilda no 2º roubo), com consequências crescentes na run: Cartaz de Procurado preso na mochila (−3 de vida ao errar), inimigos +10% mais fortes por roubo, lojas futuras +75% mais caras sem serviços após o 1º roubo e virando Emboscadas da Guilda a partir do 2º
+- added: cartas redesenhadas no estilo Slay the Spire — medalhão de custo, janela de arte com ícone do item, moldura por elemento (dupla nas multielementais), cor de raridade, estrelas do tier, brilho dourado no ciclo Wu Xing, leque na mão com sobreposição automática e dicas de palavras-chave ao passar o mouse
+- added: dano ao vivo na carta também para cartas multielementais
 
 ## 0.6.1 — 2026-12-29
 

@@ -19,7 +19,7 @@ extends RefCounted
 ## O Registry calcula "_threat" (vida + 4 × maior ataque) e, nos encontros, "_elements".
 
 const KINDS := ["fight", "elite", "miniboss", "boss"]
-const ROLES := ["normal", "elite", "boss"]
+const ROLES := ["normal", "elite", "boss", "special"]
 
 ## Força extra por nível de zona acima do 1 (+15% de vida, +8% de ataque/bloqueio).
 const HP_PER_LEVEL := 0.15

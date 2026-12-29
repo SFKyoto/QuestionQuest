@@ -52,3 +52,5 @@ zone_themes.base:bleeding,Campo de Lâminas,Field of Blades
 zone_themes.base:chaos,Caos,Chaos
 zone_themes.base:fury,Fúria Elemental,Elemental Fury
 zone_themes.base:golems,Pedreira dos Golens,Golem Quarry
+enemies.base:shopkeeper,Mercador,Shopkeeper
+enemies.base:guild_guard,Guarda da Guilda,Guild Guard

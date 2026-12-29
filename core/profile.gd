@@ -15,7 +15,7 @@ extends RefCounted
 
 const PATH := "user://profile.json"
 const VERSION := 1
-const STATS := ["runs", "runs_started", "wins", "best_zone", "fights", "elites", "minibosses", "bosses"]
+const STATS := ["runs", "runs_started", "wins", "best_zone", "best_heat", "heat_wins", "fights", "elites", "minibosses", "bosses"]
 ## Contadores de combate (Game.count, passados ao perfil no fim da luta).
 const COMBAT := ["cards", "questions", "correct", "damage_dealt", "damage_taken", "block_gained", "block_used", "dot"]
 ## Os que também existem por elemento ("cards:fire"...); o dot ainda tem "dot:fusion".
@@ -59,6 +59,21 @@ static func all_stats() -> Dictionary:
 static func reach_zone(zone: int) -> void:
 	if zone > stat("best_zone"):
 		_stats["best_zone"] = zone
+		_save()
+
+
+## Vitória com Pacto de Punição (New Game+): registra maior caveira vencida e conta vitórias com pacto.
+static func record_heat(heat: int) -> void:
+	if heat <= 0:
+		return
+	_load()
+	var changed := false
+	if heat > int(_stats.get("best_heat", 0)):
+		_stats["best_heat"] = heat
+		changed = true
+	_stats["heat_wins"] = int(_stats.get("heat_wins", 0)) + 1
+	changed = true
+	if changed:
 		_save()
 
 

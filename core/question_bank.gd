@@ -123,15 +123,15 @@ static func _closest_tier(pool: Array, wanted: int) -> Array:
 	return pool
 
 
-## Tier que a carta pede: raridade + 1 (comum ★ … épica ★★★★, lendária e exótica ★★★★★).
-static func card_tier(card: Dictionary) -> int:
-	return clampi(int(card.get("tier", 0)) + 1, 1, MAX_TIER)
+## Tier que a carta pede: raridade + 1 + bônus do pacto (comum ★ … épica ★★★★, lendária e exótica ★★★★★).
+static func card_tier(card: Dictionary, tier_bonus := 0) -> int:
+	return clampi(int(card.get("tier", 0)) + 1 + tier_bonus, 1, MAX_TIER)
 
 
 ## Quantos tiers a pergunta está acima (+) ou abaixo (−) do tier da carta. O poder da
 ## carta vem da carta; a pergunta só muda o dano quando foge do tier dela.
-static func shift(card: Dictionary, q: Dictionary) -> int:
-	return 0 if q.is_empty() else tier(q) - card_tier(card)
+static func shift(card: Dictionary, q: Dictionary, tier_bonus := 0) -> int:
+	return 0 if q.is_empty() else tier(q) - card_tier(card, tier_bonus)
 
 
 static func _not_recent(pool: Array, asked: Dictionary) -> Array:

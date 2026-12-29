@@ -47,9 +47,16 @@ func _update_info() -> void:
 		Game.player_hp, Game.max_hp(), Game.gold()]
 	# dificuldade: quanto os inimigos desta zona são mais fortes que os do nível 1 (com o tema)
 	var power := Encounters.scale("fight", zone.level)    # ("scale" já é uma propriedade do Control)
-	var mult := ZoneThemes.difficulty(zone)
-	info.text += "\n" + tr("ui.map.level_info") % [zone.level, roundi((power.hp * mult - 1) * 100),
-		roundi((power.damage * mult - 1) * 100)]
+	var wanted_mult := 1.0 + Game.ROBBED_ENEMY_MULT * Game.shops_robbed
+	var mult := ZoneThemes.difficulty(zone) * wanted_mult
+	var hp_mult := mult * Pact.enemy_hp_mult(Game.pact)
+	var dmg_mult := mult * Pact.enemy_damage_mult(Game.pact)
+	info.text += "\n" + tr("ui.map.level_info") % [zone.level, roundi((power.hp * hp_mult - 1) * 100),
+		roundi((power.damage * dmg_mult - 1) * 100)]
+	if Game.heat() > 0:
+		info.text += " · ☠ %d" % Game.heat()
+	if Game.shops_robbed > 0:
+		info.text += " · " + tr("ui.map.wanted_status") % [Game.shops_robbed, roundi((wanted_mult - 1.0) * 100)]
 	var on_attack := ZoneThemes.on_attack(zone)
 	if not on_attack.is_empty():
 		info.text += " · " + tr("ui.map.zone_on_attack") % ", ".join(on_attack.keys().map(
@@ -67,18 +74,24 @@ func _scroll_to(view: MapView) -> void:
 func _describe_node(node: Dictionary) -> Dictionary:
 	var lines := []
 	var colors := []
+	var icon: String = node.kind
 	if node.kind != "fight":
 		var label: String = tr("ui.map." + node.kind)
-		if node.kind == "shop":
+		var color_hex: String = KIND_COLORS.get(node.kind, "ffffff")
+		if node.kind == "shop" and Game.is_shop_banned():
+			label = tr("ui.map.shop_ambush")
+			color_hex = "ff5a5a"
+			icon = "elite"
+		elif node.kind == "shop":
 			label = tr("ui.map.shop_" + node.get("shop_type", "mixed"))
-		lines.append("[b][color=#%s]%s[/color][/b]" % [KIND_COLORS.get(node.kind, "ffffff"), label])
+		lines.append("[b][color=#%s]%s[/color][/b]" % [color_hex, label])
 	for id in node.encounter.get("enemies", []):
 		var element: String = Registry.get_def("enemies", id).get("element", "")
 		lines.append("[color=#%s]%s[/color]" % [
 			Elements.color(element).to_html(false), Registry.display_name("enemies", id)])
 		if not Elements.color(element) in colors:
 			colors.append(Elements.color(element))
-	return {"icon": node.kind, "text": "\n".join(lines), "colors": colors}
+	return {"icon": icon, "text": "\n".join(lines), "colors": colors}
 
 
 ## Régua da esquerda: número do andar ("Fim" no último).
@@ -88,11 +101,16 @@ func _floor_label(layer: int) -> Array:
 
 
 func _on_node_chosen(node: Dictionary) -> void:
+	var is_fight: bool = node.kind in Encounters.KINDS or (node.kind == "shop" and Game.is_shop_banned())
 	# luta sem deck mínimo: abre a mochila em vez de andar
-	if node.kind in Encounters.KINDS and Deck.build(Game.backpack).size() < MIN_DECK:
+	if is_fight and Deck.build(Game.backpack).size() < MIN_DECK:
 		info.text = tr("ui.map.need_deck") % MIN_DECK
 		backpack_panel.open()
 		return
 	if Game.choose_node(node):
 		Sound.play("map_choose")
+		if node.kind == "shop" and Game.is_shop_banned():
+			Game.start_shop_ambush()
+			get_tree().change_scene_to_file(SCENES.fight)
+			return
 		get_tree().change_scene_to_file(SCENES.get(node.kind, SCENES.fight))

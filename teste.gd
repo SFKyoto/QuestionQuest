@@ -214,7 +214,203 @@ func _check_question_rotation() -> void:
 	_check_stats()
 	_check_zone_themes()
 	_check_multi_element()
+	_check_shop_robbery()
+	_check_pact()
 	_check_sound()
+
+
+## Pacto de Punição (New Game+): valida os 8 modificadores, clean/total_heat,
+## Prova Difícil (sem bônus de +15%), Correção Severa, Consequências Duradouras
+## (incl. dano negativo intacto e descanso sem redução dupla), Menos Escolha, save e perfil.
+func _check_pact() -> void:
+	var problems := []
+	if Pact.CONDITIONS.size() != 8 or Pact.max_heat() != 25:
+		problems.append("condições=%d max_heat=%d" % [Pact.CONDITIONS.size(), Pact.max_heat()])
+	var dirty := {"hard_labor": 99, "exam_timer": -1, "bogus": 3, "less_choice": 2}
+	var cleaned := Pact.clean(dirty)
+	if cleaned != {"hard_labor": 3, "less_choice": 1} or Pact.total_heat(cleaned) != 5:
+		problems.append("clean/heat inválido: %s -> %d" % [cleaned, Pact.total_heat(cleaned)])
+	if not is_equal_approx(Pact.enemy_damage_mult({"hard_labor": 2}), 1.3):
+		problems.append("hard_labor mult inválido")
+	if not is_equal_approx(Pact.enemy_hp_mult({"calisthenics": 3}), 1.45):
+		problems.append("calisthenics mult inválido")
+	if not is_equal_approx(Pact.heal_mult({"lasting_consequences": 3}), 0.25):
+		problems.append("lasting_consequences min inválido")
+	if not is_equal_approx(Pact.shop_price_mult({"convenience_fee": 2}), 1.7):
+		problems.append("convenience_fee mult inválido")
+	if Pact.question_time_limit({}) != 0.0 or Pact.question_time_limit({"exam_timer": 1}) != 20.0 or Pact.question_time_limit({"exam_timer": 2}) != 12.0:
+		problems.append("exam_timer limites inválidos")
+	if Pact.wrong_answer_damage({"strict_grading": 2}) != 6 or Pact.reward_option_penalty({"less_choice": 1}) != 1:
+		problems.append("strict_grading/less_choice inválidos")
+
+	# Prova Difícil: sobe o tier pedido sem dar bônus de +15%
+	var fake_card := {"id": "base:blade", "element": "metal", "cost": 0, "target": "enemy",
+		"hit": {"damage": 10}, "miss": {"damage": 0}, "power": 0.0, "tier": 0,
+		"skills": [], "source": null, "wuxing": []}
+	var q_t2 := {"id": "q:pact_t2", "difficulty": 2, "question": "?", "options": ["a", "b"], "answer": 0}
+	if QuestionBank.card_tier(fake_card, 1) != 2 or QuestionBank.shift(fake_card, q_t2, 1) != 0:
+		problems.append("hard_exam shift inválido: tier=%d shift=%d" % [QuestionBank.card_tier(fake_card, 1), QuestionBank.shift(fake_card, q_t2, 1)])
+	if QuestionBank.shift(fake_card, q_t2, 0) != 1:
+		problems.append("shift base alterado")
+
+	# Run com pacto: inimigos, preços, cura (e dano negativo intacto), descanso sem redução dupla
+	var test_pact := {"hard_labor": 2, "calisthenics": 2, "lasting_consequences": 2,
+		"convenience_fee": 1, "hard_exam": 1, "strict_grading": 2, "less_choice": 1}
+	Game.new_run("", test_pact)
+	if Game.heat() != 15:
+		problems.append("Game.heat() esperado 15, obteve %d" % Game.heat())
+	Game.choose_zone(Game.world.available()[0])
+	Game.choose_node(Game.zone_map.available()[0])
+	var scaled := Game.enemy_scale()
+	var base_run := Encounters.scale("fight", int(Game.current_zone().get("level", 1)))
+	var z_mult := ZoneThemes.difficulty(Game.current_zone())
+	if not is_equal_approx(scaled.hp, base_run.hp * z_mult * 1.3) or not is_equal_approx(scaled.damage, base_run.damage * z_mult * 1.3):
+		problems.append("enemy_scale não aplicou pacto: hp=%f dmg=%f" % [scaled.hp, scaled.damage])
+	if not is_equal_approx(Game.shop_price_mult(), 1.35):
+		problems.append("shop_price_mult inválido: %f" % Game.shop_price_mult())
+
+	Game.player_hp = 20
+	Game.heal(20)
+	if Game.player_hp != 30:
+		problems.append("heal(20) com -50%% deveria curar 10 -> hp=%d" % Game.player_hp)
+	Game.heal(-3)
+	if Game.player_hp != 27:
+		problems.append("heal(-3) não deveria ser reduzido -> hp=%d" % Game.player_hp)
+	var rest_node := Game.current_node()
+	rest_node["kind"] = "rest"
+	rest_node["done"] = false
+	var expected_rest := Game.rest_heal_amount()
+	var hp_before_rest := Game.player_hp
+	Game.rest("heal")
+	if Game.player_hp - hp_before_rest != mini(expected_rest, Game.max_hp() - hp_before_rest):
+		problems.append("descanso aplicou redução dupla: esperado +%d, real +%d" % [expected_rest, Game.player_hp - hp_before_rest])
+
+	# Correção Severa na batalha
+	var b := Battle.new({"enemies": ["base:empty_armor"], "kind": "fight"}, Game.backpack, scaled)
+	var e: Enemy = b.enemies[0]
+	b.hand.append(fake_card)
+	var hp_pre_miss := Game.player_hp
+	b.play(fake_card, e, q_t2, false)
+	if hp_pre_miss - Game.player_hp != 6:
+		problems.append("strict_grading deveria tirar 6 de vida, tirou %d" % (hp_pre_miss - Game.player_hp))
+
+	# Menos Escolha na recompensa (3 -> 2)
+	rest_node["kind"] = "fight"
+	rest_node["encounter"] = {"enemies": ["base:empty_armor"], "kind": "fight"}
+	Game.finish_fight()
+	if Game.pending_reward.get("options", []).size() != 2:
+		problems.append("less_choice deveria deixar 2 opções, deixou %d" % Game.pending_reward.get("options", []).size())
+
+	# Round-trip de save/load
+	var saved := Game.to_save()
+	Game.new_run()
+	if not Game.from_save(saved) or Game.pact != test_pact or Game.heat() != 15:
+		problems.append("RunSave perdeu pacto: %s heat=%d" % [Game.pact, Game.heat()])
+
+	# Perfil record_heat
+	Profile.reset()
+	Profile.record_heat(0)
+	if Profile.stat("best_heat") != 0 or Profile.stat("heat_wins") != 0:
+		problems.append("record_heat(0) não deveria gravar")
+	Profile.record_heat(7)
+	Profile.record_heat(3)
+	if Profile.stat("best_heat") != 7 or Profile.stat("heat_wins") != 2:
+		problems.append("record_heat errado: best=%d wins=%d" % [Profile.stat("best_heat"), Profile.stat("heat_wins")])
+
+	Game.new_run()
+	Profile.reset()
+	print("Pacto de Punição (NG+): ", "ok" if problems.is_empty() else problems)
+
+
+## Roubo da loja: Mercador e Guarda da Guilda nunca saem em lutas comuns, Cartaz de Procurado
+## nunca cai como relíquia aleatória, encher a mochila não perde item, preços/serviços/emboscada
+## escalam com shops_robbed e tudo sobrevive ao salvar/continuar.
+func _check_shop_robbery() -> void:
+	var problems := []
+	if Registry.get_def("enemies", "base:shopkeeper").is_empty() or Registry.get_def("enemies", "base:guild_guard").is_empty():
+		problems.append("inimigos base:shopkeeper / base:guild_guard ausentes")
+	for i in 100:
+		for kind in ["fight", "elite", "boss"]:
+			var enc := Encounters.generate(kind, Elements.ALL, 5)
+			for eid in enc.get("enemies", []):
+				if eid in ["base:shopkeeper", "base:guild_guard"]:
+					problems.append("%s apareceu em encontro comum %s" % [eid, kind])
+	for i in 100:
+		var relic := ItemFactory.random_relic()
+		if relic and relic.def.id == Game.WANTED_POSTER:
+			problems.append("wanted_poster caiu em random_relic()")
+
+	Game.new_run()
+	Game.choose_zone(Game.world.available()[0])
+	Game.choose_node(Game.zone_map.available()[0])
+	var shop_node := Game.current_node()
+	shop_node["kind"] = "shop"
+	shop_node["shop_type"] = "mixed"
+	shop_node.erase("stock")
+	shop_node.erase("shop_area")
+	shop_node["encounter"] = {}
+	var base_stock: Array = Game.shop_stock().duplicate(true)
+	if not Game.start_shop_robbery():
+		problems.append("start_shop_robbery falhou na 1a loja")
+	if not Game.is_shop_fight() or Game.resume_scene() != "res://ui/battle/battle_screen.tscn":
+		problems.append("resume_scene durante roubo: %s" % Game.resume_scene())
+	if Game.next_encounter().get("enemies", []) != ["base:shopkeeper"]:
+		problems.append("1o roubo deveria trazer apenas shopkeeper: %s" % [Game.next_encounter().get("enemies", [])])
+
+	# Enche a mochila inteira para testar o deslocamento seguro do Cartaz de Procurado
+	Game.backpack.items.clear()
+	for y in Game.backpack.size.y:
+		for x in Game.backpack.size.x:
+			var filler := ItemFactory.create("base:topaz", 0)
+			Game.backpack.place(filler, Vector2i(x, y))
+	var items_before := Game.backpack.items.size()
+	var res := Game.finish_fight()
+	if not res.get("robbery", false) or Game.shops_robbed != 1:
+		problems.append("finish_fight pos-roubo invalido: %s shops_robbed=%d" % [res, Game.shops_robbed])
+	if int(res.get("stolen", 0)) <= 0 or int(res.get("gold", 0)) < 40:
+		problems.append("saque inesperado: %s" % [res])
+	var posters := Game.backpack.items.filter(func(it): return it.def.id == Game.WANTED_POSTER)
+	if posters.size() != 1 or not posters[0].is_locked():
+		problems.append("wanted_poster nao entrou preso na mochila")
+	if Game.backpack.items.size() != items_before:
+		problems.append("mochila perdeu/duplicou contagem: %d -> %d" % [items_before, Game.backpack.items.size()])
+	if not Game.floor_area.items.any(func(it): return it.def.id == "base:topaz"):
+		problems.append("item deslocado nao caiu no chao")
+	if Game.sell_item(posters[0]):
+		problems.append("permitiu vender wanted_poster")
+
+	# 2a loja: servicos bloqueados, preco maior, guarda junto no 2o roubo e banimento depois
+	shop_node.erase("stock")
+	shop_node.erase("shop_area")
+	shop_node["robbed"] = false
+	shop_node["encounter"] = {}
+	Game.player_hp = 10
+	Game.add_gold(500)
+	if not Game.shop_services_blocked() or Game.buy_heal() or Game.buy_expansion():
+		problems.append("servicos nao foram bloqueados apos 1o roubo")
+	var inflated_stock := Game.shop_stock()
+	if inflated_stock.is_empty():
+		problems.append("2a loja veio sem estoque")
+	else:
+		var expected_price := roundi(Shop.price_of(inflated_stock[0].item) * Game.ROBBED_PRICE_MULT)
+		if inflated_stock[0].price != expected_price:
+			problems.append("preco inflado %d (esperado %d)" % [inflated_stock[0].price, expected_price])
+	Game.start_shop_robbery()
+	if Game.next_encounter().get("enemies", []) != ["base:shopkeeper", "base:guild_guard"]:
+		problems.append("2o roubo deveria trazer shopkeeper + guild_guard: %s" % [Game.next_encounter().get("enemies", [])])
+	var res2 := Game.finish_fight()
+	if Game.shops_robbed != 2 or not Game.is_shop_banned() or not res2.get("banned", false):
+		problems.append("2o roubo nao baniu lojas: shops_robbed=%d banned=%s" % [Game.shops_robbed, Game.is_shop_banned()])
+
+	# RunSave preserva shops_robbed e wanted_poster preso
+	var saved := Game.to_save()
+	Game.new_run()
+	if not Game.from_save(saved) or Game.shops_robbed != 2 or not Game.is_shop_banned():
+		problems.append("RunSave nao preservou shops_robbed=%d" % Game.shops_robbed)
+	if not Game.backpack.items.any(func(it): return it.def.id == Game.WANTED_POSTER and it.is_locked()):
+		problems.append("RunSave nao preservou wanted_poster preso")
+	Game.new_run()
+	print("Roubo da loja: ", "ok" if problems.is_empty() else problems)
 
 
 ## Sons: todo evento e trilha do audio.json abre um arquivo; os eventos usados pelas telas existem.
@@ -261,6 +457,10 @@ func _check_multi_element() -> void:
 	var hp := wolf.hp
 	battle.play(card, wolf, {}, false)
 	var expected := roundi(5 * 2.0 + 4 * Elements.damage_multiplier("fire", "wood"))
+	var calc_multi: Dictionary = battle.damage_calc(card, wolf, card.hit, true, 0, true)
+	var parts_multi: Array = calc_multi.get("part_hits", [])
+	if parts_multi.size() != 2 or int(parts_multi[0]) + int(parts_multi[1]) != expected:
+		problems.append("part_hits multielemental: %s (esperado soma %d)" % [parts_multi, expected])
 	if hp - wolf.hp != expected:
 		problems.append("dano %d (esperado %d: Metal ×2 + Fogo ×%.2f)" % [hp - wolf.hp, expected, Elements.damage_multiplier("fire", "wood")])
 	if Game.run_stats.get("damage_dealt:metal", 0) != 10 or Game.run_stats.get("damage_dealt:fire", 0) != expected - 10:

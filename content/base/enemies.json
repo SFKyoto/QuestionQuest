@@ -116,5 +116,8 @@
 	{"id": "base:ember_spirit_anc", "variant_of": "base:ember_spirit", "rank": "base:ancestral", "extra_moves": [{"id": "inferno", "attack": 6, "burn": 6, "weight": 1}]},
 	{"id": "base:chalk_golem_anc", "variant_of": "base:chalk_golem", "rank": "base:ancestral", "extra_moves": [{"id": "bastion", "block": 12, "fortified": 2, "crush": 1, "weight": 1}]},
 	{"id": "base:tin_soldier_anc", "variant_of": "base:tin_soldier", "rank": "base:ancestral", "extra_moves": [{"id": "command", "precision": 1, "strength": 2, "block": 6, "weight": 1}]},
-	{"id": "base:frost_wisp_anc", "variant_of": "base:frost_wisp", "rank": "base:ancestral", "extra_moves": [{"id": "flood", "attack": 4, "hits": 2, "current": 3, "weight": 1}]}
+	{"id": "base:frost_wisp_anc", "variant_of": "base:frost_wisp", "rank": "base:ancestral", "extra_moves": [{"id": "flood", "attack": 4, "hits": 2, "current": 3, "weight": 1}]},
+
+	{"id": "base:shopkeeper", "role": "special", "element": "metal", "hp": 90, "opener": "guard_counter", "moves": [{"id": "guard_counter", "block": 14, "strength": 2, "marked": 1, "weight": 1}, {"id": "gold_flurry", "attack": 6, "hits": 2, "weight": 2, "max_repeat": 2}, {"id": "vault_slam", "attack": 15, "vulnerable": 1, "weight": 1}, {"id": "potion_sip", "heal": 10, "block": 8, "weight": 1}]},
+	{"id": "base:guild_guard", "role": "special", "element": "earth", "hp": 42, "opener": "halt", "moves": [{"id": "halt", "attack": 7, "block": 10, "weak": 1, "weight": 1}, {"id": "halberd", "attack": 10, "weight": 2, "max_repeat": 2}, {"id": "shield_wall", "block": 12, "fortified": 1, "weight": 1}]}
 ]

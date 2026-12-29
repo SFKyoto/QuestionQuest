@@ -324,7 +324,8 @@ func can_play(card: Dictionary, target) -> bool:
 ## Evita as que já saíram na run (Game.asked_questions), não só nesta luta.
 func pick_question(card: Dictionary) -> Dictionary:
 	question_element = Elements.of_card(card).pick_random()       # multielemental: qualquer um dos dois
-	var q := QuestionBank.pick(question_element, QuestionBank.card_tier(card), Game.asked_questions)
+	var bonus := Pact.question_tier_bonus(Game.pact)
+	var q := QuestionBank.pick(question_element, QuestionBank.card_tier(card, bonus), Game.asked_questions)
 	if not q.is_empty():
 		Game.mark_asked(q.id)
 	return q
@@ -392,6 +393,12 @@ func _play(card: Dictionary, target, question: Dictionary, correct: bool) -> voi
 		Registry.display_name("cards", card.id), dealt, ctx.block, ctx.heal])
 	if not last_calc.is_empty():
 		messages.append(damage_text(card, last_calc))
+	if not correct:
+		var penalty := Pact.wrong_answer_damage(Game.pact)
+		if penalty > 0:
+			Game.player_hp -= penalty
+			Game.count("damage_taken", penalty)
+			messages.append(tr("battle.log.strict_grading") % penalty)
 	# por último: o bônus acima usou o tier efetivo de ANTES desta resposta
 	if not question.is_empty():
 		QuestionStats.record(question, correct)
@@ -488,6 +495,7 @@ func damage_calc(card: Dictionary, target: Enemy, effect: Dictionary, correct: b
 
 	var total := 0.0
 	var amount_sum := 0.0
+	var part_hits: Array = []
 	var parts := damage_parts(card, effect, correct)
 	for i in parts.size():
 		var amount: float = parts[i].amount + (flat if i == 0 else 0.0)
@@ -497,13 +505,16 @@ func damage_calc(card: Dictionary, target: Enemy, effect: Dictionary, correct: b
 			if element_pct != 0.0:
 				bonuses.append({"name": "%s/%s" % [Elements.display(parts[i].element),
 					Elements.display(target.element())], "pct": element_pct})
+		var part_total: float
 		if legacy_multiply:
-			total += amount * shared_mult * maxf(0.0, 1.0 + element_pct)
+			part_total = amount * shared_mult * maxf(0.0, 1.0 + element_pct)
 		else:
-			total += amount * maxf(0.0, 1.0 + shared + element_pct)
+			part_total = amount * maxf(0.0, 1.0 + shared + element_pct)
+		total += part_total
+		part_hits.append(maxi(0, int(round(part_total))))
 		amount_sum += amount
 	var per_hit := maxi(0, int(round(total)))
-	return {"per_hit": per_hit, "base": base, "amount": amount_sum, "adds": adds,
+	return {"per_hit": per_hit, "part_hits": part_hits, "base": base, "amount": amount_sum, "adds": adds,
 		"bonuses": bonuses, "mult": total / amount_sum if amount_sum > 0.0 else 1.0}
 
 
@@ -544,7 +555,8 @@ func damage_text(card: Dictionary, calc: Dictionary) -> String:
 
 ## main = é o alvo escolhido (só ele espalha o "splash" nos outros).
 func _deal_damage(card: Dictionary, target: Enemy, question: Dictionary, effect: Dictionary, correct: bool, main := true) -> int:
-	var calc := damage_calc(card, target, effect, correct, QuestionBank.shift(card, question) if correct else 0)
+	var shift_val := QuestionBank.shift(card, question, Pact.question_tier_bonus(Game.pact)) if correct else 0
+	var calc := damage_calc(card, target, effect, correct, shift_val)
 	if main:
 		last_calc = calc
 	var per_hit: int = calc.per_hit

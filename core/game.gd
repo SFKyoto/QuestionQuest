@@ -36,6 +36,13 @@ const GOLD_REWARD := {"fight": [15, 25], "elite": [30, 30], "miniboss": [40, 40]
 ## Descanso: escolher entre curar uma parte da vida ou aumentar a vida máxima.
 const REST_HEAL_PCT := 0.3
 const REST_MAX_HP := 4
+## Roubar a loja: consequências crescentes na run.
+const ROBBED_PRICE_MULT := 1.75
+const ROBBED_ENEMY_MULT := 0.10
+const SHOP_BAN_AT := 2
+const SHOP_CASH_BASE := 35
+const SHOP_CASH_PER_LEVEL := 5
+const WANTED_POSTER := "base:wanted_poster"
 
 
 var backpack: Backpack
@@ -44,6 +51,8 @@ var player_hp := 0
 var _known_max_hp := 0         # vida máxima na última sync_max_hp (para achar a diferença)
 var bonus_max_hp := 0          # vida máxima ganha em descansos (soma à dos itens)
 var backpack_expansions := 0   # quantas vezes a mochila foi aumentada nesta run
+var shops_robbed := 0          # quantas lojas o jogador atacou/roubou nesta run
+var pact := {}                 # Pacto de Punição ativo (Pact.CONDITIONS: id -> rank)
 var fights_won := 0
 var world: WorldMap
 var zone_map: ZoneMap          # null até escolher a primeira zona
@@ -78,13 +87,15 @@ func _ready() -> void:
 
 
 ## build: id em builds.json; vazio = a primeira liberada (ou os itens "starter", sem builds).
-func new_run(build := "") -> void:
+func new_run(build := "", run_pact: Dictionary = {}) -> void:
 	backpack = Backpack.new(GRID_SIZE)
 	floor_area = FloorArea.new(FLOOR_SIZE)
 	offer_area = FloorArea.new(OFFER_SIZE)
 	fights_won = 0
 	bonus_max_hp = 0
 	backpack_expansions = 0
+	shops_robbed = 0
+	pact = Pact.clean(run_pact)
 	pending_reward = {}
 	asked_questions = {}
 	_asked_count = 0
@@ -139,7 +150,13 @@ func armor() -> int:
 	return int(stat_total("armor"))
 
 
+func heat() -> int:
+	return Pact.total_heat(pact)
+
+
 func heal(amount: int) -> void:
+	if amount > 0:
+		amount = maxi(1, roundi(amount * Pact.heal_mult(pact)))
 	player_hp = mini(player_hp + amount, max_hp())
 
 
@@ -255,12 +272,14 @@ func next_encounter() -> Dictionary:
 
 
 ## Força dos inimigos: nível e tipo de nó (Encounters.scale) × dificuldade do tema da
-## zona; "on_attack" = status que todo ataque inimigo aplica (tema de zona).
+## zona × notoriedade por lojas roubadas; "on_attack" = status que todo ataque inimigo aplica.
 func enemy_scale() -> Dictionary:
-	var s := Encounters.scale(current_node().get("kind", "fight"), int(current_zone().get("level", 1)))
-	var mult := ZoneThemes.difficulty(current_zone())
-	s.hp *= mult
-	s.damage *= mult
+	var kind: String = current_node().get("kind", "fight")
+	var base_kind := "fight" if kind == "shop" else kind
+	var s := Encounters.scale(base_kind, int(current_zone().get("level", 1)))
+	var mult := ZoneThemes.difficulty(current_zone()) * (1.0 + ROBBED_ENEMY_MULT * shops_robbed)
+	s.hp *= mult * Pact.enemy_hp_mult(pact)
+	s.damage *= mult * Pact.enemy_damage_mult(pact)
 	s.on_attack = ZoneThemes.on_attack(current_zone())
 	return s
 
@@ -305,18 +324,25 @@ func theme_weights() -> Dictionary:
 
 
 func finish_fight() -> Dictionary:
-	for id in next_encounter().get("enemies", []):    # inimigos derrotados (requisitos de build)
+	var enc := next_encounter()
+	for id in enc.get("enemies", []):    # inimigos derrotados (requisitos de build)
 		count("kills:" + str(id))
 	flush_stats()
 	fights_won += 1
 	var kind: String = current_node().get("kind", "fight")
+	if enc.get("robbery", false):
+		return _finish_shop_robbery()
+	var is_ambush: bool = enc.get("ambush", false)
+	if is_ambush:
+		current_node()["encounter"] = {}
+	var reward_kind := "fight" if is_ambush else kind
 	Profile.add("fights")
-	if kind in ["elite", "miniboss", "boss"]:
-		Profile.add({"elite": "elites", "miniboss": "minibosses", "boss": "bosses"}[kind])
+	if reward_kind in ["elite", "miniboss", "boss"]:
+		Profile.add({"elite": "elites", "miniboss": "minibosses", "boss": "bosses"}[reward_kind])
 	var hp_before := player_hp
 	# depois de um chefe (fim de "ato") a vida volta toda, como em Slay the Spire
-	heal(max_hp() if kind == "boss" else HEAL_AFTER_FIGHT)
-	var gold_range: Array = GOLD_REWARD.get(kind, [0, 0])
+	heal(max_hp() if reward_kind == "boss" else HEAL_AFTER_FIGHT)
+	var gold_range: Array = GOLD_REWARD.get(reward_kind, GOLD_REWARD.fight)
 	var zone_reward := ZoneThemes.reward(current_zone())    # zona mais difícil, recompensa maior
 	var gold_won := roundi(randi_range(gold_range[0], gold_range[1]) * float(zone_reward.gold))
 	for stack in ItemFactory.coins(gold_won):
@@ -325,11 +351,13 @@ func finish_fight() -> Dictionary:
 	var next := next_after_node()
 	if next == "victory":
 		Profile.end_run(true)
+		Profile.record_heat(heat())
 	pending_reward = {}
 	if next != "victory":
-		var rule: Dictionary = REWARDS.get(kind, REWARDS.fight)
+		var rule: Dictionary = REWARDS.get(reward_kind, REWARDS.fight)
+		var option_count := maxi(2, int(rule.options) - Pact.reward_option_penalty(pact))
 		var options := []
-		for i in rule.options:
+		for i in option_count:
 			var min_tier: int = rule.min_tier
 			if zone_reward.tier_bonus > 0:
 				min_tier = maxi(min_tier, 0) + int(zone_reward.tier_bonus)
@@ -339,11 +367,11 @@ func finish_fight() -> Dictionary:
 		offer_area = FloorArea.new(OFFER_SIZE)
 		for item in options:
 			offer(offer_area, item)             # flutuam presas até o jogador escolher
-		for i in RELIC_DROPS.get(kind, 0):      # relíquia: extra, fora das opções
+		for i in RELIC_DROPS.get(reward_kind, 0):      # relíquia: extra, fora das opções
 			var relic := ItemFactory.random_relic()
 			if relic:
 				drop_to_floor(relic)
-		for item in ItemFactory.enemy_drops(next_encounter().get("enemies", [])):
+		for item in ItemFactory.enemy_drops(enc.get("enemies", [])):
 			drop_to_floor(item)                 # item do inimigo ("drops_from"): sempre cai
 		pending_reward = {"options": options, "picks": mini(rule.picks, options.size()), "taken": []}
 		Playtest.reward_offered(options, pending_reward.picks, player_hp - hp_before, gold_won)   # PLAYTEST
@@ -352,6 +380,33 @@ func finish_fight() -> Dictionary:
 		Playtest.run_ended(true)                   # PLAYTEST
 		RunSave.delete()
 	return {"healed": player_hp - hp_before, "gold": gold_won, "next": next}
+
+
+func _finish_shop_robbery() -> Dictionary:
+	Profile.add("fights")
+	shops_robbed += 1
+	var node := current_node()
+	node["robbed"] = true
+	node["encounter"] = {}
+	var hp_before := player_hp
+	heal(HEAL_AFTER_FIGHT)
+	var stolen := 0
+	for entry in shop_stock():
+		if not entry.sold:
+			entry.sold = true
+			if node.has("shop_area"):
+				shop_area().remove(entry.item)
+			drop_to_floor(entry.item)
+			stolen += 1
+	var gold_won := SHOP_CASH_BASE + SHOP_CASH_PER_LEVEL * int(current_zone().get("level", 1))
+	for stack in ItemFactory.coins(gold_won):
+		drop_to_floor(stack)
+	_grant_wanted_poster()
+	offer_area = FloorArea.new(OFFER_SIZE)
+	pending_reward = {}
+	save_run("zone_map")
+	return {"healed": player_hp - hp_before, "gold": gold_won, "stolen": stolen,
+		"robbery": true, "banned": is_shop_banned(), "next": next_after_node()}
 
 
 func is_reward_option(item: Item) -> bool:
@@ -461,7 +516,7 @@ func next_after_node() -> String:
 # ---------------------------------------------------------------- descanso
 
 func rest_heal_amount() -> int:
-	return roundi(max_hp() * REST_HEAL_PCT)
+	return maxi(1, roundi(max_hp() * REST_HEAL_PCT * Pact.heal_mult(pact)))
 
 
 ## O nó de descanso só pode ser usado uma vez ("done").
@@ -471,7 +526,7 @@ func rest(option: String) -> void:
 	Playtest.rest_chosen(option)                   # PLAYTEST
 	match option:
 		"heal":
-			heal(rest_heal_amount())
+			player_hp = mini(player_hp + rest_heal_amount(), max_hp())
 		"train":
 			bonus_max_hp += REST_MAX_HP
 			sync_max_hp()              # +4 de máxima = +4 de vida
@@ -527,6 +582,8 @@ func expansion_price() -> int:
 
 ## A mochila cresce para a direita ou para baixo, então nada que já está nela sai do lugar.
 func buy_expansion() -> bool:
+	if shop_services_blocked():
+		return false
 	var grow := next_expansion()
 	if grow == Vector2i.ZERO or not spend(expansion_price()):
 		return false
@@ -538,11 +595,63 @@ func buy_expansion() -> bool:
 
 # ---------------------------------------------------------------- loja
 
+func shop_price_mult() -> float:
+	return (ROBBED_PRICE_MULT if shops_robbed > 0 else 1.0) * Pact.shop_price_mult(pact)
+
+
+func shop_services_blocked() -> bool:
+	return shops_robbed > 0
+
+
+func is_shop_banned() -> bool:
+	return shops_robbed >= SHOP_BAN_AT
+
+
+func is_shop_fight() -> bool:
+	return current_node().get("kind", "") == "shop" and not current_node().get("encounter", {}).is_empty()
+
+
+func start_shop_robbery() -> bool:
+	var node := current_node()
+	if node.get("kind", "") != "shop" or node.get("robbed", false):
+		return false
+	if not shop_stock().any(func(e): return not e.sold):
+		return false
+	var enemies := ["base:shopkeeper"] if shops_robbed == 0 else ["base:shopkeeper", "base:guild_guard"]
+	node["encounter"] = {"id": "shop:robbery", "kind": "boss", "enemies": enemies, "robbery": true}
+	save_run("node")
+	return true
+
+
+func start_shop_ambush() -> void:
+	current_node()["encounter"] = {"id": "shop:ambush", "kind": "elite",
+		"enemies": ["base:guild_guard", "base:guild_guard"], "ambush": true}
+	save_run("node")
+
+
+## Entrega o Cartaz de Procurado preso na mochila; se ela estiver cheia, derruba um item
+## não preso para o chão para abrir espaço sem perder o item.
+func _grant_wanted_poster() -> void:
+	if backpack.items.any(func(i): return i.def.id == WANTED_POSTER):
+		return
+	var poster := ItemFactory.create(WANTED_POSTER)
+	if poster == null:
+		return
+	if not backpack.auto_place(poster):
+		var removable := backpack.items.filter(func(i): return not i.is_locked())
+		if not removable.is_empty():
+			var displaced: Item = removable.back()
+			backpack.remove(displaced)
+			drop_to_floor(displaced)
+		backpack.auto_place(poster)
+	sync_max_hp()
+
+
 ## Estoque da loja do nó atual. É sorteado na primeira visita e guardado no próprio nó.
 func shop_stock() -> Array:
 	var node := current_node()
 	if not node.has("stock"):
-		node["stock"] = Shop.make_stock(node.get("shop_type", "mixed"))
+		node["stock"] = Shop.make_stock(node.get("shop_type", "mixed"), shop_price_mult())
 		Playtest.shop_entered(node.get("shop_type", "mixed"), node.stock)   # PLAYTEST
 	return node.stock
 
@@ -585,9 +694,9 @@ func buy_item(item: Item) -> bool:
 
 
 ## Venda feita soltando um item na loja (da mochila ou do chão): o item some e as
-## moedas entram. Moedas e opções de recompensa não se vendem.
+## moedas entram. Moedas, opções de recompensa e itens presos não se vendem.
 func sell_item(item: Item) -> bool:
-	if item.is_gold() or is_reward_option(item):
+	if item.is_gold() or item.is_locked() or is_reward_option(item):
 		return false
 	backpack.remove(item)
 	floor_area.remove(item)
@@ -610,7 +719,7 @@ func buy(entry: Dictionary) -> bool:
 
 ## Vende um item do chão. As moedas vão direto para a mochila (ou para o chão, se não couber).
 func sell(item: Item) -> bool:
-	if not item in floor_area.items or item.is_gold() or is_reward_option(item):
+	if not item in floor_area.items or item.is_gold() or item.is_locked() or is_reward_option(item):
 		return false
 	floor_area.remove(item)
 	add_gold(Shop.sell_price(item))
@@ -620,6 +729,8 @@ func sell(item: Item) -> bool:
 
 ## Tira uma gema do socket pagando (a gema é destruída).
 func shop_remove_gem(item: Item, gem: Item) -> bool:
+	if shop_services_blocked():
+		return false
 	if not gem in item.gems or not spend(Shop.gem_remove_price(shop_type())):
 		return false
 	Playtest.shop_action("shop_service", {"service": "remove_gem", "item": item.def.id, "gem": gem.def.id})   # PLAYTEST
@@ -627,6 +738,8 @@ func shop_remove_gem(item: Item, gem: Item) -> bool:
 
 
 func buy_heal() -> bool:
+	if shop_services_blocked():
+		return false
 	if player_hp >= max_hp() or not spend(Shop.HEAL_PRICE):
 		return false
 	heal(Shop.HEAL_AMOUNT)
@@ -668,7 +781,7 @@ func to_save() -> Dictionary:
 		"backpack": _refs(table, backpack.items), "backpack_size": backpack.size,
 		"floor": _refs(table, floor_area.items), "offers": _refs(table, offer_area.items), "reward": reward,
 		"player_hp": player_hp, "known_max_hp": _known_max_hp, "bonus_max_hp": bonus_max_hp,
-		"backpack_expansions": backpack_expansions, "fights_won": fights_won,
+		"backpack_expansions": backpack_expansions, "shops_robbed": shops_robbed, "pact": pact.duplicate(), "fights_won": fights_won,
 		"asked_questions": asked_questions.duplicate(), "asked_count": _asked_count,
 		"tag_weights": tag_weights.duplicate(), "stats": run_stats.duplicate(),
 		"world": world.to_save(), "zone_map": zone_map.to_save() if zone_map else {},
@@ -726,6 +839,9 @@ func from_save(data: Dictionary) -> bool:
 	build_id = data.get("build_id", "")
 	bonus_max_hp = int(data.get("bonus_max_hp", 0))
 	backpack_expansions = int(data.get("backpack_expansions", 0))
+	shops_robbed = int(data.get("shops_robbed", 0))
+	var saved_pact: Variant = data.get("pact", {})
+	pact = Pact.clean(saved_pact) if saved_pact is Dictionary else {}
 	fights_won = int(data.get("fights_won", 0))
 	asked_questions = data.get("asked_questions", {}).duplicate()
 	_asked_count = int(data.get("asked_count", 0))
@@ -769,6 +885,8 @@ func resume_scene() -> String:
 		"reward":
 			return "res://ui/reward/reward_screen.tscn"
 		"node":
+			if is_shop_fight():
+				return "res://ui/battle/battle_screen.tscn"
 			var scenes: Dictionary = load("res://ui/map/zone_map_screen.gd").SCENES
 			return scenes.get(current_node().get("kind", "fight"), scenes.fight)
 	return "res://ui/map/world_map_screen.tscn"

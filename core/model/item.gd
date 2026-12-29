@@ -46,6 +46,10 @@ func is_gold() -> bool:
 	return def.get("kind", "item") == "gold"
 
 
+func is_locked() -> bool:
+	return bool(def.get("locked", false))
+
+
 ## Por que o item está DESATIVADO nesta mochila: chaves de tradução dos motivos
 ## (vazio = ativo). Item desativado fica no grid, mas não dá atributo, skill, carta
 ## nem conta como vizinho (Backpack.active_items).
@@ -255,6 +259,8 @@ func tooltip(bag: Backpack = null) -> Dictionary:
 	data.subtitle = tr("ui.item.gem") if is_gem() else Registry.display_name("rarities", rarity.get("id", ""))
 	if is_relic():
 		data.subtitle = tr("ui.item.relic") % data.subtitle
+	if is_locked():
+		data.lines.append("[color=#e57373]%s[/color]" % tr("ui.item.locked_desc"))
 	var placed := bag != null and self in bag.items
 	var active := placed and is_active(bag)
 	if placed:

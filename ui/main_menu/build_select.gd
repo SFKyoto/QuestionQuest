@@ -8,7 +8,10 @@ const GAP := 14
 var _card_w := 240.0
 
 var _selected := ""
+var _pact := {}
 var _cards := {}               # id -> PanelContainer
+var _pact_button: Button
+var _pact_panel: PactPanel
 var _start: Button
 
 
@@ -52,11 +55,22 @@ func _ready() -> void:
 	var spacer := Control.new()
 	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	buttons.add_child(spacer)
+	_pact_button = Button.new()
+	_pact_button.custom_minimum_size = Vector2(180, 48)
+	_pact_button.pressed.connect(func(): _pact_panel.open(_pact))
+	buttons.add_child(_pact_button)
 	_start = Button.new()
 	_start.text = tr("ui.builds.start")
 	_start.custom_minimum_size = Vector2(220, 48)
 	_start.pressed.connect(_on_start)
 	buttons.add_child(_start)
+
+	_pact_panel = PactPanel.new()
+	_pact_panel.changed.connect(func(p):
+		_pact = p
+		_update_pact_button())
+	add_child(_pact_panel)
+	_update_pact_button()
 
 	var first := Game.default_build()
 	_select(first.get("id", ""))
@@ -140,7 +154,20 @@ func _select(id: String) -> void:
 	_start.disabled = id == ""
 
 
+func _update_pact_button() -> void:
+	var heat := Pact.total_heat(_pact)
+	_pact_button.text = tr("ui.pact.button") % heat
+	if heat > 0:
+		_pact_button.add_theme_stylebox_override("normal", PixelArt.box(Color(0.24, 0.10, 0.11), Color("e05a5a"), 2, 6, 8))
+		_pact_button.add_theme_stylebox_override("hover", PixelArt.box(Color(0.32, 0.13, 0.14), Color("ff8080"), 2, 6, 8))
+		_pact_button.add_theme_color_override("font_color", Color("ffb3a7"))
+	else:
+		_pact_button.remove_theme_stylebox_override("normal")
+		_pact_button.remove_theme_stylebox_override("hover")
+		_pact_button.remove_theme_color_override("font_color")
+
+
 func _on_start() -> void:
 	Profile.add("runs_started")
-	Game.new_run(_selected)
+	Game.new_run(_selected, _pact)
 	get_tree().change_scene_to_file("res://ui/map/world_map_screen.tscn")

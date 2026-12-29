@@ -42,17 +42,17 @@ static func gem_remove_price(shop_type: String) -> int:
 
 
 ## Estoque novo: [{item, price, sold}]
-static func make_stock(shop_type := "mixed") -> Array:
+static func make_stock(shop_type := "mixed", price_mult := 1.0) -> Array:
 	var rule: Dictionary = TYPES.get(shop_type, TYPES.mixed)
 	var stock := []
 	for min_tier in rule.slots:
 		var item := ItemFactory.random_loot(min_tier, rule.kind)
 		if item:
-			stock.append({"item": item, "price": price_of(item), "sold": false})
+			stock.append({"item": item, "price": roundi(price_of(item) * price_mult), "sold": false})
 	for i in int(rule.relics):
 		var relic := ItemFactory.random_relic(stock.map(func(e): return e.item.def.id))
 		if relic:
-			stock.append({"item": relic, "price": price_of(relic), "sold": false})
+			stock.append({"item": relic, "price": roundi(price_of(relic) * price_mult), "sold": false})
 	return stock
 
 

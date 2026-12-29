@@ -108,7 +108,7 @@ static func random_loot(min_tier: int = -1, kind_filter := "") -> Item:
 	var owned := _owned_ids()
 	var pool := Registry.all("items").filter(func(d):
 		var kind: String = d.get("kind", "item")
-		return d.get("drop", true) and kind != "relic" and kind != "gold" and not d.has("drops_from") \
+		return d.get("drop", true) and not d.get("locked", false) and kind != "relic" and kind != "gold" and not d.has("drops_from") \
 			and (kind_filter == "" or kind == kind_filter) \
 			and not (is_fixed(d) and d.id in owned))
 	var picked := _weighted_pick(pool, func(d): return float(d.get("weight", 10)) * theme_mult(d.get("tags", [])))
@@ -139,7 +139,7 @@ static func _owned_ids() -> Array:
 static func random_relic(exclude: Array = []) -> Item:
 	var owned := _owned_ids() + exclude
 	var pool := Registry.all("items").filter(func(d):
-		return d.get("kind", "item") == "relic" and not d.id in owned and not d.has("drops_from"))
+		return d.get("kind", "item") == "relic" and not d.get("locked", false) and not d.id in owned and not d.has("drops_from"))
 	var picked := _weighted_pick(pool, func(d): return float(d.get("weight", 10)))
 	return create(picked.id) if not picked.is_empty() else null
 

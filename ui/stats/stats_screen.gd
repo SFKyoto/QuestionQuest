@@ -55,31 +55,40 @@ func _ready() -> void:
 func _run_source() -> Dictionary:
 	if embedded:
 		return {"stats": Game.run_stats, "build": Game.build_id, "fights": Game.fights_won,
-			"zone": Game.zone_number(), "floor": Game.floor_number() if Game.zone_map else 0}
+			"zone": Game.zone_number(), "floor": Game.floor_number() if Game.zone_map else 0,
+			"heat": Game.heat()}
 	var saved := RunSave.load_data()
 	if saved.is_empty():
 		return {}
 	var path: Array = saved.get("world", {}).get("path", [])
 	var zone_path: Array = saved.get("zone_map", {}).get("path", [])
+	var saved_pact: Variant = saved.get("pact", {})
+	var heat := Pact.total_heat(saved_pact) if saved_pact is Dictionary else 0
 	return {"stats": saved.get("stats", {}), "build": saved.get("build_id", ""),
-		"fights": int(saved.get("fights_won", 0)), "zone": path.size(), "floor": zone_path.size()}
+		"fights": int(saved.get("fights_won", 0)), "zone": path.size(), "floor": zone_path.size(),
+		"heat": heat}
 
 
 func _run_rows(run: Dictionary) -> Array:
 	var build: String = Registry.display_name("builds", run.build) if run.build != "" else "-"
 	var where: String = tr("ui.stats.where") % [run.zone, Game.ZONES_PER_RUN, run.floor, Game.ZONE_FLOORS]
-	return [[tr("ui.stats.build"), build], [tr("ui.stats.reached"), where],
+	var rows := [[tr("ui.stats.build"), build], [tr("ui.stats.reached"), where],
 		[tr("ui.stats.fights"), str(run.fights)]]
+	if int(run.get("heat", 0)) > 0:
+		rows.append([tr("ui.stats.heat"), "☠ %d" % int(run.heat)])
+	return rows
 
 
 func _player_rows() -> Array:
 	var p := Profile.all_stats()
 	var get_n := func(k): return str(int(p.get(k, 0)))
+	var best_heat := int(p.get("best_heat", 0))
 	return [
 		[tr("ui.stats.runs_started"), get_n.call("runs_started")],
 		[tr("ui.stats.runs_finished"), get_n.call("runs")],
 		[tr("ui.stats.wins"), get_n.call("wins")],
 		[tr("ui.stats.best_zone"), get_n.call("best_zone")],
+		[tr("ui.stats.best_heat"), "☠ %d" % best_heat if best_heat > 0 else "-"],
 		[tr("ui.stats.fights"), get_n.call("fights")],
 		[tr("ui.stats.elites"), get_n.call("elites")],
 		[tr("ui.stats.minibosses"), get_n.call("minibosses")],
