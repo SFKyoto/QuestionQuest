@@ -17,15 +17,21 @@ var popup: QuestionPopup
 var _targets: Array = []        # TargetView do jogador + inimigos
 var _draw_pile_view: PanelContainer     # contadores embaixo do botão de encerrar turno
 var _discard_view: PanelContainer
+var _pile_tooltip: ItemTooltip
+var _draw_tip := {}
+var _discard_tip := {}
+var _answering := false
 
 
 func _ready() -> void:
 	battle = Battle.new(Game.next_encounter(), Game.backpack, Game.enemy_scale())
 	Sound.music("boss" if Game.current_node().get("kind", "") in ["boss", "miniboss"] else "battle")
 
-	popup = QuestionPopup.new()
-	add_child(popup)                     # último filho = desenhado por cima
+	_pile_tooltip = ItemTooltip.new()
+	add_child(_pile_tooltip)
 	BackpackPanel.add_to(self, true)     # mochila só para consulta durante a luta
+	popup = QuestionPopup.new()
+	add_child(popup)                     # acima da mochila (e move_to_front ao abrir)
 	PauseMenu.add_to(self, false)        # na luta, sair não grava (a luta recomeça)
 
 	var player_view := TargetView.new().setup(battle, null)
@@ -60,8 +66,8 @@ func _refresh() -> void:
 		text += "   " + tr("ui.battle.cycle") % " / ".join(battle.last_elements.map(
 			func(e): return Elements.display(Elements.GENERATES[e])))
 	top_bar.text = text
-	_set_pile(_draw_pile_view, battle.draw_pile)
-	_set_pile(_discard_view, battle.discard)
+	_set_pile(_draw_pile_view, battle.draw_pile, tr("ui.battle.draw_pile"), true)
+	_set_pile(_discard_view, battle.discard, tr("ui.battle.discard_pile"), false)
 	log_label.text = "\n".join(battle.messages.slice(-5))   # 5: o acerto e a conta dele
 
 
@@ -83,8 +89,18 @@ func _build_side() -> void:
 	side.add_child(piles)
 	_draw_pile_view = _pile_view(tr("ui.battle.draw_pile"))
 	_discard_view = _pile_view(tr("ui.battle.discard_pile"))
+	_draw_pile_view.mouse_entered.connect(func(): _show_pile_tip(_draw_tip))
+	_draw_pile_view.mouse_exited.connect(func(): _pile_tooltip.hide_tooltip())
+	_discard_view.mouse_entered.connect(func(): _show_pile_tip(_discard_tip))
+	_discard_view.mouse_exited.connect(func(): _pile_tooltip.hide_tooltip())
 	piles.add_child(_draw_pile_view)
 	piles.add_child(_discard_view)
+
+
+func _show_pile_tip(data: Dictionary) -> void:
+	if data.is_empty() or popup.visible or result_overlay.visible:
+		return
+	_pile_tooltip.show_data(data)
 
 
 func _pile_view(title: String) -> PanelContainer:
@@ -108,23 +124,31 @@ func _pile_view(title: String) -> PanelContainer:
 	return panel
 
 
-## Número da pilha e a lista de cartas dela na dica do mouse ("3× Fagulha").
-func _set_pile(panel: PanelContainer, cards: Array) -> void:
+## Número da pilha e a lista de cartas dela na tooltip flutuante ("3× Fagulha").
+func _set_pile(panel: PanelContainer, cards: Array, title: String, is_draw: bool) -> void:
 	var count_label: Label = panel.get_child(0).get_child(1)
 	count_label.text = str(cards.size())
 	var counts := {}
 	for card in cards:
-		var name := Registry.display_name("cards", card.id)
-		counts[name] = int(counts.get(name, 0)) + 1
+		var card_name := Registry.display_name("cards", card.id)
+		counts[card_name] = int(counts.get(card_name, 0)) + 1
 	var names := counts.keys()
 	names.sort()
-	var lines := names.map(func(n): return "%d× %s" % [counts[n], n])
-	panel.tooltip_text = "\n".join(lines) if not lines.is_empty() else tr("ui.battle.pile_empty")
+	var lines: Array = names.map(func(n): return "%d× %s" % [counts[n], n])
+	if lines.is_empty():
+		lines = [tr("ui.battle.pile_empty")]
+	var data := {"title": title, "color": Color(0.85, 0.85, 0.95), "subtitle": str(cards.size()), "lines": lines, "keywords": []}
+	if is_draw:
+		_draw_tip = data
+	else:
+		_discard_tip = data
 
 
 # ---------------------------------------------------------------- ações
 
 func _on_card_dropped(card: Dictionary, target) -> void:
+	if _answering or popup.visible or result_overlay.visible:
+		return
 	if not battle.can_play(card, target):
 		Sound.play("error")
 		return
@@ -133,18 +157,27 @@ func _on_card_dropped(card: Dictionary, target) -> void:
 		battle.messages.append(tr("ui.battle.no_question"))
 		_refresh()
 		return
+	_pile_tooltip.hide_tooltip()
+	_answering = true
+	end_turn_button.disabled = true
+	end_turn_button.release_focus()
 	Sound.play("question_open")
 	popup.open(card, question, battle.question_element)
 	var correct: bool = await popup.answered
+	_answering = false
 	Sound.play("answer_correct" if correct else "answer_wrong")
 	var before := _snapshot()
 	battle.play(card, target, question, correct)
 	_sounds_after(before)
 	_refresh()
 	_check_end()
+	end_turn_button.disabled = result_overlay.visible
 
 
 func _on_end_turn() -> void:
+	if _answering or popup.visible or result_overlay.visible:
+		return
+	_pile_tooltip.hide_tooltip()
 	var before := _snapshot()
 	battle.end_turn()
 	_sounds_after(before)
@@ -209,5 +242,6 @@ func _show_result(text: String, button_key: String, next_scene: String) -> void:
 	result_label.text = text
 	result_button.text = tr(button_key)
 	result_button.pressed.connect(func(): get_tree().change_scene_to_file(next_scene))
+	_pile_tooltip.hide_tooltip()
 	end_turn_button.disabled = true
 	result_overlay.visible = true

@@ -123,7 +123,7 @@ func _ready() -> void:
 func _watch(view: Control) -> void:
 	view.pressed.connect(_on_pressed)
 	view.hovered.connect(func(item):
-		if held == null:
+		if visible and held == null:
 			_show_tooltip(item))
 
 
@@ -153,6 +153,8 @@ func open() -> void:
 	floor_view.container = Game.floor_area      # e o chão, quando o jogador anda
 	if offer_view:
 		offer_view.container = _offer_area()
+	_preview_key = ""
+	tooltip.hide_tooltip()
 	visible = true
 	_refresh()
 
@@ -480,6 +482,7 @@ func _send_to_other(view: Control, point: Vector2) -> void:
 		return
 	held = null
 	_after_change()
+	_show_tooltip(_item_at(view, point))
 
 
 func _take_offer_directly(item: Item) -> void:
@@ -497,6 +500,7 @@ func _take_offer_directly(item: Item) -> void:
 		return
 	_accept_offer(item)
 	_after_change()
+	_show_tooltip(_item_at(offer_view, get_global_mouse_position()))
 
 
 ## Devolve o item da mão para onde ele estava (oferta: para o lugar dela).
@@ -560,6 +564,18 @@ func _preview_held(global_point: Vector2) -> void:
 		tooltip.show_data(data, tr("ui.backpack.preview"))
 	else:
 		tooltip.show_data(held.tooltip(null))
+
+
+func _process(_delta: float) -> void:
+	if not visible:
+		if tooltip and tooltip.visible:
+			tooltip.hide_tooltip()
+		return
+	if held == null and tooltip and tooltip.visible:
+		var mouse := get_global_mouse_position()
+		var view := _view_at(mouse)
+		if view == null or _item_at(view, mouse) == null:
+			tooltip.hide_tooltip()
 
 
 func _view_at(global_point: Vector2) -> Control:

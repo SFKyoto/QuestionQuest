@@ -508,13 +508,13 @@ func damage_calc(card: Dictionary, target: Enemy, effect: Dictionary, correct: b
 
 
 ## Prévia da barra de vida: quanto de VIDA o alvo perderia com a carta, no acerto
-## (pergunta fácil, como o número da carta) ou no erro. Conta golpes, bloqueio,
+## (no tier da carta, shift = 0, como o número da carta) ou no erro. Conta golpes, bloqueio,
 ## perfurar e o bônus por golpe levado (Erosão). Não muda nada na luta.
 func preview_hp_loss(card: Dictionary, target: Enemy, correct: bool) -> int:
 	var effect: Dictionary = card.hit if correct else card.miss
 	if float(effect.get("damage", 0)) + float(effect.get("damage2", 0)) <= 0.0:
 		return 0
-	var per_hit: int = damage_calc(card, target, effect, correct, 1, true).per_hit
+	var per_hit: int = damage_calc(card, target, effect, correct, 0, true).per_hit
 	var block := target.block
 	var hp := target.hp
 	var lost := 0

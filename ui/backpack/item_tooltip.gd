@@ -17,6 +17,8 @@ const KEYWORD_WIDTH := 250
 const GAP := 8
 const MOUSE_OFFSET := Vector2(20, 20)
 const MARGIN := 4.0
+const BAR_GAP := 2.0
+const BAR_WIDTH := 3.0
 const AUTO_SPEED := 45.0        # px/s descendo (subindo é o dobro)
 const AUTO_PAUSE := 1.5         # s parada no topo e no fim
 const WHEEL_STEP := 48.0
@@ -89,6 +91,7 @@ func show_data(data: Dictionary, note := "") -> void:
 		_keywords.add_child(box)
 	visible = true
 	_place()
+	_place.call_deferred()
 
 
 func hide_tooltip() -> void:
@@ -143,30 +146,36 @@ func _auto_scroll(delta: float) -> void:
 func _place() -> void:
 	_main.reset_size()
 	_keywords.reset_size()
-	var main_size := _main.size
-	var kw_size := _keywords.size if _keywords.get_child_count() > 0 else Vector2.ZERO
-	var total := Vector2(main_size.x + (GAP + kw_size.x if kw_size.x > 0 else 0.0),
-		maxf(main_size.y, kw_size.y))
-	var screen := get_viewport_rect().size
-	var visible_h := minf(total.y, screen.y - 2 * MARGIN)
-	_overflow = maxf(0.0, total.y - visible_h)
+	var main_size: Vector2 = _main.get_combined_minimum_size().max(_main.size)
+	var kw_size: Vector2 = _keywords.get_combined_minimum_size().max(_keywords.size) if _keywords.get_child_count() > 0 else Vector2.ZERO
+	var total_w: float = main_size.x + (GAP + kw_size.x if kw_size.x > 0.0 else 0.0)
+	var total_h: float = maxf(main_size.y, kw_size.y)
+	var screen: Vector2 = get_viewport_rect().size
+	var visible_h: float = minf(total_h, maxf(1.0, screen.y - 2.0 * MARGIN))
+	_overflow = maxf(0.0, total_h - visible_h)
 	_scroll = clampf(_scroll, 0.0, _overflow)
-	var mouse := get_viewport().get_mouse_position()
-	var pos := mouse + MOUSE_OFFSET
-	if pos.x + total.x > screen.x:
-		pos.x = mouse.x - MOUSE_OFFSET.x - total.x
-	pos.x = clampf(pos.x, MARGIN, maxf(MARGIN, screen.x - total.x - MARGIN))
+	var bar_extra: float = (BAR_GAP + BAR_WIDTH) if _overflow > 0.0 else 0.0
+	var visible_w: float = minf(total_w, maxf(1.0, screen.x - 2.0 * MARGIN - bar_extra))
+	var outer_w: float = visible_w + bar_extra
+	var mouse: Vector2 = get_viewport().get_mouse_position()
+	var pos: Vector2 = mouse + MOUSE_OFFSET
+	if pos.x + outer_w > screen.x:
+		pos.x = mouse.x - MOUSE_OFFSET.x - outer_w
+	pos.x = clampf(pos.x, MARGIN, maxf(MARGIN, screen.x - outer_w - MARGIN))
 	pos.y = clampf(pos.y, MARGIN, maxf(MARGIN, screen.y - visible_h - MARGIN))
 	global_position = pos
+	size = Vector2(outer_w, visible_h)
 	_clip.position = Vector2.ZERO
-	_clip.size = Vector2(total.x, visible_h)
-	_main.position = Vector2(0, -_scroll)
-	_keywords.position = Vector2(main_size.x + GAP, -_scroll)
+	_clip.size = Vector2(visible_w, visible_h)
+	var main_over: float = maxf(0.0, main_size.y - visible_h)
+	var kw_over: float = maxf(0.0, kw_size.y - visible_h)
+	_main.position = Vector2(0.0, -minf(_scroll, main_over))
+	_keywords.position = Vector2(main_size.x + GAP, -minf(_scroll, kw_over))
 	_bar.visible = _overflow > 0.0
 	if _bar.visible:
-		var bar_h := maxf(16.0, visible_h * visible_h / total.y)
-		_bar.size = Vector2(3, bar_h)
-		_bar.position = Vector2(total.x + 2, (visible_h - bar_h) * _scroll / _overflow)
+		var bar_h: float = maxf(16.0, visible_h * visible_h / total_h)
+		_bar.size = Vector2(BAR_WIDTH, bar_h)
+		_bar.position = Vector2(visible_w + BAR_GAP, (visible_h - bar_h) * _scroll / _overflow)
 
 
 static func _box(bg: Color, border: Color) -> PanelContainer:

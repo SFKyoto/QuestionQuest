@@ -20,6 +20,7 @@ func setup(grid: Backpack, owner_panel: BackpackPanel, size_px: int) -> GridView
 	refresh_size()
 	mouse_exited.connect(func():
 		_hover_cell = Vector2i(-1, -1)
+		hovered.emit(null)
 		queue_redraw())
 	PixelArt.attach(self, _draw_labels)             # arte pixelada (opção) + textos nítidos
 	return self

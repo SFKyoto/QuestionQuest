@@ -54,6 +54,10 @@ func _ready() -> void:
 
 ## element = elemento da pergunta (carta multielemental: um dos dois; vazio = o da carta).
 func open(card: Dictionary, question: Dictionary, element := "") -> void:
+	move_to_front()
+	var focus_owner := get_viewport().gui_get_focus_owner()
+	if focus_owner:
+		focus_owner.release_focus()
 	_pt_opened = Time.get_ticks_msec()             # PLAYTEST
 	if element == "":
 		element = card.element
@@ -84,6 +88,11 @@ func open(card: Dictionary, question: Dictionary, element := "") -> void:
 		button.pressed.connect(_on_option.bind(i, question, button))
 		_options.add_child(button)
 	visible = true
+
+
+func _input(event: InputEvent) -> void:
+	if visible and event is InputEventKey and event.pressed and event.keycode == KEY_B:
+		get_viewport().set_input_as_handled()
 
 
 func _on_option(index: int, question: Dictionary, chosen: Button) -> void:

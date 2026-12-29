@@ -1655,7 +1655,7 @@ func _same_spot(a: Item, b: Item) -> bool:
 	return false
 
 
-## Itens de moeda: Avareza conta pilhas de moedas vizinhas; Guarda Dourada conta o ouro.
+## Itens de moeda: Avareza conta moedas vizinhas; Guarda Dourada conta o ouro total.
 func _check_coin_items() -> void:
 	var problems := []
 	Game.new_run()
@@ -1668,22 +1668,29 @@ func _check_coin_items() -> void:
 	var below: Item = ItemFactory.coins(10)[0]
 	Game.backpack.place(left, Vector2i(0, 1))
 	Game.backpack.place(below, Vector2i(2, 2))
-	var with_two: float = power.call()
-	if with_two - alone != 4:
-		problems.append("Avareza com 2 pilhas vizinhas deu +%s (esperado +4)" % (with_two - alone))
+	var with_20: float = power.call()
+	if with_20 - alone != 1:
+		problems.append("Avareza com 20 moedas vizinhas (2 pilhas de 10) deu +%s (esperado +1)" % (with_20 - alone))
 	if not scale.uses_neighbors():
 		problems.append("a Balança não marcou uses_neighbors")
+
+	left.count = 45                                      # 55 moedas vizinhas -> +2
+	var with_55: float = power.call()
+	if with_55 - alone != 2:
+		problems.append("Avareza com 55 moedas vizinhas deu +%s (esperado +2)" % (with_55 - alone))
+
+	var far_coins: Item = ItemFactory.coins(40)[0]
+	Game.backpack.place(far_coins, Vector2i(5, 4))       # longe da Balança: não entra na Avareza
+	var with_far: float = power.call()
+	if with_far - alone != 2:
+		problems.append("Avareza contou moedas longe da Balança: +%s (esperado +2)" % (with_far - alone))
 
 	var guard := ItemFactory.create("base:gilded_shield", 0)
 	Game.backpack.place(guard, Vector2i(4, 2))
 	var skill: Dictionary = guard.skills().filter(func(k): return k.id == "base:golden_guard")[0]
-	var n := Skills.times(skill, guard, Game.backpack)   # 20 moedas -> 1
-	if n != 1:
-		problems.append("Guarda Dourada com 20 moedas: %d (esperado 1)" % n)
-	left.count = 45                                      # 55 moedas -> 2
-	n = Skills.times(skill, guard, Game.backpack)
-	if n != 2:
-		problems.append("Guarda Dourada com 55 moedas: %d (esperado 2)" % n)
+	var n := Skills.times(skill, guard, Game.backpack)   # 95 moedas na mochila -> 4
+	if n != 4:
+		problems.append("Guarda Dourada com 95 moedas: %d (esperado 4)" % n)
 	if guard.uses_neighbors():
 		problems.append("Guarda Dourada não usa vizinhos, mas marcou uses_neighbors")
 	Game.new_run()
@@ -1867,6 +1874,12 @@ func _check_tier_shift() -> void:
 				problems.append("bônus de pergunta no tier da carta")
 			if shift != 0 and (question_bonus.is_empty() or not is_equal_approx(question_bonus[0].pct, 0.15 * shift)):
 				problems.append("shift %d: bônus %s" % [shift, question_bonus])
+		e.block = 0
+		if int(attack.hit.get("hits", 1)) == 1 and float(attack.hit.get("damage2", 0)) <= 0.0:
+			var expected_loss: int = mini(e.hp, battle.damage_calc(attack, e, attack.hit, true, 0, true).per_hit)
+			var got_loss: int = battle.preview_hp_loss(attack, e, true)
+			if got_loss != expected_loss:
+				problems.append("preview_hp_loss deu %d (esperado %d, shift = 0)" % [got_loss, expected_loss])
 	print("Tier da carta: ", "ok" if problems.is_empty() else problems)
 
 

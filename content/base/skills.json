@@ -32,7 +32,7 @@
 	{"id": "base:phoenix", "trigger": "answer_wrong", "effect": "keep_combo", "rarity": "base:legendary"},
 	{"id": "base:colossus", "trigger": "passive", "effect": "add_stat", "stat": "max_hp", "value": 30, "rarity": "base:legendary"},
 
-	{"id": "base:avarice", "trigger": "build_deck", "effect": "power_self", "per": "adjacent", "per_kind": "gold", "value": 2, "rarity": "base:uncommon", "requires": {"cards": true}},
+	{"id": "base:avarice", "trigger": "build_deck", "effect": "power_self", "per": "adjacent_gold", "per_amount": 20, "value": 1, "rarity": "base:uncommon", "requires": {"cards": true}},
 	{"id": "base:golden_guard", "item_tags": ["armor"], "trigger": "turn_start", "effect": "gain_block", "per": "gold", "per_amount": 20, "value": 1, "rarity": "base:rare"},
 
 	{"id": "base:relic_start_status", "trigger": "battle_start", "effect": "gain_status", "status": "base:strength", "value": 1, "random": false, "rarity": "base:rare"},

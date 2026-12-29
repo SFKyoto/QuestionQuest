@@ -62,7 +62,7 @@ skills.base:phoenix.desc,errar nunca zera o combo,wrong answers never reset the 
 skills.base:colossus,Colosso,Colossus
 skills.base:colossus.desc,+{value} de vida máxima,+{value} max health
 skills.base:avarice,Avareza,Avarice
-skills.base:avarice.desc,+{value} de poder nas cartas deste item por pilha de moedas vizinha,+{value} power on this item's cards per adjacent coin stack
+skills.base:avarice.desc,"+{value} de poder nas cartas deste item a cada {per_amount} moedas vizinhas","+{value} power on this item's cards per {per_amount} adjacent coins"
 skills.base:golden_guard,Guarda Dourada,Golden Guard
 skills.base:golden_guard.desc,"no início do turno, {value} de bloqueio a cada {per_amount} moedas na mochila","at turn start, {value} block per {per_amount} coins in the backpack"
 skills.base:relic_start_status,Preparo,Preparation

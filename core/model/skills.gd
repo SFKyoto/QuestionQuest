@@ -109,10 +109,11 @@ static func _conditions_ok(skill: Dictionary, item: Item, ctx: Dictionary) -> bo
 
 
 ## Quantas vezes aplicar:
-##   sem "per"          -> 1
-##   "per": "adjacent"  -> nº de vizinhos; filtros opcionais: "per_element" (vizinho com
-##                         carta desse elemento) e "per_kind" (vizinho desse kind: "gold" = moedas)
-##   "per": "gold"      -> moedas na mochila ÷ "per_amount" (padrão 10), arredondado para baixo
+##   sem "per"            -> 1
+##   "per": "adjacent"    -> nº de vizinhos; filtros opcionais: "per_element" (vizinho com
+##                           carta desse elemento) e "per_kind" (vizinho desse kind: "gold" = moedas)
+##   "per": "adjacent_gold" -> soma das moedas nos vizinhos "gold" ÷ "per_amount" (padrão 10)
+##   "per": "gold"        -> moedas na mochila ÷ "per_amount" (padrão 10), arredondado para baixo
 static func times(skill: Dictionary, item: Item, bag: Backpack) -> int:
 	match skill.get("per", ""):
 		"adjacent":
@@ -124,6 +125,12 @@ static func times(skill: Dictionary, item: Item, bag: Backpack) -> int:
 					continue
 				n += 1
 			return n
+		"adjacent_gold":
+			var coins := 0
+			for other in bag.neighbors(item):
+				if other.is_gold():
+					coins += other.count
+			return coins / maxi(1, int(skill.get("per_amount", 10)))
 		"gold":
 			return bag.total_count(ItemFactory.COINS) / maxi(1, int(skill.get("per_amount", 10)))
 	return 1

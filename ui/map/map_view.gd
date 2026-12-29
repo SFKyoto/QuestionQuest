@@ -28,6 +28,7 @@ var _describe: Callable
 var _layer_label: Callable       # vazio = sem régua
 var _buttons: Array = []         # [{node, button}]
 var _tooltip: ItemTooltip = null # dica dos nós que têm "tooltip" no info
+var _hover_button: Control = null
 
 
 func setup(m: LayeredMap, describe: Callable, size_of_node := Vector2(190, 70), spacing := 110.0,
@@ -45,8 +46,13 @@ func setup(m: LayeredMap, describe: Callable, size_of_node := Vector2(190, 70), 
 			var button := MapNodeButton.new().setup(_describe.call(node), _state_of(node), node_size)
 			button.pressed.connect(func(): node_chosen.emit(node))
 			if button.info.has("tooltip"):
-				button.mouse_entered.connect(func(): _node_tooltip().show_data(button.info.tooltip))
-				button.mouse_exited.connect(func(): _node_tooltip().hide_tooltip())
+				button.mouse_entered.connect(func():
+					_hover_button = button
+					_node_tooltip().show_data(button.info.tooltip))
+				button.mouse_exited.connect(func():
+					if _hover_button == button:
+						_hover_button = null
+						_node_tooltip().hide_tooltip())
 			add_child(button)
 			_buttons.append({"node": node, "button": button, "text": null})
 	# arte pixelada: um filtro por cima de tudo (linhas, nós, ícones) e, acima dele, os
@@ -71,6 +77,21 @@ func _node_tooltip() -> ItemTooltip:
 		_tooltip = ItemTooltip.new()
 		get_tree().current_scene.add_child(_tooltip)
 	return _tooltip
+
+
+func _process(_delta: float) -> void:
+	if _tooltip != null and _tooltip.visible:
+		if _hover_button == null or not is_instance_valid(_hover_button) \
+				or not _hover_button.is_visible_in_tree() \
+				or get_viewport().gui_get_hovered_control() != _hover_button:
+			_hover_button = null
+			_tooltip.hide_tooltip()
+
+
+func _exit_tree() -> void:
+	if _tooltip != null and is_instance_valid(_tooltip):
+		_tooltip.queue_free()
+		_tooltip = null
 
 
 ## Texto de um elemento com a cor dele, para usar no BBCode dos nós.

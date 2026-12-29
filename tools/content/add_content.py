@@ -36,9 +36,9 @@ SKILLS = [
      ("Fênix", "Phoenix"), ("errar nunca zera o combo", "wrong answers never reset the combo")),
     ({"id": "base:colossus", "trigger": "passive", "effect": "add_stat", "stat": "max_hp", "value": 30, "rarity": "base:legendary"},
      ("Colosso", "Colossus"), ("+{value} de vida máxima", "+{value} max health")),
-    # moedas: "per_kind": "gold" conta pilhas de moedas vizinhas; "per": "gold" conta o ouro da mochila
-    ({"id": "base:avarice", "trigger": "build_deck", "effect": "power_self", "per": "adjacent", "per_kind": "gold", "value": 2, "rarity": "base:uncommon", "requires": {"cards": True}},
-     ("Avareza", "Avarice"), ("+{value} de poder nas cartas deste item por pilha de moedas vizinha", "+{value} power on this item's cards per adjacent coin stack")),
+    # moedas: "per": "adjacent_gold" conta a quantidade de moedas vizinhas; "per": "gold" conta o ouro da mochila
+    ({"id": "base:avarice", "trigger": "build_deck", "effect": "power_self", "per": "adjacent_gold", "per_amount": 20, "value": 1, "rarity": "base:uncommon", "requires": {"cards": True}},
+     ("Avareza", "Avarice"), ("+{value} de poder nas cartas deste item a cada {per_amount} moedas vizinhas", "+{value} power on this item's cards per {per_amount} adjacent coins")),
     ({"id": "base:golden_guard", "trigger": "turn_start", "effect": "gain_block", "per": "gold", "per_amount": 20, "value": 1, "rarity": "base:rare"},
      ("Guarda Dourada", "Golden Guard"), ("no início do turno, {value} de bloqueio a cada {per_amount} moedas na mochila", "at turn start, {value} block per {per_amount} coins in the backpack")),
     # --- 27/11: skills de relíquia (não sorteadas em itens: "random": False)

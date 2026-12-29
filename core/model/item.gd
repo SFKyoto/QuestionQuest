@@ -302,7 +302,8 @@ func tooltip(bag: Backpack = null) -> Dictionary:
 			text += "\n" + _highlight(note, true)
 		for w in g.wuxing:
 			var key := "ui.item.wuxing_feeds" if w.delta > 0 else "ui.item.wuxing_overcomes"
-			text += "\n" + _signed(w.delta, tr(key) % [w.delta, w.item.display_name(), Elements.display(c.element)])
+			var card_elements := " + ".join(Elements.of_card(c).map(func(e): return Elements.display(e)))
+			text += "\n" + _signed(w.delta, tr(key) % [w.delta, w.item.display_name(), card_elements])
 		_add_keyword(data, card_name, Elements.color(c.element), text)
 		for key in Deck.keywords(c):
 			if Status.resolve(key) != "":
@@ -323,8 +324,15 @@ func tooltip(bag: Backpack = null) -> Dictionary:
 		var skill_name := Registry.display_name("skills", skill.id)
 		var line := "  ◆ " + skill_name
 		if active and _uses_neighbors(skill):
-			var n := _neighbors_reached(skill, bag)
-			line += " " + _highlight("[%s]" % (tr("ui.item.reaches") % n), n > 0)
+			if skill.get("per", "") == "adjacent_gold":
+				var coins := 0
+				for other in bag.neighbors(self):
+					if other.is_gold():
+						coins += other.count
+				line += " " + _highlight("[%s]" % (tr("ui.item.reaches_coins") % coins), Skills.times(skill, self, bag) > 0)
+			else:
+				var n := _neighbors_reached(skill, bag)
+				line += " " + _highlight("[%s]" % (tr("ui.item.reaches") % n), n > 0)
 		data.lines.append(line)
 		_add_keyword(data, skill_name, Color(0.85, 0.85, 0.95), Skills.describe_text(skill))
 	if sockets > 0:
@@ -347,9 +355,9 @@ func uses_neighbors() -> bool:
 	return skills().any(_uses_neighbors)
 
 
-## A skill depende dos vizinhos? ("power_adjacent" ou "per": "adjacent")
+## A skill depende dos vizinhos? ("power_adjacent", "per": "adjacent" ou "per": "adjacent_gold")
 static func _uses_neighbors(skill: Dictionary) -> bool:
-	return skill.get("effect") == "power_adjacent" or skill.get("per", "") == "adjacent"
+	return skill.get("effect") == "power_adjacent" or skill.get("per", "") in ["adjacent", "adjacent_gold"]
 
 
 ## Quantos vizinhos a skill alcança agora.

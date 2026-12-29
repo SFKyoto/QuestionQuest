@@ -117,6 +117,7 @@ ui.item.from_neighbors,+%d dos vizinhos,+%d from neighbors
 ui.item.wuxing_feeds,Wu Xing %+d: %s alimenta %s,Wu Xing %+d: %s feeds %s
 ui.item.wuxing_overcomes,Wu Xing %+d: %s controla %s,Wu Xing %+d: %s overcomes %s
 ui.item.reaches,agora: %d vizinho(s),now: %d neighbor(s)
+ui.item.reaches_coins,agora: %d moedas,now: %d coins
 ui.backpack.preview,Se colocar aqui:,If placed here:
 ui.map.level,Nível %d,Level %d
 ui.map.level_info,Nível %d · inimigos com +%d%% de vida e +%d%% de dano,Level %d · enemies with +%d%% HP and +%d%% damage

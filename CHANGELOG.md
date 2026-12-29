@@ -26,6 +26,15 @@ As versões até 0.5.1 foram reconstruídas em 2026-12-05 a partir das notas de 
 
 ## Não lançado
 
+## 0.6.1 — 2026-12-29
+
+- changed: Avareza passa a escalar pela quantidade de moedas vizinhas (+1 de poder a cada 20 moedas) em vez do número de pilhas
+- fixed: não é mais possível encerrar o turno (nem abrir a mochila por cima) enquanto uma pergunta está aberta
+- fixed: prévia de dano na barra de vida do inimigo não aplica mais +15% extras no acerto
+- fixed: tooltip de item não fica mais presa quando o mouse sai da mochila ou move um item com botão direito (e dica de zona no mapa fecha ao sair do botão)
+- fixed: tooltip rolável não sai mais da borda da tela (incluindo a barra de rolagem e as listas de Compra/Descarte na batalha) e mantém o painel principal visível enquanto as palavras-chave rolam
+- fixed: tooltip de Wu Xing em cartas multielementais exibe os dois elementos da carta
+
 ## 0.6.0 — 2026-12-05
 
 - added: **temporário** — registro de playtest para balanceamento: cada run grava um arquivo em `playtest/` na pasta de dados do jogo (mapa, lutas carta a carta com pergunta, acerto e tempo de resposta, turnos, recompensas, loja, descanso, mochila). Botão "Dados do playtest" no menu principal abre a pasta. Nada é enviado pela internet. Sai antes do lançamento
